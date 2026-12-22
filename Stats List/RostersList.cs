@@ -6,5 +6,9 @@ namespace StatsAnalyzer
         public String Season { get; set; } = seasonInfo.SeasonNumber;
         public DateTime Date { get; set; } = seasonInfo.SeasonDate;
         public List<String> Roster { get; set; } = [];
+
+        public int TotalDebutants { get; set; } = 0;
+
+        public List<String> Debutants { get; set; } = [];
     }
 }

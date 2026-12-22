@@ -9,14 +9,18 @@
 
 **S3: flameh (5), PupperKun (3)**, *brinkwhy (0)*
 
+**S4: 4EyedSlime (5), Fcrm (3)**, *DevoyTTV (1)*
+
 ---
 ### Runner Ups
 
-**S1:** antbound (0), Sean081799 (1), silh (3)
+**S1:** nuttym0nster (0), Sean081799 (1), silh (3)
 
 **S2:** iSluff (3), WackoFlipper (0), zSillen (1)
 
 **S3:** Jinko42 (6), LightningS7 (1), sigilyph (0)
+
+**S4:** Austronomical (3), buttergolem1 (0), YellowVitt (4)
 
 ---
 ### Most Kills
@@ -27,6 +31,8 @@
 
 **S3:** Jinko42 (6)
 
+**S4:** 4EyedSlime, Brodator, spoood (5)
+
 ---
 ### Most Kills (Team)
 
@@ -35,6 +41,8 @@
 **S2:** illuminaja (4), YellowVitt (1), swishduck (10)
 
 **S3:** PupperKun (3), brinkwhy (0), flameh (5)
+
+**S4:** flameh (3), spittoon (2), spoood (5)
 
 ---
 ### First Damage
@@ -45,6 +53,8 @@
 
 **S3:** sigilyph (0:0:41)
 
+**S4:** SpyroJ (0:0:29)
+
 ---
 ### Ironman
 
@@ -53,6 +63,8 @@
 **S2:** MercuryParadox (1:53:27)
 
 **S3:** automavic (1:43:30)
+
+**S4:** broccoliar (1:31:23)
 
 ---
 ### First Blood
@@ -63,6 +75,8 @@
 
 **S3:** MaxEvasion (Brodator)
 
+**S4:** Brodator (MCmattFTW)
+
 ---
 ### First Death
 
@@ -72,6 +86,8 @@
 
 **S3:** Brodator (MaxEvasion)
 
+**S4:** MCmattFTW (Brodator)
+
 ---
 ### Kills
 
@@ -79,105 +95,129 @@
 
 **2nd - swishduck (10):** MaxEvasion (S2), 78ford (S2), Gorgerous (S2), DancersTalon (S2), Greeples (S2), MajorWoof (S2), PaperVinnie (S2), iSluff (S2), zSillen (S2), WackoFlipper (S2)
 
-**3rd - flameh (5):** 3Dspoders (S3), Maxwellfifty (S3), OnlyCosmia (S3), lexicuhl (S3), alexnv (S3)
+**3rd - flameh (8):** 3Dspoders (S3), Maxwellfifty (S3), OnlyCosmia (S3), lexicuhl (S3), alexnv (S3), Big_Z60 (S4), MajorWoof (S4), natsuvi (S4)
 
-**4th - Bobbytheturtle (4):** wibbol (S1), MrTeamRaven (S1), pigghetti (S2), fruitlogic (S2)
+**4th - Kelawesome (7):** Spongey (S3), BSBrent (S3), ItsColinn (S3), cherryblawsom (S4), SiahStone (S4), SmolHatChild (S4), wizarde (S4)
 
-**4th - Fearx_ (4):** WackoFlipper (S1), LegoBeast (S1), silh (S1), antbound (S1)
+**5th - Brodator (6):** Fancyyy (S1), MCmattFTW (S4), scriblur (S4), Bobbytheturtle (S4), DevoyTTV (S4), 5kylord (S4)
 
-**4th - illuminaja (4):** Radical24 (S2), Hecticity (S2), 5kylord (S2), Jinko42 (S2)
+**6th - 4EyedSlime (5):** Dj8ninja (S4), Slooshyy (S4), AHSOKATANOSTAN (S4), YellowVitt (S4), Austronomical (S4)
 
-**4th - Kaismartypants (4):** Nikikula (S1), 5kylord (S1), Sean081799 (S1), Bobbytheturtle (S1)
+**6th - Austronomical (5):** KarlFlasagen (S3), TonyEatWorld (S3), Flcnt (S4), Kelawesome (S4), spittoon (S4)
 
-**8th - alexnv (3):** Sorvent (S3), Kelawesome (S3), brinkwhy (S3)
+**6th - Bobbytheturtle (5):** wibbol (S1), MrTeamRaven (S1), pigghetti (S2), fruitlogic (S2), _1mmortal_ (S4)
 
-**8th - iSluff (3):** Jakekub (S2), zachattack416 (S2), lexicuhl (S2)
+**6th - spoood (5):** KarlFlasagen (S4), m4ku (S4), Lighte (S4), brinkwhy (S4), SpaceFenix (S4)
 
-**8th - Kelawesome (3):** Spongey (S3), BSBrent (S3), ItsColinn (S3)
+**6th - YellowVitt (5):** MercuryParadox (S2), Brodator (S4), MaxEvasion (S4), broccoliar (S4), CipherKai (S4)
 
-**8th - Maxwellfifty (3):** Pat_N (S3), DBird (S3), sigilyph (S3)
+**11th - CipherKai (4):** TalonBX (S4), aalaan (S4), lexicuhl (S4), centraleric (S4)
 
-**8th - PupperKun (3):** powermc (S3), Jinko42 (S3), LightningS7 (S3)
+**11th - Fcrm (4):** fruitberries (S3), Kaismartypants (S4), flameh (S4), buttergolem1 (S4)
 
-**8th - silh (3):** Ratchet6859 (S1), Flouzemaker (S1), KOKeowner (S1)
+**11th - Fearx_ (4):** WackoFlipper (S1), LegoBeast (S1), silh (S1), nuttym0nster (S1)
 
-**8th - zachattack416 (3):** JerseyTheDevil (S2), Sean081799 (S2), Bobbytheturtle (S2)
+**11th - illuminaja (4):** Radical24 (S2), Hecticity (S2), 5kylord (S2), Jinko42 (S2)
 
-**15th - Austronomical (2):** Karliffu (S3), TonyEatWorld (S3)
+**11th - Kaismartypants (4):** Nikikula (S1), 5kylord (S1), Sean081799 (S1), Bobbytheturtle (S1)
 
-**15th - BJPlays (2):** tiffaroni (S1), KatyLawson (S1)
+**16th - alexnv (3):** Sorvent (S3), Kelawesome (S3), brinkwhy (S3)
 
-**15th - ColdBac (2):** BJPlays (S1), Exee (S1)
+**16th - iSluff (3):** Jakekub (S2), zachattack416 (S2), lexicuhl (S2)
 
-**15th - Dj8ninja (2):** Chasmic (S2), _mrcool (S2)
+**16th - KarlFlasagen (3):** zCent (S3), WillBrisk (S4), Aybel (S4)
 
-**15th - fruitberries (2):** Fcrm (S3), MCmattFTW (S3)
+**16th - Maxwellfifty (3):** Pat_N (S3), DBird (S3), sigilyph (S3)
 
-**15th - Jakekub (2):** Chasmic (S1), Maxwellfifty (S1)
+**16th - PupperKun (3):** powermc (S3), Jinko42 (S3), LightningS7 (S3)
 
-**15th - KOKeowner (2):** ColdBac (S1), Jakekub (S1)
+**16th - silh (3):** Ratchet6859 (S1), Flouzemaker (S1), KOKeowner (S1)
 
-**15th - MaxEvasion (2):** ToucanTom (S2), Brodator (S3)
+**16th - zachattack416 (3):** JerseyTheDevil (S2), Sean081799 (S2), Bobbytheturtle (S2)
 
-**23rd - 5kylord (1):** Renais (S1)
+**23rd - BJPlays (2):** tiffaroni (S1), KatyLawson (S1)
 
-**23rd - AronBaynes (1):** joeykin (S1)
+**23rd - ColdBac (2):** BJPlays (S1), Exee (S1)
 
-**23rd - Brodator (1):** Fancyyy (S1)
+**23rd - Dj8ninja (2):** Chasmic (S2), _mrcool (S2)
 
-**23rd - brodioh (1):** DrWonkenstein (S1)
+**23rd - fruitberries (2):** Fcrm (S3), MCmattFTW (S3)
 
-**23rd - ChainingVermin2 (1):** 78ford (S3)
+**23rd - Jakekub (2):** Chasmic (S1), Maxwellfifty (S1)
 
-**23rd - Chasmic (1):** VeniiiD (S1)
+**23rd - KOKeowner (2):** ColdBac (S1), Jakekub (S1)
 
-**23rd - cherryblawsom (1):** ThisIsHab (S3)
+**23rd - MaxEvasion (2):** ToucanTom (S2), Brodator (S3)
 
-**23rd - Fancyyy (1):** Brodator (S1)
+**23rd - spittoon (2):** automavic (S4), Pehnk (S4)
 
-**23rd - Fcrm (1):** fruitberries (S3)
+**31st - _1mmortal_ (1):** miles1baseball (S4)
 
-**23rd - fruitlogic (1):** commitstaxfraud (S2)
+**31st - 5kylord (1):** Renais (S1)
 
-**23rd - Gorgerous (1):** tilargo (S2)
+**31st - AronBaynes (1):** joeykin (S1)
 
-**23rd - Hecticity (1):** TalonBX (S2)
+**31st - automavic (1):** lottebunny (S4)
 
-**23rd - joeykin (1):** centraleric (S1)
+**31st - broccoliar (1):** spoood (S4)
 
-**23rd - Karliffu (1):** zCent (S3)
+**31st - brodioh (1):** DrWonkenstein (S1)
 
-**23rd - LegoBeast (1):** Mjora (S1)
+**31st - ChainingVermin2 (1):** 78ford (S3)
 
-**23rd - lexicuhl (1):** Greeples (S3)
+**31st - Chasmic (1):** VeniiiD (S1)
 
-**23rd - LightningS7 (1):** ChainingVermin2 (S3)
+**31st - cherryblawsom (1):** ThisIsHab (S3)
 
-**23rd - MrTeamRaven (1):** AronBaynes (S1)
+**31st - DevoyTTV (1):** Bornyo (S4)
 
-**23rd - Renais (1):** Greeples (S1)
+**31st - Fancyyy (1):** Brodator (S1)
 
-**23rd - Sean081799 (1):** TheSonicJoey (S1)
+**31st - Flcnt (1):** FrostBros (S4)
 
-**23rd - Spongey (1):** FrostBros (S3)
+**31st - fruitlogic (1):** commitstaxfraud (S2)
 
-**23rd - TalonBX (1):** Hecticity (S3)
+**31st - Gorgerous (1):** tilargo (S2)
 
-**23rd - TheSonicJoey (1):** Bergasms (S1)
+**31st - Hecticity (1):** TalonBX (S2)
 
-**23rd - ThisIsHab (1):** MercuryParadox (S3)
+**31st - joeykin (1):** centraleric (S1)
 
-**23rd - TonyEatWorld (1):** cherryblawsom (S3)
+**31st - LegoBeast (1):** Mjora (S1)
 
-**23rd - wibbol (1):** brodioh (S1)
+**31st - lexicuhl (1):** Greeples (S3)
 
-**23rd - wizarde (1):** aalaan (S3)
+**31st - LightningS7 (1):** ChainingVermin2 (S3)
 
-**23rd - YellowVitt (1):** MercuryParadox (S2)
+**31st - m4ku (1):** jommyappleseed (S4)
 
-**23rd - zCent (1):** wizarde (S3)
+**31st - miles1baseball (1):** SpyroJ (S4)
 
-**23rd - zSillen (1):** hazel_doe (S2)
+**31st - MrTeamRaven (1):** AronBaynes (S1)
+
+**31st - Renais (1):** Greeples (S1)
+
+**31st - Sean081799 (1):** TheSonicJoey (S1)
+
+**31st - SiahStone (1):** TonyEatWorld (S4)
+
+**31st - Spongey (1):** FrostBros (S3)
+
+**31st - TalonBX (1):** Hecticity (S3)
+
+**31st - TheSonicJoey (1):** Bergasms (S1)
+
+**31st - ThisIsHab (1):** MercuryParadox (S3)
+
+**31st - TonyEatWorld (1):** cherryblawsom (S3)
+
+**31st - wibbol (1):** brodioh (S1)
+
+**31st - wizarde (1):** aalaan (S3)
+
+**31st - zCent (1):** wizarde (S3)
+
+**31st - zSillen (1):** hazel_doe (S2)
 
 ---
 ### PvE Deaths
@@ -185,19 +225,23 @@
 ---
 ### Participation
 
-**3 Seasons (1):** Greeples (S1-S3)
+**4 Seasons (0):** 
 
-**2 Seasons (15):** 5kylord (S1-S2), Bobbytheturtle (S1-S2), Brodator (S1,S3), Chasmic (S1-S2), Jakekub (S1-S2), Maxwellfifty (S1,S3), Sean081799 (S1-S2), WackoFlipper (S1-S2), 78ford (S2-S3), Hecticity (S2-S3), Jinko42 (S2-S3), lexicuhl (S2-S3), MaxEvasion (S2-S3), MercuryParadox (S2-S3), TalonBX (S2-S3)
+**3 Seasons (7):** 5kylord (S1-S2,S4), Bobbytheturtle (S1-S2,S4), Brodator (S1,S3-S4), Greeples (S1-S3), lexicuhl (S2-S4), MaxEvasion (S2-S4), TalonBX (S2-S4)
 
-**1 Season (84):** antbound (S1), AronBaynes (S1), Bergasms (S1), BJPlays (S1), brodioh (S1), centraleric (S1), ColdBac (S1), DrWonkenstein (S1), Exee (S1), Fancyyy (S1), Fearx_ (S1), Flouzemaker (S1), joeykin (S1), Kaismartypants (S1), KatyLawson (S1), KOKeowner (S1), LegoBeast (S1), Mjora (S1), MrTeamRaven (S1), Nikikula (S1), Ratchet6859 (S1), Renais (S1), silh (S1), TheSonicJoey (S1), tiffaroni (S1), VeniiiD (S1), wibbol (S1), _mrcool (S2), Big_Z60 (S2), CH0CK (S2), commitstaxfraud (S2), DancersTalon (S2), Dj8ninja (S2), floobel (S2), fruitlogic (S2), FumoSnake (S2), Gorgerous (S2), hazel_doe (S2), illuminaja (S2), iSluff (S2), JerseyTheDevil (S2), MajorWoof (S2), PaperVinnie (S2), pigghetti (S2), Radical24 (S2), SammyR2D2 (S2), swishduck (S2), tilargo (S2), ToucanTom (S2), YellowVitt (S2), zachattack416 (S2), zSillen (S2), 3Dspoders (S3), aalaan (S3), alexnv (S3), Austronomical (S3), automavic (S3), brinkwhy (S3), BSBrent (S3), ChainingVermin2 (S3), cherryblawsom (S3), DBird (S3), Fcrm (S3), flameh (S3), FrostBros (S3), fruitberries (S3), ItsColinn (S3), ItsFishy (S3), Karliffu (S3), Kelawesome (S3), LightningS7 (S3), MCmattFTW (S3), OnlyCosmia (S3), Pat_N (S3), powermc (S3), PupperKun (S3), sigilyph (S3), Sorvent (S3), Spongey (S3), ThisIsHab (S3), TonyEatWorld (S3), Westcraft00 (S3), wizarde (S3), zCent (S3)
+**2 Seasons (28):** centraleric (S1,S4), Chasmic (S1-S2), Jakekub (S1-S2), Kaismartypants (S1,S4), Maxwellfifty (S1,S3), Sean081799 (S1-S2), WackoFlipper (S1-S2), 78ford (S2-S3), Big_Z60 (S2,S4), Dj8ninja (S2,S4), Hecticity (S2-S3), Jinko42 (S2-S3), MajorWoof (S2,S4), MercuryParadox (S2-S3), YellowVitt (S2,S4), aalaan (S3-S4), Austronomical (S3-S4), automavic (S3-S4), brinkwhy (S3-S4), cherryblawsom (S3-S4), Fcrm (S3-S4), flameh (S3-S4), FrostBros (S3-S4), KarlFlasagen (S3-S4), Kelawesome (S3-S4), MCmattFTW (S3-S4), TonyEatWorld (S3-S4), wizarde (S3-S4)
+
+**1 Season (91):** AronBaynes (S1), Bergasms (S1), BJPlays (S1), brodioh (S1), ColdBac (S1), DrWonkenstein (S1), Exee (S1), Fancyyy (S1), Fearx_ (S1), Flouzemaker (S1), joeykin (S1), KatyLawson (S1), KOKeowner (S1), LegoBeast (S1), Mjora (S1), MrTeamRaven (S1), Nikikula (S1), nuttym0nster (S1), Ratchet6859 (S1), Renais (S1), silh (S1), TheSonicJoey (S1), tiffaroni (S1), VeniiiD (S1), wibbol (S1), _mrcool (S2), CH0CK (S2), commitstaxfraud (S2), DancersTalon (S2), floobel (S2), fruitlogic (S2), FumoSnake (S2), Gorgerous (S2), hazel_doe (S2), illuminaja (S2), iSluff (S2), JerseyTheDevil (S2), PaperVinnie (S2), pigghetti (S2), Radical24 (S2), SammyR2D2 (S2), swishduck (S2), tilargo (S2), ToucanTom (S2), zachattack416 (S2), zSillen (S2), 3Dspoders (S3), alexnv (S3), BSBrent (S3), ChainingVermin2 (S3), DBird (S3), fruitberries (S3), ItsColinn (S3), ItsFishy (S3), LightningS7 (S3), OnlyCosmia (S3), Pat_N (S3), powermc (S3), PupperKun (S3), sigilyph (S3), Sorvent (S3), Spongey (S3), ThisIsHab (S3), Westcraft00 (S3), zCent (S3), _1mmortal_ (S4), 4EyedSlime (S4), AHSOKATANOSTAN (S4), Aybel (S4), Bornyo (S4), broccoliar (S4), buttergolem1 (S4), CipherKai (S4), DevoyTTV (S4), Flcnt (S4), jommyappleseed (S4), Lighte (S4), lottebunny (S4), m4ku (S4), miles1baseball (S4), natsuvi (S4), Pehnk (S4), scriblur (S4), SiahStone (S4), Slooshyy (S4), SmolHatChild (S4), SpaceFenix (S4), spittoon (S4), spoood (S4), SpyroJ (S4), WillBrisk (S4)
 
 ---
 ### Debutants
 
-**S1 (36):** 5kylord, antbound, AronBaynes, Bergasms, BJPlays, Bobbytheturtle, Brodator, brodioh, centraleric, Chasmic, ColdBac, DrWonkenstein, Exee, Fancyyy, Fearx_, Flouzemaker, Greeples, Jakekub, joeykin, Kaismartypants, KatyLawson, KOKeowner, LegoBeast, Maxwellfifty, Mjora, MrTeamRaven, Nikikula, Ratchet6859, Renais, Sean081799, silh, TheSonicJoey, tiffaroni, VeniiiD, WackoFlipper, wibbol
+**S1 (36):** 5kylord, AronBaynes, Bergasms, BJPlays, Bobbytheturtle, Brodator, brodioh, centraleric, Chasmic, ColdBac, DrWonkenstein, Exee, Fancyyy, Fearx_, Flouzemaker, Greeples, Jakekub, joeykin, Kaismartypants, KatyLawson, KOKeowner, LegoBeast, Maxwellfifty, Mjora, MrTeamRaven, Nikikula, nuttym0nster, Ratchet6859, Renais, Sean081799, silh, TheSonicJoey, tiffaroni, VeniiiD, WackoFlipper, wibbol
 
 **S2 (32):** _mrcool, 78ford, Big_Z60, CH0CK, commitstaxfraud, DancersTalon, Dj8ninja, floobel, fruitlogic, FumoSnake, Gorgerous, hazel_doe, Hecticity, illuminaja, iSluff, JerseyTheDevil, Jinko42, lexicuhl, MajorWoof, MaxEvasion, MercuryParadox, PaperVinnie, pigghetti, Radical24, SammyR2D2, swishduck, TalonBX, tilargo, ToucanTom, YellowVitt, zachattack416, zSillen
 
-**S3 (32):** 3Dspoders, aalaan, alexnv, Austronomical, automavic, brinkwhy, BSBrent, ChainingVermin2, cherryblawsom, DBird, Fcrm, flameh, FrostBros, fruitberries, ItsColinn, ItsFishy, Karliffu, Kelawesome, LightningS7, MCmattFTW, OnlyCosmia, Pat_N, powermc, PupperKun, sigilyph, Sorvent, Spongey, ThisIsHab, TonyEatWorld, Westcraft00, wizarde, zCent
+**S3 (32):** 3Dspoders, aalaan, alexnv, Austronomical, automavic, brinkwhy, BSBrent, ChainingVermin2, cherryblawsom, DBird, Fcrm, flameh, FrostBros, fruitberries, ItsColinn, ItsFishy, KarlFlasagen, Kelawesome, LightningS7, MCmattFTW, OnlyCosmia, Pat_N, powermc, PupperKun, sigilyph, Sorvent, Spongey, ThisIsHab, TonyEatWorld, Westcraft00, wizarde, zCent
+
+**S4 (26):** _1mmortal_, 4EyedSlime, AHSOKATANOSTAN, Aybel, Bornyo, broccoliar, buttergolem1, CipherKai, DevoyTTV, Flcnt, jommyappleseed, Lighte, lottebunny, m4ku, miles1baseball, natsuvi, Pehnk, scriblur, SiahStone, Slooshyy, SmolHatChild, SpaceFenix, spittoon, spoood, SpyroJ, WillBrisk
 
 ---

@@ -503,7 +503,7 @@
 
 **13th - Nikikula (8):** ToucanTom (S18), Fra49 (S18), ColdBac (S20), Greeples (S23), MarcC5M (S24), Fra49 (S24), Brodator (S24), ShootingGoats (S26)
 
-**13th - Randehh (8):** InsertDotJpeg (S25), LordLaelaps (S25), ColdBac (S25), powermc (S25), ShootingGoats (S25), Charrlottie (S27), Karliffu (S27), ElGavinoSupremo (S27)
+**13th - Randehh (8):** InsertDotJpeg (S25), LordLaelaps (S25), ColdBac (S25), powermc (S25), ShootingGoats (S25), Charrlottie (S27), KarlFlasagen (S27), ElGavinoSupremo (S27)
 
 **16th - _Frankie (7):** VeniiiD (S14), Flouzemaker (S14), TalonIII (S15), dRawry (S15), thaunking (S15), starwebs1 (S15), Long_Journey (S17)
 
@@ -549,7 +549,7 @@
 
 **37th - gartbak (3):** bobjomac (S22), 4EyedSlime (S22), Ninetals38 (S22)
 
-**37th - Karliffu (3):** ElGavinoSupremo (S26), Brodator (S26), InsertDotJpeg (S27)
+**37th - KarlFlasagen (3):** ElGavinoSupremo (S26), Brodator (S26), InsertDotJpeg (S27)
 
 **37th - MarcC5M (3):** TommySuX (S18), WackoFlipper (S21), starlxghtmoon (S24)
 
@@ -571,7 +571,7 @@
 
 **44th - Evader22 (2):** Long_Journey (S10), Kidfo (S10)
 
-**44th - Klobb (2):** Karliffu (S26), Fra49 (S26)
+**44th - Klobb (2):** KarlFlasagen (S26), Fra49 (S26)
 
 **44th - nFang (2):** Flouzemaker (S18), flameorb (S18)
 
@@ -697,7 +697,7 @@
 
 **3 Seasons (13):** robfred2011 (S4-S6), __Scott (S5-S7), Franz (S11-S12,S20), rippersteveM5 (S13-S14,S17), _Frankie (S14-S15,S17), VeniiiD (S14-S15,S26), TheSonicJoey (S15,S19,S26), H_L_llama (S20-S22), wibbol (S21-S22,S27), DancersTalon (S24-S25,S28), SpyroJ (S24,S27-S28), InsertDotJpeg (S25-S27), ChainingVermin2 (S26-S28)
 
-**2 Seasons (22):** DlN0SAUR (S1-S2), lightmaster1 (S1-S2), TheSouthpark2012 (S1-S2), GumballMatt_ (S4,S7), Jack_Birding (S5-S6), Azilym (S7,S12), Jillamy (S8-S9), Kidfo (S9-S10), DKeri (S10-S11), Evader22 (S10,S13), TalonIII (S12,S15), chloesad (S15,S18), SammyR2D2 (S17,S19), Rohcket (S21,S24), 4EyedSlime (S22-S23), Klobb (S23,S26), Phyrrus (S23,S26), buttergolem1 (S25,S28), powermc (S25-S26), SiahStone (S25-S26), Karliffu (S26-S27), TehBaconBrawlerZ (S26-S27)
+**2 Seasons (22):** DlN0SAUR (S1-S2), lightmaster1 (S1-S2), TheSouthpark2012 (S1-S2), GumballMatt_ (S4,S7), Jack_Birding (S5-S6), Azilym (S7,S12), Jillamy (S8-S9), Kidfo (S9-S10), DKeri (S10-S11), Evader22 (S10,S13), TalonIII (S12,S15), chloesad (S15,S18), SammyR2D2 (S17,S19), Rohcket (S21,S24), 4EyedSlime (S22-S23), Klobb (S23,S26), Phyrrus (S23,S26), buttergolem1 (S25,S28), powermc (S25-S26), SiahStone (S25-S26), KarlFlasagen (S26-S27), TehBaconBrawlerZ (S26-S27)
 
 **1 Season (38):** BATBlade (S1), bigmishap (S3), WitzIpedia (S3), Drza (S4), KarmasApprentice (S4), timmyofpark (S4), Mat_HD (S6), dangers93 (S9), xIsaacG (S9), JasKnightWing (S10), Rivbr (S10), BZ_STEVE (S12), Grubbae (S12), Kieranborn (S12), KirbyMD (S12), Professer_TNT (S12), SidGarcia (S14), truefaster (S14), JamestheDouglas (S17), ToxLock (S17), nFang (S18), Notrom (S20), gartbak (S22), MeadowMoos (S22), SummerBqsh (S22), pandaelf (S23), egl_ (S25), LordLaelaps (S25), SoupestGlobe (S25), Sten_Stone (S25), Zevulpes (S26), 78ford (S27), Mjora (S27), ProGirlGamer (S27), _Fost_ (S28), Applepie78 (S28), brodioh (S28), CommanderK22_ (S28)
 
@@ -754,7 +754,7 @@
 
 **S25 (10):** buttergolem1, egl_, InsertDotJpeg, LordLaelaps, powermc, Randehh, ShootingGoats, SiahStone, SoupestGlobe, Sten_Stone
 
-**S26 (4):** ChainingVermin2, Karliffu, TehBaconBrawlerZ, Zevulpes
+**S26 (4):** ChainingVermin2, KarlFlasagen, TehBaconBrawlerZ, Zevulpes
 
 **S27 (3):** 78ford, Mjora, ProGirlGamer
 

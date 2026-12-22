@@ -203,7 +203,7 @@
 
 **16th - Maxwellfifty (4):** Codwhy (S3), SiahStone (S3), WackoFlipper (S6), ItzBeeZ (S6)
 
-**16th - ShootingGoats (4):** WackoFlipper (S1), MarcC5M (S1), powermc (S1), Karliffu (S7b)
+**16th - ShootingGoats (4):** WackoFlipper (S1), MarcC5M (S1), powermc (S1), KarlFlasagen (S7b)
 
 **16th - SpaceFenix (4):** Ullti (S5), _Fost_ (S6), Greeples (S6), Ryfri (S6)
 
@@ -295,7 +295,7 @@
 
 **2 Seasons (16):** centraleric (S1-S2), Ninetals38 (S1,S5), powermc (S1,S6), Rohcket (S2,S5), SiahStone (S2-S3), zoeywithawhy (S3,S8), FrostBros (S4,S7b), Hecticity (S4,S7a), ProGirlGamer (S4-S5), Bobbytheturtle (S6-S7a), Ryfri (S6,S7b), DancersTalon (S7a-S7b), Kaismartypants (S7a-S7b), Queequa (S7a-S7b), Vulkarr (S7a-S7b), Charrlottie (S7b-S8)
 
-**1 Season (17):** ERHDude (S1), MarcC5M (S1), chloesad (S2), Klobb (S2), JDwb (S3), lexicuhl (S4), CommanderK22_ (S5), _Fost_ (S6), SharkeyJaws (S6), Mjora (S7a), Karliffu (S7b), Buzzy_Bee_120 (S8), Espik (S8), ItsColinn (S8), lasdarling (S8), lottebunny (S8), TalonBX (S8)
+**1 Season (17):** ERHDude (S1), MarcC5M (S1), chloesad (S2), Klobb (S2), JDwb (S3), lexicuhl (S4), CommanderK22_ (S5), _Fost_ (S6), SharkeyJaws (S6), Mjora (S7a), KarlFlasagen (S7b), Buzzy_Bee_120 (S8), Espik (S8), ItsColinn (S8), lasdarling (S8), lottebunny (S8), TalonBX (S8)
 
 ---
 ### Debutants
@@ -314,7 +314,7 @@
 
 **S7a (7):** Br8dy_, DancersTalon, Gorgerous, Kaismartypants, Mjora, Queequa, Vulkarr
 
-**S7b (2):** Charrlottie, Karliffu
+**S7b (2):** Charrlottie, KarlFlasagen
 
 **S8 (6):** Buzzy_Bee_120, Espik, ItsColinn, lasdarling, lottebunny, TalonBX
 

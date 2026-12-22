@@ -99,7 +99,7 @@
 
 **S3:** Randehh (Boomblade60)
 
-**S4:** CommanderK22_ (Karliffu)
+**S4:** CommanderK22_ (KarlFlasagen)
 
 **S5:** Spongey (Exee)
 
@@ -125,7 +125,7 @@
 
 **1st - BoltsInCharge (13):** Dragpot (S1), DogOfKrondor (S1), CommanderK22_ (S1), Kaimaxon (S1), Randehh (S1), Pehnk (S2), JDwb (S2), ColdBac (S2), CommanderK22_ (S2), Applepie78 (S4), TheSlimeBrother (S4), Brodator (S4), Headbob (S6)
 
-**1st - ChainingVermin2 (13):** TheSonicJoey (S1), EnchantedTorch (S1), Karliffu (S2), SpaceFenix (S2), Brodator (S3), ColdBac (S3), SmolHatChild (S3), _Fost_ (S6), BoltsInCharge (S6), Applepie78 (S6), yingapore (S6), CodeJoshua (S6), cherryblawsom (S6)
+**1st - ChainingVermin2 (13):** TheSonicJoey (S1), EnchantedTorch (S1), KarlFlasagen (S2), SpaceFenix (S2), Brodator (S3), ColdBac (S3), SmolHatChild (S3), _Fost_ (S6), BoltsInCharge (S6), Applepie78 (S6), yingapore (S6), CodeJoshua (S6), cherryblawsom (S6)
 
 **3rd - AirInAirOut (6):** Maxwellfifty (S1), FishToEscapeWife (S1), ACompleteTurtle (S1), Klobb (S1), Nuclearsugar (S1), Pehnk (S1)
 
@@ -143,7 +143,7 @@
 
 **10th - Boomblade60 (4):** 4EyedSlime (S1), TheSlimeBrother (S1), Applepie78 (S1), CodeJoshua (S1)
 
-**10th - CommanderK22_ (4):** SpaceFenix (S1), broccoliar (S2), Karliffu (S4), ChainingVermin2 (S5)
+**10th - CommanderK22_ (4):** SpaceFenix (S1), broccoliar (S2), KarlFlasagen (S4), ChainingVermin2 (S5)
 
 **10th - SpaceFenix (4):** cherryblawsom (S1), ShootingGoats (S2), BoltsInCharge (S2), Sfqkeur_ (S3)
 
@@ -153,7 +153,7 @@
 
 **13th - CodeJoshua (3):** Applepie78 (S5), Brodator (S5), fruitlogic (S6)
 
-**13th - ProGirlGamer (3):** fruitlogic (S5), Westcraft00 (S5), Karliffu (S5)
+**13th - ProGirlGamer (3):** fruitlogic (S5), Westcraft00 (S5), KarlFlasagen (S5)
 
 **13th - ShootingGoats (3):** Westcraft00 (S2), SmolHatChild (S2), Randehh (S3)
 
@@ -163,7 +163,7 @@
 
 **18th - Kaimaxon (2):** BOOMBLADE (S1), ChainingVermin2 (S1)
 
-**18th - Karliffu (2):** fruitlogic (S2), MaxEvasion (S5)
+**18th - KarlFlasagen (2):** fruitlogic (S2), MaxEvasion (S5)
 
 **18th - Nuclearsugar (2):** fruitlogic (S1), Boomblade60 (S1)
 
@@ -221,7 +221,7 @@
 
 **4 Seasons (5):** ColdBac (S1-S3,S6), CommanderK22_ (S1-S2,S4-S5), DogOfKrondor (S1-S2,S4-S5), ShootingGoats (S1-S3,S5), EndestroyerEpic (S2,S4-S6)
 
-**3 Seasons (11):** cherryblawsom (S1,S3,S6), CodeJoshua (S1,S5-S6), Greeples (S1-S2,S5), Maxwellfifty (S1,S4-S5), Randehh (S1-S3), SmolHatChild (S1-S3), SpaceFenix (S1-S3), TheSlimeBrother (S1,S4-S5), Karliffu (S2,S4-S5), Sfqkeur_ (S2-S4), ProGirlGamer (S3-S5)
+**3 Seasons (11):** cherryblawsom (S1,S3,S6), CodeJoshua (S1,S5-S6), Greeples (S1-S2,S5), Maxwellfifty (S1,S4-S5), Randehh (S1-S3), SmolHatChild (S1-S3), SpaceFenix (S1-S3), TheSlimeBrother (S1,S4-S5), KarlFlasagen (S2,S4-S5), Sfqkeur_ (S2-S4), ProGirlGamer (S3-S5)
 
 **2 Seasons (9):** 4EyedSlime (S1,S5), Boomblade60 (S1,S3), JDwb (S1-S2), Pehnk (S1-S2), broccoliar (S2-S3), yingapore (S2,S6), CrowJRC (S4-S5), eBrand0 (S4,S6), MaxEvasion (S5-S6)
 
@@ -232,7 +232,7 @@
 
 **S1 (40):** 4EyedSlime, ACompleteTurtle, AirInAirOut, Applepie78, BoltsInCharge, BOOMBLADE, Boomblade60, Brodator, brodioh, CarsCanFly, ChainingVermin2, cherryblawsom, CodeJoshua, ColdBac, CommanderK22_, DogOfKrondor, Dragpot, EnchantedTorch, FishToEscapeWife, fruitlogic, Greeples, JDwb, Kaimaxon, kirbey, Klobb, Maxwellfifty, Nuclearsugar, omchris, Pehnk, PresidentFleb, Randehh, ShootingGoats, SmolHatChild, Sonic_Hedgehog, SpaceFenix, TheSlimeBrother, TheSonicJoey, Westcraft00, xFade, Zaccc_
 
-**S2 (7):** broccoliar, EndestroyerEpic, Karliffu, Ryfri, Sfqkeur_, silh, yingapore
+**S2 (7):** broccoliar, EndestroyerEpic, KarlFlasagen, Ryfri, Sfqkeur_, silh, yingapore
 
 **S3 (1):** ProGirlGamer
 

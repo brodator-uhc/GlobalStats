@@ -4,7 +4,7 @@ namespace StatsAnalyzer
 {
     public class IronmanFinder
     {
-        public static void GetIronman(List<GlobalStats> globalStatsList, RedditPosts redditPosts, List<StatsList> ironmanList,
+        public static void GetIronman(List<GlobalStats> globalStatsList, RedditPosts redditPosts, List<IronmanFDList> ironmanList,
             SeasonInfo seasonInfo, String seasonNumberPost, IXLRange ironmanRange, IXLCell ironmanTimeCell)
         {
             String ironmanPost = "**S" + seasonNumberPost + ":** ";
@@ -14,8 +14,19 @@ namespace StatsAnalyzer
                 string value = cell.GetString();
                 if (seasonInfo.IsCrossoverSeason == false)
                 {
+                    if (!ironmanTimeCell.GetString().Equals(""))
+                    {
+                        int hour = int.Parse(ironmanTimeCell.GetString());
+                        int minute = int.Parse(ironmanTimeCell.CellRight().GetString());
+                        int seconds = int.Parse(ironmanTimeCell.CellRight(2).GetString());
+                        DateTime time = new(DateTime.Today.Year, DateTime.Today.Month, DateTime.Today.Day, hour,minute,seconds);
+                        ironmanList.Add(new IronmanFDList(seasonInfo, value, time));
+                    } else
+                    {
+                        DateTime time = new(DateTime.Today.Year, DateTime.Today.Month, DateTime.Today.Day, 0,0,0);
+                        ironmanList.Add(new IronmanFDList(seasonInfo, value, time));
+                    }
                     GlobalStats.UpdateIronmans(globalStatsList, value);
-                    ironmanList.Add(new StatsList(seasonInfo, value));
                 }
                 ironmanPost = ironmanPost + value + ", ";
             }

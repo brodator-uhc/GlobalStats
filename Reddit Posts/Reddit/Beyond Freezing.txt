@@ -9,7 +9,7 @@
 
 **S3: wizarde (3)**, *Flohp (1), Jordtim (1), lexicuhl (1)*
 
-**S4: catgirlharmony (3), Eluniel (3), puppygirlmaple (3)**
+**S4: catgirlharmony (3), Eluniel (3), uhMaple (3)**
 
 **S5: Bluests (4)**, *Andronify (6)*
 
@@ -60,7 +60,7 @@
 
 **S3:** Flohp (1), Jordtim (1), lexicuhl (1), wizarde (3)
 
-**S4:** Eluniel (3), puppygirlmaple (3), catgirlharmony (3)
+**S4:** Eluniel (3), uhMaple (3), catgirlharmony (3)
 
 **S5:** dolphinman_rl (6), evuhlynx (5)
 
@@ -139,11 +139,11 @@
 ---
 ### Kills
 
-**1st - JaqOnCraq (13):** sr8611 (S3), Zebobo10 (S3), puppygirlmaple (S3), Markedbooboy (S4), 78ford (S4), Flohp (S4), azoof (S4), Zenithu (S5), fruitlogic (S5), DevoyTTV (S6), wizarde (S6), Ninetals38 (S6), sr8611 (S6)
+**1st - JaqOnCraq (13):** sr8611 (S3), Zebobo10 (S3), uhMaple (S3), Markedbooboy (S4), 78ford (S4), Flohp (S4), azoof (S4), Zenithu (S5), fruitlogic (S5), DevoyTTV (S6), wizarde (S6), Ninetals38 (S6), sr8611 (S6)
 
 **2nd - Andronify (10):** Ryfri (S4), PokemonDude09 (S5), lexicuhl (S5), 123SteveBob (S5), ObsidianFractal (S5), stupidsylvia (S5), wizarde (S5), noktime (S6), evuhlynx (S6), hiyoumethod (S7)
 
-**2nd - natsuvi (10):** Biwitch (S2), TehBaconBrawlerZ (S3), Nuclearsugar (S3), jimmyjegs (S4), Espik (S4), Biwitch (S6), puppygirlmaple (S7), TehBaconBrawlerZ (S7), catgirlharmony (S7), Nuclearsugar (S7)
+**2nd - natsuvi (10):** Biwitch (S2), TehBaconBrawlerZ (S3), Nuclearsugar (S3), jimmyjegs (S4), Espik (S4), Biwitch (S6), uhMaple (S7), TehBaconBrawlerZ (S7), catgirlharmony (S7), Nuclearsugar (S7)
 
 **4th - evuhlynx (9):** Jordtim (S1), nug17 (S2), natsuvi (S3), natsuvi (S5), 78ford (S5), CommanderK22_ (S5), Greeples (S5), JaqOnCraq (S5), greaneye (S6)
 
@@ -153,11 +153,11 @@
 
 **6th - omchris (7):** xCand (S3), fruitlogic (S4), Zenithu (S4), ShyGus (S4), MercuryParadox (S4), miles1baseball (S4), MercuryParadox (S7)
 
-**6th - puppygirlmaple (7):** WinnerSkye (S3), ToontownOnline (S4), PresidentFleb (S4), JaqOnCraq (S4), azoof (S5), AHSOKATANOSTAN (S7), Andronify (S7)
-
 **6th - Ryfri (7):** sr8611 (S2), ShmeckleBoy (S2), Zebobo10 (S2), pkee (S2), zac083 (S3), rippersteveM5 (S3), stupidsylvia (S7)
 
 **6th - TehBaconBrawlerZ (7):** azoof (S3), sr8611 (S4), Kaddyn (S4), nug17 (S4), xCand (S7), wizarde (S7), Br8dy_ (S7)
+
+**6th - uhMaple (7):** WinnerSkye (S3), ToontownOnline (S4), PresidentFleb (S4), JaqOnCraq (S4), azoof (S5), AHSOKATANOSTAN (S7), Andronify (S7)
 
 **11th - ColdBac (6):** ironGilligan (S6), ShyGus (S6), TheRealHagrid (S6), Espik (S7), Ryfri (S7), dennnz (S7)
 
@@ -193,7 +193,7 @@
 
 **25th - Brodator (2):** Nuclearsugar (S5), Espik (S6)
 
-**25th - CommanderK22_ (2):** AtomicCrossbow (S5), lasdarling (S6)
+**25th - CommanderK22_ (2):** chromairis (S5), lasdarling (S6)
 
 **25th - dennnz (2):** Logan_S_ (S7), Aquacam (S7)
 
@@ -219,7 +219,7 @@
 
 **40th - AHSOKATANOSTAN (1):** Flcnt (S7)
 
-**40th - azoof (1):** puppygirlmaple (S5)
+**40th - azoof (1):** uhMaple (S5)
 
 **40th - BoltsInCharge (1):** Markedbooboy (S6)
 
@@ -273,13 +273,13 @@
 
 **5 Seasons (6):** Greeples (S1-S5), Markedbooboy (S1,S3-S6), wizarde (S1,S3,S5-S7), Andronify (S3-S7), JaqOnCraq (S3-S7), stupidsylvia (S3-S7)
 
-**4 Seasons (11):** jimmyjegs (S1-S4), zac083 (S1-S3,S6), Ryfri (S2-S4,S7), sr8611 (S2-S4,S6), 123SteveBob (S3-S6), 78ford (S3-S5,S7), Eluniel (S3-S6), MercuryParadox (S3-S4,S6-S7), omchris (S3-S5,S7), puppygirlmaple (S3-S5,S7), Zenithu (S3-S6)
+**4 Seasons (11):** jimmyjegs (S1-S4), zac083 (S1-S3,S6), Ryfri (S2-S4,S7), sr8611 (S2-S4,S6), 123SteveBob (S3-S6), 78ford (S3-S5,S7), Eluniel (S3-S6), MercuryParadox (S3-S4,S6-S7), omchris (S3-S5,S7), uhMaple (S3-S5,S7), Zenithu (S3-S6)
 
 **3 Seasons (12):** Kaddyn (S1,S4-S5), Biwitch (S2,S5-S6), Flohp (S2-S4), lexicuhl (S2-S3,S5), PresidentFleb (S2,S4-S5), azoof (S3-S5), Nuclearsugar (S3,S5,S7), catgirlharmony (S4,S6-S7), CommanderK22_ (S4-S6), Espik (S4,S6-S7), DevoyTTV (S5-S7), Logan_S_ (S5-S7)
 
 **2 Seasons (16):** AvyleZ (S1,S5), Big_Z60 (S1,S3), ethodog (S1-S2), Jordtim (S1,S3), rippersteveM5 (S1,S3), ToontownOnline (S1,S4), Flcnt (S2,S7), pkee (S2,S4), Zebobo10 (S2-S3), TheRealHagrid (S3,S6), WinnerSkye (S3-S4), xCand (S3,S7), ShyGus (S4,S6), Bluests (S5-S6), Brodator (S5-S6), ColdBac (S6-S7)
 
-**1 Season (35):** Jaceon02 (S1), RuneTactics (S1), spoocS_ (S1), AmbientDan (S2), OhMatias (S2), ShmeckleBoy (S2), Granbel (S3), winterf (S3), MarcusDoesMC (S4), marsbars1017 (S4), miles1baseball (S4), Nyxbee (S4), Allioideae (S5), AtomicCrossbow (S5), dolphinman_rl (S5), ObsidianFractal (S5), PokemonDude09 (S5), SharkeyJaws (S5), TheMainMiek (S5), Thermql (S5), Ullti (S5), BoltsInCharge (S6), gartbak (S6), greaneye (S6), ironGilligan (S6), KOZlegend (S6), lasdarling (S6), noktime (S6), Pacman_2022 (S6), AHSOKATANOSTAN (S7), Aquacam (S7), Br8dy_ (S7), Broseph (S7), dennnz (S7), hiyoumethod (S7)
+**1 Season (35):** Jaceon02 (S1), RuneTactics (S1), spoocS_ (S1), AmbientDan (S2), OhMatias (S2), ShmeckleBoy (S2), Granbel (S3), winterf (S3), MarcusDoesMC (S4), marsbars1017 (S4), miles1baseball (S4), Nyxbee (S4), Allioideae (S5), chromairis (S5), dolphinman_rl (S5), ObsidianFractal (S5), PokemonDude09 (S5), SharkeyJaws (S5), TheMainMiek (S5), Thermql (S5), Ullti (S5), BoltsInCharge (S6), gartbak (S6), greaneye (S6), ironGilligan (S6), KOZlegend (S6), lasdarling (S6), noktime (S6), Pacman_2022 (S6), AHSOKATANOSTAN (S7), Aquacam (S7), Br8dy_ (S7), Broseph (S7), dennnz (S7), hiyoumethod (S7)
 
 ---
 ### Debutants
@@ -288,11 +288,11 @@
 
 **S2 (12):** AmbientDan, Biwitch, Flcnt, Flohp, lexicuhl, OhMatias, pkee, PresidentFleb, Ryfri, ShmeckleBoy, sr8611, Zebobo10
 
-**S3 (17):** 123SteveBob, 78ford, Andronify, azoof, Eluniel, Granbel, JaqOnCraq, MercuryParadox, Nuclearsugar, omchris, puppygirlmaple, stupidsylvia, TheRealHagrid, WinnerSkye, winterf, xCand, Zenithu
+**S3 (17):** 123SteveBob, 78ford, Andronify, azoof, Eluniel, Granbel, JaqOnCraq, MercuryParadox, Nuclearsugar, omchris, stupidsylvia, TheRealHagrid, uhMaple, WinnerSkye, winterf, xCand, Zenithu
 
 **S4 (8):** catgirlharmony, CommanderK22_, Espik, MarcusDoesMC, marsbars1017, miles1baseball, Nyxbee, ShyGus
 
-**S5 (13):** Allioideae, AtomicCrossbow, Bluests, Brodator, DevoyTTV, dolphinman_rl, Logan_S_, ObsidianFractal, PokemonDude09, SharkeyJaws, TheMainMiek, Thermql, Ullti
+**S5 (13):** Allioideae, Bluests, Brodator, chromairis, DevoyTTV, dolphinman_rl, Logan_S_, ObsidianFractal, PokemonDude09, SharkeyJaws, TheMainMiek, Thermql, Ullti
 
 **S6 (9):** BoltsInCharge, ColdBac, gartbak, greaneye, ironGilligan, KOZlegend, lasdarling, noktime, Pacman_2022
 

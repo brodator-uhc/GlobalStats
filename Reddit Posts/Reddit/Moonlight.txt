@@ -11,9 +11,13 @@
 
 **S4: DJoee (4)**, *broccoliar (0), MichaelPlayMC (0), Stravilight (0)*
 
-**S5: Fcrm (4), Karliffu (5), Ninetals38 (1)**, *GuyNamedKreo (0)*
+**S5: Fcrm (4), KarlFlasagen (5), Ninetals38 (1)**, *GuyNamedKreo (0)*
 
 **S6: gmailol (6)**, *ItsShqky (2), RomeoG0401 (0)*
+
+**S7: ItsShqky (2), Lynxo (5)**, *KarlFlasagen (0), ShootingGoats (1)*
+
+**S8: brinkwhy (2), HellaJugDish (3)**
 
 ---
 ### Runner Ups
@@ -30,6 +34,10 @@
 
 **S6:** DogOfKrondor (0), HUQTER (8), Ryfri (2)
 
+**S7:** 4EyedSlime (1), IrishandProud (1), ItzBeeZ (0), omchris (0)
+
+**S8:** benidk (4), PresidentFleb (0)
+
 ---
 ### Most Kills
 
@@ -41,9 +49,13 @@
 
 **S4:** evuhlynx (7)
 
-**S5:** evuhlynx, Karliffu (5)
+**S5:** evuhlynx, KarlFlasagen (5)
 
 **S6:** HUQTER (8)
+
+**S7:** Lynxo (5)
+
+**S8:** Fcrm (5)
 
 ---
 ### Most Kills (Team)
@@ -56,9 +68,13 @@
 
 **S4:** acadiangel (0), CAMKART100 (0), evuhlynx (7), omchris (1)
 
-**S5:** Fcrm (4), GuyNamedKreo (0), Karliffu (5), Ninetals38 (1)
+**S5:** Fcrm (4), GuyNamedKreo (0), KarlFlasagen (5), Ninetals38 (1)
 
 **S6:** DogOfKrondor (0), HUQTER (8), Ryfri (2)
+
+**S7:** GodlySteal (1), grantfaker (1), LightingMC (3), RedDragonStar1 (4)
+
+**S8:** EndestroyerEpic (1), Fcrm (5) & ItsShqky (4), Stravilight (2) & kabobaa (4), RedDragonStar1 (2)
 
 ---
 ### First Damage
@@ -75,6 +91,10 @@
 
 **S6:** Kaismartypants (0:0:20)
 
+**S7:** Kaismartypants (0:0:29)
+
+**S8:** HellaJugDish (0:0:23)
+
 ---
 ### Ironman
 
@@ -89,6 +109,10 @@
 **S5:** Qmos (1:23:35)
 
 **S6:** CodeJoshua (1:26:6)
+
+**S7:** omchris (1:3:16)
+
+**S8:** afeqt (1:0:59)
 
 ---
 ### First Blood
@@ -105,6 +129,10 @@
 
 **S6:** JampoJohn (MineKG)
 
+**S7:** GodlySteal (CodeJoshua)
+
+**S8:** evuhlynx (RomeoG0401)
+
 ---
 ### First Death
 
@@ -120,108 +148,136 @@
 
 **S6:** MineKG (JampoJohn)
 
+**S7:** CodeJoshua (GodlySteal)
+
+**S8:** Valnius (Lava)
+
 ---
 ### Kills
 
-**1st - Fcrm (25):** _1mmortal_ (S1), ScaryPumpkinFace (S1), grantfaker (S2), DogOfKrondor (S2), Fhqntom_ (S2), IrishandProud (S2), MineKG (S2), boyyoo (S2), kabobaa (S2), HeyItsJBug (S3), Clemjo (S3), kabobaa (S3), ScaryPumpkinFace (S3), DevoyTTV (S3), Pgy (S3), AirInAirOut (S3), Broseph (S4), Ryfri (S4), Fearx_ (S5), DogOfKrondor (S5), MrMasterball (S5), m4ku (S5), EndestroyerEpic (S6), JampoJohn (S6), Ryfri (S6)
+**1st - Fcrm (34):** _1mmortal_ (S1), ScaryPumpkinFace (S1), grantfaker (S2), DogOfKrondor (S2), Fhqntom_ (S2), IrishandProud (S2), MineKG (S2), boyyoo (S2), kabobaa (S2), HeyItsJBug (S3), Clemjo (S3), kabobaa (S3), ScaryPumpkinFace (S3), DevoyTTV (S3), Pgy (S3), AirInAirOut (S3), Broseph (S4), Ryfri (S4), Fearx_ (S5), DogOfKrondor (S5), MrMasterball (S5), m4ku (S5), EndestroyerEpic (S6), JampoJohn (S6), Ryfri (S6), Stravilight (S7), SpaceFenix (S7), Fhqntom_ (S7), omchris (S7), ItzBeeZ (S8), BEANJEE (S8), grantfaker (S8), YellowVitt (S8), RedDragonStar1 (S8)
 
-**2nd - evuhlynx (12):** Stravilight (S4), ItsShqky (S4), ImChile (S4), HUQTER (S4), RomeoG0401 (S4), Fearx_ (S4), noktime (S4), BigJedo (S5), King_Aiden (S5), RomeoG0401 (S5), BEANJEE (S5), GuyNamedKreo (S5)
+**2nd - evuhlynx (13):** Stravilight (S4), ItsShqky (S4), ImChile (S4), HUQTER (S4), RomeoG0401 (S4), Fearx_ (S4), noktime (S4), BigJedo (S5), King_Aiden (S5), RomeoG0401 (S5), BEANJEE (S5), GuyNamedKreo (S5), RomeoG0401 (S8)
 
-**3rd - HUQTER (8):** Kaismartypants (S6), MichaelPlayMC (S6), EroseMC (S6), Karliffu (S6), FroztiSnowman (S6), GuyNamedKreo (S6), boyyoo (S6), Fcrm (S6)
+**2nd - kabobaa (13):** Blind4ndD34f (S2), Kaismartypants (S2), BoltsInCharge (S2), King_Aiden (S4), ShootingGoats (S4), strategy (S6), Kaismartypants (S7), HellaJugDish (S7), IrishandProud (S7), Fearx_ (S8), JampoJohn (S8), CodeJoshua (S8), Kaismartypants (S8)
 
-**4th - JampoJohn (7):** rae0vr (S1), DevoyTTV (S2), MichaelPlayMC (S5), St0rmplayz (S5), brinkwhy (S5), CAMKART100 (S5), MineKG (S6)
+**4th - ItsShqky (12):** zoeywithawhy (S2), MichaelPlayMC (S3), broccoliar (S4), SpaceFenix (S5), Sharkbob94349 (S6), DevoyTTV (S6), JampoJohn (S7), 4EyedSlime (S7), IyaIsMad (S8), natsuvi (S8), Charrlottie (S8), omchris (S8)
 
-**4th - Karliffu (7):** Random_Penguin72 (S5), boyyoo (S5), poWpaH (S5), evuhlynx (S5), Broseph (S5), ItsShqky (S6), IrishandProud (S6)
+**5th - HUQTER (11):** Kaismartypants (S6), MichaelPlayMC (S6), EroseMC (S6), KarlFlasagen (S6), FroztiSnowman (S6), GuyNamedKreo (S6), boyyoo (S6), Fcrm (S6), DogOfKrondor (S8), King_Aiden (S8), _1mmortal_ (S8)
 
-**6th - DevoyTTV (6):** broccoliar (S2), ItsShqky (S3), ArcticSeagull (S3), broccoliar (S3), grantfaker (S6), ItzBeeZ (S6)
+**6th - JampoJohn (9):** rae0vr (S1), DevoyTTV (S2), MichaelPlayMC (S5), St0rmplayz (S5), brinkwhy (S5), CAMKART100 (S5), MineKG (S6), BoltsInCharge (S8), boyyoo (S8)
 
-**6th - gmailol (6):** Bobbytheturtle (S6), vDyre (S6), omchris (S6), Bulbexe (S6), Fhqntom_ (S6), HUQTER (S6)
+**7th - LightingMC (8):** ShootingGoats (S2), JampoJohn (S2), GuyNamedKreo (S2), EroseMC (S3), Moonlitess (S5), evuhlynx (S7), Sharkbob94349 (S7), ItzBeeZ (S7)
 
-**6th - ItsShqky (6):** zoeywithawhy (S2), MichaelPlayMC (S3), broccoliar (S4), SpaceFenix (S5), Sharkbob94349 (S6), DevoyTTV (S6)
+**8th - KarlFlasagen (7):** Random_Penguin72 (S5), boyyoo (S5), poWpaH (S5), evuhlynx (S5), Broseph (S5), ItsShqky (S6), IrishandProud (S6)
 
-**6th - kabobaa (6):** Blind4ndD34f (S2), Kaismartypants (S2), BoltsInCharge (S2), King_Aiden (S4), ShootingGoats (S4), strategy (S6)
+**9th - DevoyTTV (6):** broccoliar (S2), ItsShqky (S3), ArcticSeagull (S3), broccoliar (S3), grantfaker (S6), ItzBeeZ (S6)
 
-**10th - ImChile (5):** Bobbytheturtle (S4), JampoJohn (S4), ScaryPumpkinFace (S4), kabobaa (S4), LightingMC (S5)
+**9th - gmailol (6):** Bobbytheturtle (S6), vDyre (S6), omchris (S6), Bulbexe (S6), Fhqntom_ (S6), HUQTER (S6)
 
-**10th - LightingMC (5):** ShootingGoats (S2), JampoJohn (S2), GuyNamedKreo (S2), EroseMC (S3), Moonlitess (S5)
+**9th - RedDragonStar1 (6):** KineticYT (S7), PresidentFleb (S7), benidk (S7), ShootingGoats (S7), Fhqntom_ (S8), LightingMC (S8)
 
-**12th - boyyoo (4):** JampoJohn (S1), LightingMC (S3), ItsJustSherm (S5), ItsShqky (S5)
+**9th - Stravilight (6):** vDyre (S2), LightingMC (S2), ScaryPumpkinFace (S2), ShootingGoats (S5), m4ku (S8), chromairis (S8)
 
-**12th - broccoliar (4):** boyyoo (S3), Blind4ndD34f (S3), vDyre (S3), CommanderK22_ (S5)
+**13th - benidk (5):** grantfaker (S7), Flcnt (S8), evuhlynx (S8), ItsShqky (S8), Fcrm (S8)
 
-**12th - DJoee (4):** DogOfKrondor (S4), grantfaker (S4), Pgy (S4), Bulbexe (S4)
+**13th - boyyoo (5):** JampoJohn (S1), LightingMC (S3), ItsJustSherm (S5), ItsShqky (S5), Fcrm (S7)
 
-**12th - Stravilight (4):** vDyre (S2), LightingMC (S2), ScaryPumpkinFace (S2), ShootingGoats (S5)
+**13th - broccoliar (5):** boyyoo (S3), Blind4ndD34f (S3), vDyre (S3), CommanderK22_ (S5), CAMKART100 (S7)
 
-**16th - Bulbexe (3):** omchris (S4), evuhlynx (S4), kabobaa (S6)
+**13th - ImChile (5):** Bobbytheturtle (S4), JampoJohn (S4), ScaryPumpkinFace (S4), kabobaa (S4), LightingMC (S5)
 
-**16th - CAMKART100 (3):** ImChile (S5), Stravilight (S5), CodeJoshua (S5)
+**13th - Lynxo (5):** brinkwhy (S7), BEANJEE (S7), MichaelPlayMC (S7), kabobaa (S7), boyyoo (S7)
 
-**16th - Fearx_ (3):** Karliffu (S4), boyyoo (S4), Blind4ndD34f (S5)
+**18th - DJoee (4):** DogOfKrondor (S4), grantfaker (S4), Pgy (S4), Bulbexe (S4)
 
-**16th - JustStefqn (3):** Fcrm (S1), MichaelPlayMC (S1), Dreamfall (S1)
+**18th - HellaJugDish (4):** _1mmortal_ (S7), EndestroyerEpic (S8), ScaryPumpkinFace (S8), HUQTER (S8)
 
-**16th - noktime (3):** vDyre (S4), Fcrm (S4), SpaceFenix (S4)
+**18th - m4ku (4):** ItzBeeZ (S5), JampoJohn (S5), GodlySteal (S7), GuyNamedKreo (S8)
 
-**16th - poWpaH (3):** kabobaa (S5), ADinoPlayingMC (S5), Qmos (S5)
+**21st - _1mmortal_ (3):** BoltsInCharge (S7), DogOfKrondor (S7), EroseMC (S8)
 
-**16th - Ryfri (3):** MrMasterball (S4), ScaryPumpkinFace (S6), CodeJoshua (S6)
+**21st - BoltsInCharge (3):** MichaelPlayMC (S2), AirInAirOut (S2), RomeoG0401 (S7)
 
-**23rd - AirInAirOut (2):** JampoJohn (S3), BEANJEE (S3)
+**21st - Bulbexe (3):** omchris (S4), evuhlynx (S4), kabobaa (S6)
 
-**23rd - BoltsInCharge (2):** MichaelPlayMC (S2), AirInAirOut (S2)
+**21st - CAMKART100 (3):** ImChile (S5), Stravilight (S5), CodeJoshua (S5)
 
-**23rd - Dreamfall (2):** Kaismartypants (S1), JustStefqn (S1)
+**21st - Fearx_ (3):** KarlFlasagen (S4), boyyoo (S4), Blind4ndD34f (S5)
 
-**23rd - grantfaker (2):** boyyoo (S1), acadiangel (S4)
+**21st - grantfaker (3):** boyyoo (S1), acadiangel (S4), m4ku (S7)
 
-**23rd - m4ku (2):** ItzBeeZ (S5), JampoJohn (S5)
+**21st - JustStefqn (3):** Fcrm (S1), MichaelPlayMC (S1), Dreamfall (S1)
 
-**23rd - Ninetals38 (2):** DogOfKrondor (S1), zoeywithawhy (S5)
+**21st - noktime (3):** vDyre (S4), Fcrm (S4), SpaceFenix (S4)
 
-**23rd - omchris (2):** Fhqntom_ (S4), BEANJEE (S6)
+**21st - poWpaH (3):** kabobaa (S5), ADinoPlayingMC (S5), Qmos (S5)
 
-**23rd - Pgy (2):** ArcticSeagull (S4), EndestroyerEpic (S4)
+**21st - Ryfri (3):** MrMasterball (S4), ScaryPumpkinFace (S6), CodeJoshua (S6)
 
-**23rd - ScaryPumpkinFace (2):** ItsShqky (S2), CAMKART100 (S4)
+**21st - ScaryPumpkinFace (3):** ItsShqky (S2), CAMKART100 (S4), afeqt (S8)
 
-**23rd - ShootingGoats (2):** Westcraft00 (S5), IrishandProud (S5)
+**21st - ShootingGoats (3):** Westcraft00 (S5), IrishandProud (S5), prosurfersflipp (S7)
 
-**33rd - ArcticSeagull (1):** Random_Penguin72 (S3)
+**21st - SpaceFenix (3):** MichaelPlayMC (S4), EroseMC (S7), broccoliar (S7)
 
-**33rd - CodeJoshua (1):** NickPlaysGames15 (S5)
+**34th - AirInAirOut (2):** JampoJohn (S3), BEANJEE (S3)
 
-**33rd - CommanderK22_ (1):** FroztiSnowman (S5)
+**34th - BEANJEE (2):** zoeywithawhy (S7), MangoPlayz (S8)
 
-**33rd - DogOfKrondor (1):** DevoyTTV (S5)
+**34th - brinkwhy (2):** MichaelPlayMC (S8), benidk (S8)
 
-**33rd - EndestroyerEpic (1):** broccoliar (S5)
+**34th - CodeJoshua (2):** NickPlaysGames15 (S5), prosurfersflipp (S8)
 
-**33rd - EroseMC (1):** Fhqntom_ (S5)
+**34th - Dreamfall (2):** Kaismartypants (S1), JustStefqn (S1)
 
-**33rd - Evzenitable (1):** Ninetals38 (S1)
+**34th - EndestroyerEpic (2):** broccoliar (S5), kabobaa (S8)
 
-**33rd - Fhqntom_ (1):** Pgy (S6)
+**34th - EroseMC (2):** Fhqntom_ (S5), DJoee (S8)
 
-**33rd - FroztiSnowman (1):** DogOfKrondor (S6)
+**34th - ItzBeeZ (2):** CAMKART100 (S6), PresidentFleb (S8)
 
-**33rd - GuyNamedKreo (1):** RomeoG0401 (S6)
+**34th - Ninetals38 (2):** DogOfKrondor (S1), zoeywithawhy (S5)
 
-**33rd - ItzBeeZ (1):** CAMKART100 (S6)
+**34th - omchris (2):** Fhqntom_ (S4), BEANJEE (S6)
 
-**33rd - MichaelPlayMC (1):** SuperToads64 (S5)
+**34th - Pgy (2):** ArcticSeagull (S4), EndestroyerEpic (S4)
 
-**33rd - Moonlitess (1):** EroseMC (S5)
+**45th - 4EyedSlime (1):** LightingMC (S7)
 
-**33rd - RomeoG0401 (1):** EndestroyerEpic (S5)
+**45th - ArcticSeagull (1):** Random_Penguin72 (S3)
 
-**33rd - SpaceFenix (1):** MichaelPlayMC (S4)
+**45th - CommanderK22_ (1):** FroztiSnowman (S5)
 
-**33rd - strategy (1):** Maybe_Puffer (S6)
+**45th - DogOfKrondor (1):** DevoyTTV (S5)
 
-**33rd - vDyre (1):** Fearx_ (S6)
+**45th - Evzenitable (1):** Ninetals38 (S1)
 
-**33rd - Westcraft00 (1):** grantfaker (S5)
+**45th - Fhqntom_ (1):** Pgy (S6)
+
+**45th - FroztiSnowman (1):** DogOfKrondor (S6)
+
+**45th - GodlySteal (1):** CodeJoshua (S7)
+
+**45th - GuyNamedKreo (1):** RomeoG0401 (S6)
+
+**45th - IrishandProud (1):** RedDragonStar1 (S7)
+
+**45th - MichaelPlayMC (1):** SuperToads64 (S5)
+
+**45th - Moonlitess (1):** EroseMC (S5)
+
+**45th - natsuvi (1):** Stravilight (S8)
+
+**45th - prosurfersflipp (1):** KarlFlasagen (S7)
+
+**45th - RomeoG0401 (1):** EndestroyerEpic (S5)
+
+**45th - strategy (1):** Maybe_Puffer (S6)
+
+**45th - vDyre (1):** Fearx_ (S6)
+
+**45th - Westcraft00 (1):** grantfaker (S5)
 
 ---
 ### PvE Deaths
@@ -230,6 +286,8 @@
 
 **Explosion (1):** grantfaker (S3)
 
+**Lava (1):** Valnius (S8)
+
 **Left (1):** GuyNamedKreo (S3)
 
 **Void (1):** kabobaa (S1)
@@ -237,17 +295,21 @@
 ---
 ### Participation
 
-**6 Seasons (7):** boyyoo (S1-S6), Fcrm (S1-S6), grantfaker (S1-S6), ItsShqky (S1-S6), JampoJohn (S1-S6), kabobaa (S1-S6), MichaelPlayMC (S1-S6)
+**8 Seasons (7):** boyyoo (S1-S8), Fcrm (S1-S8), grantfaker (S1-S8), ItsShqky (S1-S8), JampoJohn (S1-S8), kabobaa (S1-S8), MichaelPlayMC (S1-S8)
 
-**5 Seasons (2):** DogOfKrondor (S1-S2,S4-S6), ScaryPumpkinFace (S1-S4,S6)
+**7 Seasons (1):** DogOfKrondor (S1-S2,S4-S8)
 
-**4 Seasons (6):** IrishandProud (S1-S2,S5-S6), broccoliar (S2-S5), DevoyTTV (S2-S3,S5-S6), Fhqntom_ (S2,S4-S6), GuyNamedKreo (S2-S3,S5-S6), vDyre (S2-S4,S6)
+**6 Seasons (2):** ScaryPumpkinFace (S1-S4,S6,S8), Fhqntom_ (S2,S4-S8)
 
-**3 Seasons (13):** Kaismartypants (S1-S2,S6), Blind4ndD34f (S2-S3,S5), LightingMC (S2-S3,S5), ShootingGoats (S2,S4-S5), Stravilight (S2,S4-S5), BEANJEE (S3,S5-S6), EroseMC (S3,S5-S6), Pgy (S3-S4,S6), CAMKART100 (S4-S6), EndestroyerEpic (S4-S6), Fearx_ (S4-S6), Karliffu (S4-S6), RomeoG0401 (S4-S6)
+**5 Seasons (9):** IrishandProud (S1-S2,S5-S7), Kaismartypants (S1-S2,S6-S8), broccoliar (S2-S5,S7), GuyNamedKreo (S2-S3,S5-S6,S8), LightingMC (S2-S3,S5,S7-S8), Stravilight (S2,S4-S5,S7-S8), BEANJEE (S3,S5-S8), EroseMC (S3,S5-S8), RomeoG0401 (S4-S8)
 
-**2 Seasons (20):** Ninetals38 (S1,S5), AirInAirOut (S2-S3), MineKG (S2,S6), zoeywithawhy (S2,S5), ArcticSeagull (S3-S4), Random_Penguin72 (S3,S5), Bobbytheturtle (S4,S6), Broseph (S4-S5), Bulbexe (S4,S6), evuhlynx (S4-S5), HUQTER (S4,S6), ImChile (S4-S5), King_Aiden (S4-S5), MrMasterball (S4-S5), omchris (S4,S6), Ryfri (S4,S6), SpaceFenix (S4-S5), CodeJoshua (S5-S6), FroztiSnowman (S5-S6), ItzBeeZ (S5-S6)
+**4 Seasons (11):** DevoyTTV (S2-S3,S5-S6), ShootingGoats (S2,S4-S5,S7), vDyre (S2-S4,S6), CAMKART100 (S4-S7), EndestroyerEpic (S4-S6,S8), evuhlynx (S4-S5,S7-S8), Fearx_ (S4-S6,S8), KarlFlasagen (S4-S7), omchris (S4,S6-S8), CodeJoshua (S5-S8), ItzBeeZ (S5-S8)
 
-**1 Season (29):** _1mmortal_ (S1), Dreamfall (S1), Evzenitable (S1), JustStefqn (S1), rae0vr (S1), BoltsInCharge (S2), Clemjo (S3), gasosaurus518 (S3), HeyItsJBug (S3), acadiangel (S4), DJoee (S4), noktime (S4), ADinoPlayingMC (S5), BigJedo (S5), brinkwhy (S5), CommanderK22_ (S5), ItsJustSherm (S5), m4ku (S5), Moonlitess (S5), NickPlaysGames15 (S5), poWpaH (S5), Qmos (S5), St0rmplayz (S5), SuperToads64 (S5), Westcraft00 (S5), gmailol (S6), Maybe_Puffer (S6), Sharkbob94349 (S6), strategy (S6)
+**3 Seasons (10):** _1mmortal_ (S1,S7-S8), Blind4ndD34f (S2-S3,S5), BoltsInCharge (S2,S7-S8), zoeywithawhy (S2,S5,S7), Pgy (S3-S4,S6), HUQTER (S4,S6,S8), King_Aiden (S4-S5,S8), SpaceFenix (S4-S5,S7), brinkwhy (S5,S7-S8), m4ku (S5,S7-S8)
+
+**2 Seasons (19):** Ninetals38 (S1,S5), AirInAirOut (S2-S3), MineKG (S2,S6), ArcticSeagull (S3-S4), Random_Penguin72 (S3,S5), Bobbytheturtle (S4,S6), Broseph (S4-S5), Bulbexe (S4,S6), DJoee (S4,S8), ImChile (S4-S5), MrMasterball (S4-S5), Ryfri (S4,S6), FroztiSnowman (S5-S6), Sharkbob94349 (S6-S7), benidk (S7-S8), HellaJugDish (S7-S8), PresidentFleb (S7-S8), prosurfersflipp (S7-S8), RedDragonStar1 (S7-S8)
+
+**1 Season (36):** Dreamfall (S1), Evzenitable (S1), JustStefqn (S1), rae0vr (S1), Clemjo (S3), gasosaurus518 (S3), HeyItsJBug (S3), acadiangel (S4), noktime (S4), ADinoPlayingMC (S5), BigJedo (S5), CommanderK22_ (S5), ItsJustSherm (S5), Moonlitess (S5), NickPlaysGames15 (S5), poWpaH (S5), Qmos (S5), St0rmplayz (S5), SuperToads64 (S5), Westcraft00 (S5), gmailol (S6), Maybe_Puffer (S6), strategy (S6), 4EyedSlime (S7), GodlySteal (S7), KineticYT (S7), Lynxo (S7), afeqt (S8), Charrlottie (S8), chromairis (S8), Flcnt (S8), IyaIsMad (S8), MangoPlayz (S8), natsuvi (S8), Valnius (S8), YellowVitt (S8)
 
 ---
 ### Debutants
@@ -258,10 +320,14 @@
 
 **S3 (8):** ArcticSeagull, BEANJEE, Clemjo, EroseMC, gasosaurus518, HeyItsJBug, Pgy, Random_Penguin72
 
-**S4 (19):** acadiangel, Bobbytheturtle, Broseph, Bulbexe, CAMKART100, DJoee, EndestroyerEpic, evuhlynx, Fearx_, HUQTER, ImChile, Karliffu, King_Aiden, MrMasterball, noktime, omchris, RomeoG0401, Ryfri, SpaceFenix
+**S4 (19):** acadiangel, Bobbytheturtle, Broseph, Bulbexe, CAMKART100, DJoee, EndestroyerEpic, evuhlynx, Fearx_, HUQTER, ImChile, KarlFlasagen, King_Aiden, MrMasterball, noktime, omchris, RomeoG0401, Ryfri, SpaceFenix
 
 **S5 (16):** ADinoPlayingMC, BigJedo, brinkwhy, CodeJoshua, CommanderK22_, FroztiSnowman, ItsJustSherm, ItzBeeZ, m4ku, Moonlitess, NickPlaysGames15, poWpaH, Qmos, St0rmplayz, SuperToads64, Westcraft00
 
 **S6 (4):** gmailol, Maybe_Puffer, Sharkbob94349, strategy
+
+**S7 (9):** 4EyedSlime, benidk, GodlySteal, HellaJugDish, KineticYT, Lynxo, PresidentFleb, prosurfersflipp, RedDragonStar1
+
+**S8 (9):** afeqt, Charrlottie, chromairis, Flcnt, IyaIsMad, MangoPlayz, natsuvi, Valnius, YellowVitt
 
 ---

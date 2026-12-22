@@ -3,7 +3,7 @@
 ---
 ### Winners
 
-**S1: catgirlharmony (2), Karliffu (4)**
+**S1: catgirlharmony (2), KarlFlasagen (4)**
 
 **S2: m4ku (5), vynil (4), Zahkari (4)**, *Yveltql (0)*
 
@@ -15,7 +15,7 @@
 
 **S6: JosephCFC18 (4), Randehh (2)**
 
-**S7: Karliffu (1), Yveltql (2)**, *Pelycosaur (0)*
+**S7: KarlFlasagen (1), Yveltql (2)**, *Pelycosaur (0)*
 
 **S8: Kelawesome (3)**, *Jayzize (2)*
 
@@ -42,14 +42,14 @@
 
 **S8:** Captureee (2), MaxCringe (1)
 
-**S9:** alexnv (4), Karliffu (0), Mistrey (0), Yoshi687 (0)
+**S9:** alexnv (4), KarlFlasagen (0), Mistrey (0), Yoshi687 (0)
 
 **S10:** GetNicked (1), LinkThree (0), QuQuel (0)
 
 ---
 ### Most Kills
 
-**S1:** Karliffu (4)
+**S1:** KarlFlasagen (4)
 
 **S2:** m4ku (5)
 
@@ -72,7 +72,7 @@
 ---
 ### Most Kills (Team)
 
-**S1:** Karliffu (4), catgirlharmony (2)
+**S1:** KarlFlasagen (4), catgirlharmony (2)
 
 **S2:** m4ku (5), vynil (4), Yveltql (0), Zahkari (4)
 
@@ -191,7 +191,7 @@
 
 **2nd - strategy (15):** TorinFBF (S2), Fra49 (S3), Daffz (S3), qam022 (S3), zac083 (S3), brinkwhy (S3), Zahkari (S3), LinkThree (S5), TorinFBF (S5), Coward (S5), brinkwhy (S5), ScottPirie (S6), JosephCFC18 (S7), ArcticSeagull (S9), TacoDab (S10)
 
-**3rd - vynil (13):** JosephCFC18 (S1), alexnv (S2), Karliffu (S2), Jhnova (S2), Pelycosaur (S2), TacoDab (S6), Jayzize (S10), IsaacMT (S10), Codwhy (S10), Djmandude (S10), Thermql (S10), Yoshi687 (S10), GetNicked (S10)
+**3rd - vynil (13):** JosephCFC18 (S1), alexnv (S2), KarlFlasagen (S2), Jhnova (S2), Pelycosaur (S2), TacoDab (S6), Jayzize (S10), IsaacMT (S10), Codwhy (S10), Djmandude (S10), Thermql (S10), Yoshi687 (S10), GetNicked (S10)
 
 **4th - Yoshi687 (11):** Vetmire (S2), Brodator (S3), Vetmire (S3), Jayzize (S5), MajorDH (S5), Zahkari (S5), catgirlharmony (S6), strategy (S6), tescobagforlife (S7), Randehh (S7), alexnv (S7)
 
@@ -201,13 +201,13 @@
 
 **6th - Zahkari (8):** Yoshi687 (S2), Slooshyy (S2), JamestheDouglas (S2), qam022 (S2), Yveltql (S3), MaxEvasion (S3), ScottPirie (S3), Brodator (S6)
 
-**8th - Captureee (7):** GetNicked (S8), Jayzize (S8), Mistrey (S9), Karliffu (S9), tescobagforlife (S9), strategy (S9), MajorWoof (S10)
+**8th - Captureee (7):** GetNicked (S8), Jayzize (S8), Mistrey (S9), KarlFlasagen (S9), tescobagforlife (S9), strategy (S9), MajorWoof (S10)
 
-**8th - Jayzize (7):** qam022 (S4), JosephCFC18 (S4), ScottPirie (S4), brinkwhy (S6), zac083 (S6), Karliffu (S8), Captinn (S8)
+**8th - Jayzize (7):** qam022 (S4), JosephCFC18 (S4), ScottPirie (S4), brinkwhy (S6), zac083 (S6), KarlFlasagen (S8), Captinn (S8)
 
 **8th - JosephCFC18 (7):** TacoDab (S3), strategy (S3), Psykl0ne (S6), vynil (S6), Fra49 (S6), Jayzize (S6), Jayzize (S9)
 
-**8th - Karliffu (7):** alexnv (S1), tescobagforlife (S1), Yveltql (S1), vynil (S1), MaxEvasion (S7), tescobagforlife (S8), Brodator (S10)
+**8th - KarlFlasagen (7):** alexnv (S1), tescobagforlife (S1), Yveltql (S1), vynil (S1), MaxEvasion (S7), tescobagforlife (S8), Brodator (S10)
 
 **8th - MajorWoof (7):** Davidsid (S4), Zahkari (S4), Caydone (S5), Brodator (S5), strategy (S5), Yoshi687 (S9), Flcnt (S10)
 
@@ -217,7 +217,7 @@
 
 **13th - MaxEvasion (6):** Yveltql (S2), ScottPirie (S7), Psykl0ne (S7), Kaddyn (S9), Kelawesome (S9), alexnv (S9)
 
-**13th - ScottPirie (6):** m4ku (S3), vynil (S3), LinkThree (S3), Pelycosaur (S3), Karliffu (S3), Slooshyy (S3)
+**13th - ScottPirie (6):** m4ku (S3), vynil (S3), LinkThree (S3), Pelycosaur (S3), KarlFlasagen (S3), Slooshyy (S3)
 
 **13th - Vetmire (6):** RiseGR (S3), Slooshyy (S4), Ozzyowo (S4), Ozzyowo (S5), Thermql (S5), Yveltql (S10)
 
@@ -225,7 +225,7 @@
 
 **18th - Kelawesome (5):** strategy (S7), Pelycosaur (S7), zac083 (S8), Codwhy (S8), Captureee (S8)
 
-**20th - Pelycosaur (4):** strategy (S2), Karliffu (S4), JosephCFC18 (S5), Vetmire (S6)
+**20th - Pelycosaur (4):** strategy (S2), KarlFlasagen (S4), JosephCFC18 (S5), Vetmire (S6)
 
 **21st - Fra49 (3):** Thermql (S3), alexnv (S6), tescobagforlife (S10)
 
@@ -243,9 +243,9 @@
 
 **21st - Yveltql (3):** Pelycosaur (S4), TorinFBF (S7), Mistrey (S7)
 
-**21st - zac083 (3):** Karliffu (S6), Zahkari (S6), Yveltql (S6)
+**21st - zac083 (3):** KarlFlasagen (S6), Zahkari (S6), Yveltql (S6)
 
-**30th - Brodator (2):** Jayzize (S4), Karliffu (S5)
+**30th - Brodator (2):** Jayzize (S4), KarlFlasagen (S5)
 
 **30th - Captinn (2):** _Dieter (S8), ArcticSeagull (S8)
 
@@ -281,7 +281,7 @@
 
 **36th - SoupestGlobe (1):** alexnv (S8)
 
-**36th - Thermql (1):** Karliffu (S10)
+**36th - Thermql (1):** KarlFlasagen (S10)
 
 **36th - TonyEatWorld (1):** JosephCFC18 (S2)
 
@@ -305,7 +305,7 @@
 ---
 ### Participation
 
-**10 Seasons (3):** alexnv (S1-S10), JosephCFC18 (S1-S10), Karliffu (S1-S10)
+**10 Seasons (3):** alexnv (S1-S10), JosephCFC18 (S1-S10), KarlFlasagen (S1-S10)
 
 **9 Seasons (3):** tescobagforlife (S1-S5,S7-S10), Yveltql (S1-S7,S9-S10), TorinFBF (S2-S10)
 
@@ -328,7 +328,7 @@
 ---
 ### Debutants
 
-**S1 (18):** 123SteveBob, AJEvolved, alexnv, catgirlharmony, Davidsid, ERHDude, JamestheDouglas, JosephCFC18, Karliffu, Ozzyowo, qam022, Randehh, RiseGR, tescobagforlife, Thermql, vynil, xCand, Yveltql
+**S1 (18):** 123SteveBob, AJEvolved, alexnv, catgirlharmony, Davidsid, ERHDude, JamestheDouglas, JosephCFC18, KarlFlasagen, Ozzyowo, qam022, Randehh, RiseGR, tescobagforlife, Thermql, vynil, xCand, Yveltql
 
 **S2 (16):** Bofishkix, brinkwhy, Fra49, Jhnova, m4ku, MaxEvasion, Pelycosaur, ScottPirie, Slooshyy, strategy, TheSheepMasters, TonyEatWorld, TorinFBF, Vetmire, Yoshi687, Zahkari
 

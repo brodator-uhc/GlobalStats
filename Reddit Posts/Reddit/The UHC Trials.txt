@@ -5,7 +5,7 @@
 
 **S1: automavic (0), Boomblade60 (0), ChainingVermin2 (1), natsuvi (0)**
 
-**S2: cherryblawsom (0), evuhlynx (2), SOAKLE (0), Spongey (0)**
+**S2: cherryblawsom (0), evuhlynx (2), soakle (0), Spongey (0)**
 
 **S3: BoltsInCharge (0), evuhlynx (13), Fcrm (0), TheSlimeBrother (0)**
 
@@ -180,7 +180,7 @@
 
 **Lava (2):** omchris (S3), evuhlynx (S4)
 
-**Vex (2):** rae0vr (S2), Karliffu (S3)
+**Vex (2):** rae0vr (S2), KarlFlasagen (S3)
 
 **Burning (1):** omchris (S1)
 
@@ -205,16 +205,16 @@
 
 **2 Seasons (20):** benidk (S1-S2), Boomblade60 (S1,S3), cherryblawsom (S1-S2), Greeples (S1-S2), HalfLechuga (S1-S2), lasdarling (S1-S2), natsuvi (S1-S2), noktime (S1,S3), Bobbytheturtle (S2,S5), CommanderK22_ (S2,S5), grantfaker (S3-S4), ImChile (S3,S5), ProGirlGamer (S3,S5), SmolHatChild (S3-S4), swishduck (S3,S5), BEANJEE (S4-S5), boyyoo (S4-S5), ChrisCD (S4-S5), Cooooldude (S4-S5), EndestroyerEpic (S4-S5)
 
-**1 Season (53):** Agentad (S1), automavic (S1), bayweafs (S1), Bornyo (S1), Codwhy (S1), Glarza (S1), LoafOZ (S1), Markedbooboy (S1), Ryfri (S1), ThisIsHab (S1), Andronify (S2), CharizOVO (S2), Cloversss (S2), CodeJoshua (S2), flintflint04 (S2), MercuryParadox (S2), Ninetals38 (S2), rae0vr (S2), Scringus (S2), skyzfy (S2), SOAKLE (S2), Spongey (S2), Fearx_ (S3), ItsShqky (S3), Karliffu (S3), RiseGR (S3), ScaryPumpkinFace (S3), TehBaconBrawlerZ (S3), Xstevey (S3), 4EyedSlime (S4), Blarkslol (S4), ItsLittleT (S4), MineKG (S4), Sfqkeur_ (S4), SharkeyJaws (S4), Aquacam (S5), auradiplo (S5), brinkwhy (S5), DevoyTTV (S5), Fifty_Two (S5), GamingStarr (S5), Hecticity (S5), justacarrot_ (S5), KineticYT (S5), kirbey (S5), MrMeineck (S5), NevTheDev (S5), poWpaH (S5), Progrer (S5), TheDuckistLink (S5), Zakkeagle (S5), zCent (S5), zoeywithawhy (S5)
+**1 Season (53):** Agentad (S1), automavic (S1), bayweafs (S1), Bornyo (S1), Codwhy (S1), Glarza (S1), LoafOZ (S1), Markedbooboy (S1), Ryfri (S1), ThisIsHab (S1), Andronify (S2), CharizOVO (S2), Cloversss (S2), CodeJoshua (S2), flintflint04 (S2), MercuryParadox (S2), Ninetals38 (S2), rae0vr (S2), Scringus (S2), skyzfy (S2), soakle (S2), Spongey (S2), Fearx_ (S3), ItsShqky (S3), KarlFlasagen (S3), RiseGR (S3), ScaryPumpkinFace (S3), TehBaconBrawlerZ (S3), Xstevey (S3), 4EyedSlime (S4), Blarkslol (S4), ItsLittleT (S4), MineKG (S4), Sfqkeur_ (S4), SharkeyJaws (S4), Aquacam (S5), auradiplo (S5), brinkwhy (S5), DevoyTTV (S5), Fifty_Two (S5), GamingStarr (S5), Hecticity (S5), justacarrot_ (S5), KineticYT (S5), kirbey (S5), MrMeineck (S5), NevTheDev (S5), poWpaH (S5), Progrer (S5), TheDuckistLink (S5), Zakkeagle (S5), zCent (S5), zoeywithawhy (S5)
 
 ---
 ### Debutants
 
 **S1 (38):** Agentad, AirInAirOut, automavic, bayweafs, benidk, BoltsInCharge, Boomblade60, Bornyo, broccoliar, ChainingVermin2, cherryblawsom, Codwhy, evuhlynx, Fcrm, fruitlogic, Glarza, Greeples, GuyNamedKreo, HalfLechuga, Kaismartypants, lasdarling, LipGlossica, LoafOZ, Markedbooboy, MichaelPlayMC, natsuvi, noktime, omchris, Ryfri, Sharkbob94349, ShootingGoats, SpaceFenix, Stravilight, TheSlimeBrother, ThisIsHab, Ullti, Westcraft00, ZebraPantz
 
-**S2 (17):** _1mmortal_, Andronify, Bobbytheturtle, CAMKART100, CharizOVO, Cloversss, CodeJoshua, CommanderK22_, flintflint04, Kaimaxon, MercuryParadox, Ninetals38, rae0vr, Scringus, skyzfy, SOAKLE, Spongey
+**S2 (17):** _1mmortal_, Andronify, Bobbytheturtle, CAMKART100, CharizOVO, Cloversss, CodeJoshua, CommanderK22_, flintflint04, Kaimaxon, MercuryParadox, Ninetals38, rae0vr, Scringus, skyzfy, soakle, Spongey
 
-**S3 (13):** DJoee, Fearx_, grantfaker, ImChile, ItsShqky, Karliffu, ProGirlGamer, RiseGR, ScaryPumpkinFace, SmolHatChild, swishduck, TehBaconBrawlerZ, Xstevey
+**S3 (13):** DJoee, Fearx_, grantfaker, ImChile, ItsShqky, KarlFlasagen, ProGirlGamer, RiseGR, ScaryPumpkinFace, SmolHatChild, swishduck, TehBaconBrawlerZ, Xstevey
 
 **S4 (11):** 4EyedSlime, BEANJEE, Blarkslol, boyyoo, ChrisCD, Cooooldude, EndestroyerEpic, ItsLittleT, MineKG, Sfqkeur_, SharkeyJaws
 

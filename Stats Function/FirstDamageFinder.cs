@@ -4,7 +4,7 @@ namespace StatsAnalyzer
 {
     public class FirstDamageFinder
     {
-        public static void GetFirstDamage(List<GlobalStats> globalStatsList, RedditPosts redditPosts, List<StatsList> firstDamageList, 
+        public static void GetFirstDamage(List<GlobalStats> globalStatsList, RedditPosts redditPosts, List<IronmanFDList> firstDamageList, 
             SeasonInfo seasonInfo, String seasonNumberPost, IXLRange firstDamageRange, IXLCell firstDamageTimeCell)
         {
             String firstDamagePost = "**S" + seasonNumberPost + ":** ";
@@ -14,8 +14,19 @@ namespace StatsAnalyzer
                 string firstDamage = firstDamageCell.GetString();
                 if (seasonInfo.IsCrossoverSeason == false)
                 {
+                    if (!firstDamageTimeCell.GetString().Equals(""))
+                    {
+                        int hour = int.Parse(firstDamageTimeCell.GetString());
+                        int minute = int.Parse(firstDamageTimeCell.CellRight().GetString());
+                        int seconds = int.Parse(firstDamageTimeCell.CellRight(2).GetString());
+                        DateTime time = new(DateTime.Today.Year, DateTime.Today.Month, DateTime.Today.Day, hour,minute,seconds);
+                        firstDamageList.Add(new IronmanFDList(seasonInfo, firstDamage, time));
+                    } else
+                    {
+                        DateTime time = new(DateTime.Today.Year, DateTime.Today.Month, DateTime.Today.Day, 0,0,0);
+                        firstDamageList.Add(new IronmanFDList(seasonInfo, firstDamage, time));
+                    }
                     GlobalStats.UpdateFirstDamages(globalStatsList, firstDamage);
-                    firstDamageList.Add(new StatsList(seasonInfo, firstDamage));
                 }
                 firstDamagePost = firstDamagePost + firstDamage + ", ";
             }

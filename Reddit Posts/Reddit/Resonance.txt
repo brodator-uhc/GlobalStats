@@ -75,7 +75,7 @@
 
 **8th - acadiangel (3):** noktime (S1), Bobbytheturtle (S1), alexnv (S1)
 
-**8th - CHANGA (3):** boyyoo (S1), Karliffu (S1), BoltsInCharge (S2)
+**8th - CHANGA (3):** boyyoo (S1), KarlFlasagen (S1), BoltsInCharge (S2)
 
 **8th - DJoee (3):** EroseMC (S1), Fcrm (S1), gasosaurus518 (S2)
 
@@ -115,7 +115,7 @@
 
 **17th - kabobaa (1):** CodeJoshua (S1)
 
-**17th - Karliffu (1):** zCent (S1)
+**17th - KarlFlasagen (1):** zCent (S1)
 
 **17th - MrMasterball (1):** JampoJohn (S1)
 
@@ -129,12 +129,12 @@
 
 **2 Seasons (19):** _1mmortal_ (S1-S2), BEANJEE (S1-S2), boyyoo (S1-S2), brinkwhy (S1-S2), CAMKART100 (S1-S2), CHANGA (S1-S2), CodeJoshua (S1-S2), DJoee (S1-S2), EroseMC (S1-S2), evuhlynx (S1-S2), FroztiSnowman (S1-S2), grantfaker (S1-S2), HUQTER (S1-S2), JampoJohn (S1-S2), kabobaa (S1-S2), MichaelPlayMC (S1-S2), noktime (S1-S2), ScaryPumpkinFace (S1-S2), ShootingGoats (S1-S2)
 
-**1 Season (36):** acadiangel (S1), AirInAirOut (S1), alexnv (S1), Bobbytheturtle (S1), Br8dy_ (S1), broccoliar (S1), Broseph (S1), CommanderK22_ (S1), DevoyTTV (S1), EndestroyerEpic (S1), Fcrm (S1), GodlySteal (S1), Hecticity (S1), ItzBeeZ (S1), Karliffu (S1), Lighte (S1), MrMasterball (S1), OOGAABOOGA3 (S1), poWpaH (S1), PresidentFleb (S1), SpaceFenix (S1), St0rmplayz (S1), Westcraft00 (S1), zCent (S1), Zebobo10 (S1), _carn (S2), 4EyedSlime (S2), BoltsInCharge (S2), dahii (S2), gasosaurus518 (S2), HellaJugDish (S2), IrishandProud (S2), Kaismartypants (S2), LightingMC (S2), omchris (S2), Sharkbob94349 (S2)
+**1 Season (36):** acadiangel (S1), AirInAirOut (S1), alexnv (S1), Bobbytheturtle (S1), Br8dy_ (S1), broccoliar (S1), Broseph (S1), CommanderK22_ (S1), DevoyTTV (S1), EndestroyerEpic (S1), Fcrm (S1), GodlySteal (S1), Hecticity (S1), ItzBeeZ (S1), KarlFlasagen (S1), Lighte (S1), MrMasterball (S1), OOGAABOOGA3 (S1), poWpaH (S1), PresidentFleb (S1), SpaceFenix (S1), St0rmplayz (S1), Westcraft00 (S1), zCent (S1), Zebobo10 (S1), _carn (S2), 4EyedSlime (S2), BoltsInCharge (S2), dahii (S2), gasosaurus518 (S2), HellaJugDish (S2), IrishandProud (S2), Kaismartypants (S2), LightingMC (S2), omchris (S2), Sharkbob94349 (S2)
 
 ---
 ### Debutants
 
-**S1 (44):** _1mmortal_, acadiangel, AirInAirOut, alexnv, BEANJEE, Bobbytheturtle, boyyoo, Br8dy_, brinkwhy, broccoliar, Broseph, CAMKART100, CHANGA, CodeJoshua, CommanderK22_, DevoyTTV, DJoee, EndestroyerEpic, EroseMC, evuhlynx, Fcrm, FroztiSnowman, GodlySteal, grantfaker, Hecticity, HUQTER, ItzBeeZ, JampoJohn, kabobaa, Karliffu, Lighte, MichaelPlayMC, MrMasterball, noktime, OOGAABOOGA3, poWpaH, PresidentFleb, ScaryPumpkinFace, ShootingGoats, SpaceFenix, St0rmplayz, Westcraft00, zCent, Zebobo10
+**S1 (44):** _1mmortal_, acadiangel, AirInAirOut, alexnv, BEANJEE, Bobbytheturtle, boyyoo, Br8dy_, brinkwhy, broccoliar, Broseph, CAMKART100, CHANGA, CodeJoshua, CommanderK22_, DevoyTTV, DJoee, EndestroyerEpic, EroseMC, evuhlynx, Fcrm, FroztiSnowman, GodlySteal, grantfaker, Hecticity, HUQTER, ItzBeeZ, JampoJohn, kabobaa, KarlFlasagen, Lighte, MichaelPlayMC, MrMasterball, noktime, OOGAABOOGA3, poWpaH, PresidentFleb, ScaryPumpkinFace, ShootingGoats, SpaceFenix, St0rmplayz, Westcraft00, zCent, Zebobo10
 
 **S2 (11):** _carn, 4EyedSlime, BoltsInCharge, dahii, gasosaurus518, HellaJugDish, IrishandProud, Kaismartypants, LightingMC, omchris, Sharkbob94349
 

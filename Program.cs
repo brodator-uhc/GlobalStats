@@ -1,5 +1,6 @@
 ﻿using ClosedXML.Excel;
 using StatsAnalyzer;
+Directory.SetCurrentDirectory(AppContext.BaseDirectory);
 
 // If 1 calculates list of round gaps
 // If 2 calculates list of global gaps
@@ -8,7 +9,7 @@ using StatsAnalyzer;
 // If 5 calculates trivia stats
 int Statfunction = 4;
 // Player to analyze for the stats sheet
-String playerStats = "Flcnt";
+String playerStats = "Brodator";
 // Select the stat doc for global stats
 // 1 for reddit
 // 2 for non-reddit
@@ -150,6 +151,9 @@ else if (Statfunction == 4)
     List<PveCausesList> pveCausesList = [];
     List<MethodList> methodList = [];
     List<GamemodesList> gamemodesList = [];
+    List<TeammatesList> teammatesList = [];
+    List<VersionList> versionList = [];
+    List<EpisodeList> episodeList = [];
     List<TeamTypeList> teamTypeList = [];
     List<RostersList> rostersList = [];
     List<RostersList> rostersListNR = [];
@@ -162,8 +166,8 @@ else if (Statfunction == 4)
     //Variables for the stats list
     List<KillsList> killsList = [];
     List<TeamsList> teamsList = [];
-    List<StatsList> firstDamageList = [];
-    List<StatsList> ironmanList = [];
+    List<IronmanFDList> firstDamageList = [];
+    List<IronmanFDList> ironmanList = [];
     List<StatsList> pveDeathList = [];
     List<StatsList> firstDeathList = [];
     List<StatsList> firstBloodList = [];
@@ -234,7 +238,7 @@ else if (Statfunction == 4)
             }
 
             //Get the gamemode and team type list for the season
-            ScenarioFinder.GetScenarios(gamemodesList, teamTypeList, seasonInfo);
+            ScenarioFinder.GetScenarios(gamemodesList, teamTypeList, teammatesList, versionList, episodeList, seasonInfo);
 
             //Get the teams for the season
             //Skips FFA seasons since no teams
@@ -322,8 +326,8 @@ else if (Statfunction == 4)
 
     //Takes all the lists and adds them to new docs to save
     DataExporter.SaveRoundList(roundList, pveCausesList, methodList, gamemodesList, teamTypeList, rostersList, rostersListNR, postFolder);
-    DataExporter.SaveRoundDebut(roundDebutsList, roundDebutsListNR, postFolder);
-    DataExporter.SaveGlobalStats(globalStatsList, killRecordsList, postFolder);
+    DataExporter.SaveGlobalStats(globalStatsList, killRecordsList, rostersList, rostersListNR, roundDebutsList, roundDebutsListNR, postFolder);
+    DataExporter.SaveTriviaStats(globalStatsList, roundList, rostersList, killsList, teamsList, firstDamageList, ironmanList, pveDeathList, firstDeathList, firstBloodList, topFragList, runnerUpList, aliveList, winList, teammatesList, versionList, episodeList, postFolder);
     DataExporter.SaveCompiledStats(killsList, teamsList, firstDamageList, ironmanList, pveDeathList, firstDeathList, firstBloodList, topFragList, runnerUpList, aliveList, winList, postFolder);
 
     Console.ForegroundColor = ConsoleColor.Green;

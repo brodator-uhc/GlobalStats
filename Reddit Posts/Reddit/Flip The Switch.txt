@@ -60,7 +60,7 @@
 
 **S12:** CodeJoshua (0), Flcnt (1), poWpaH (2)
 
-**S13:** Charrlottie (2), Karliffu (1)
+**S13:** Charrlottie (2), KarlFlasagen (1)
 
 **S14:** benidk (4), broccoliar (1)
 
@@ -275,9 +275,9 @@
 
 **4th - Captinn (19):** kirbey (S4), Fourbitplayer (S8), Kaddyn (S8), Dawncy (S10), Fourbitplayer (S10), Fcrm (S11), SpaceFenix (S11), ItsShqky (S11), DJoee (S11), 4EyedSlime (S11), benidk (S11), Gorgerous (S12), WolfeXCIX (S12), poWpaH (S12), Flcnt (S12), Randehh (S14), Gorgerous (S14), broccoliar (S14), benidk (S14)
 
-**5th - Glarza (17):** Captinn (S2), poWpaH (S2), ItzIgglesPiggles (S2), Stravilight (S3), nFang (S4), Fcrm (S4), Vetmire (S4), Codwhy (S6), Cqson (S9), TayUHC (S9), nFang (S10), Randehh (S13), SpaceFenix (S13), DJoee (S13), Charrlottie (S13), Karliffu (S15), Vetmire (S15)
+**5th - Glarza (17):** Captinn (S2), poWpaH (S2), ItzIgglesPiggles (S2), Stravilight (S3), nFang (S4), Fcrm (S4), Vetmire (S4), Codwhy (S6), Cqson (S9), TayUHC (S9), nFang (S10), Randehh (S13), SpaceFenix (S13), DJoee (S13), Charrlottie (S13), KarlFlasagen (S15), Vetmire (S15)
 
-**6th - DJoee (16):** poWpaH (S9), hazel_doe (S9), wizarde (S9), azoof (S10), Eluniel (S10), CodeJoshua (S10), Karliffu (S10), FrostBros (S10), Gorgerous (S10), _Dieter (S10), azoof (S11), ADinoPlayingMC (S13), FrostBros (S13), Eluniel (S13), TheSlimeBrother (S13), Lighte (S15)
+**6th - DJoee (16):** poWpaH (S9), hazel_doe (S9), wizarde (S9), azoof (S10), Eluniel (S10), CodeJoshua (S10), KarlFlasagen (S10), FrostBros (S10), Gorgerous (S10), _Dieter (S10), azoof (S11), ADinoPlayingMC (S13), FrostBros (S13), Eluniel (S13), TheSlimeBrother (S13), Lighte (S15)
 
 **6th - SpaceFenix (16):** Brodator (S4), broccoliar (S4), NickPlaysGames15 (S4), ShyGus (S4), natsuvi (S4), Dawncy (S5), MaxEvasion (S5), Lsnce (S7), Charrlottie (S7), TehBaconBrawlerZ (S7), CipherKai (S10), xDiversity (S10), broccoliar (S11), PresidentFleb (S13), MaxEvasion (S13), PresidentFleb (S14)
 
@@ -285,11 +285,11 @@
 
 **8th - Vetmire (15):** Stravilight (S2), ItsShqky (S4), Charrlottie (S4), ImChile (S5), CodeJoshua (S5), Zcin (S5), Yveltql (S5), ItsShqky (S7), kirbey (S7), pigghetti (S9), ColdBac (S14), NickPlaysGames15 (S14), Randehh (S15), _Fost_ (S15), Chasmic (S15)
 
-**10th - CipherKai (14):** Brodator (S7), Stravilight (S7), NickPlaysGames15 (S7), Fcrm (S7), brinniex (S7), Kaddyn (S7), SpaceFenix (S7), ElGavinoSupremo (S7), Gorgerous (S8), Brodator (S8), CodeJoshua (S9), Karliffu (S9), Jahrod (S9), ZebraPantz (S10)
+**10th - CipherKai (14):** Brodator (S7), Stravilight (S7), NickPlaysGames15 (S7), Fcrm (S7), brinniex (S7), Kaddyn (S7), SpaceFenix (S7), ElGavinoSupremo (S7), Gorgerous (S8), Brodator (S8), CodeJoshua (S9), KarlFlasagen (S9), Jahrod (S9), ZebraPantz (S10)
 
 **10th - poWpaH (14):** Rebelghost (S2), LoafOZ (S4), SpaceFenix (S5), ZebraPantz (S5), commitstaxfraud (S5), broccoliar (S5), Fourbitplayer (S7), Pelycosaur (S7), ElGavinoSupremo (S8), Zevulpes (S9), ZebraPantz (S9), ItsShqky (S9), OhMatias (S12), PresidentFleb (S12)
 
-**12th - ShyGus (13):** Pelycosaur (S4), TayUHC (S5), Captinn (S5), Jahrod (S5), wizarde (S5), poWpaH (S5), CHAINGE (S13), Greeples (S13), Rohcket (S13), Karliffu (S13), Charrlottie (S15), CodeJoshua (S15), DJoee (S15)
+**12th - ShyGus (13):** Pelycosaur (S4), TayUHC (S5), Captinn (S5), Jahrod (S5), wizarde (S5), poWpaH (S5), CHAINGE (S13), Greeples (S13), Rohcket (S13), KarlFlasagen (S13), Charrlottie (S15), CodeJoshua (S15), DJoee (S15)
 
 **12th - ZebraPantz (13):** Fourbitplayer (S2), Codwhy (S2), Chrominize (S2), Charrlottie (S3), Fcrm (S3), CodeJoshua (S4), 4EyedSlime (S4), TayUHC (S4), Codwhy (S5), Charrlottie (S5), ElGavinoSupremo (S5), ItzIgglesPiggles (S5), Kaddyn (S9)
 
@@ -311,7 +311,7 @@
 
 **22nd - FrostBros (6):** TayUHC (S3), wizarde (S3), broccoliar (S6), AvyleZ (S6), kirbey (S10), ColdBac (S13)
 
-**22nd - Karliffu (6):** Jahrod (S10), Cqson (S10), CodeJoshua (S12), benidk (S13), WackoFlipper (S15), Gorgerous (S15)
+**22nd - KarlFlasagen (6):** Jahrod (S10), Cqson (S10), CodeJoshua (S12), benidk (S13), WackoFlipper (S15), Gorgerous (S15)
 
 **22nd - Pelycosaur (6):** Jahrod (S3), MaxEvasion (S4), aalaan (S6), Bofishkix (S7), SpaceFenix (S9), Fourbitplayer (S9)
 
@@ -351,7 +351,7 @@
 
 **42nd - AdonisGaming (3):** Jahrod (S6), FrostBros (S6), Kaddyn (S6)
 
-**42nd - azoof (3):** Karliffu (S11), NickPlaysGames15 (S11), MaxEvasion (S14)
+**42nd - azoof (3):** KarlFlasagen (S11), NickPlaysGames15 (S11), MaxEvasion (S14)
 
 **42nd - Brocko (3):** kirbey (S1), ImChile (S1), ADinoPlayingMC (S1)
 
@@ -417,7 +417,7 @@
 
 **65th - egl_ (1):** CHAINGE (S5)
 
-**65th - Flcnt (1):** Karliffu (S12)
+**65th - Flcnt (1):** KarlFlasagen (S12)
 
 **65th - JamestheDouglas (1):** Caffeindiazepine (S1)
 
@@ -467,7 +467,7 @@
 
 **7 Seasons (4):** Dawncy (S1-S3,S5-S7,S10), Pelycosaur (S1,S3-S7,S9), _Dieter (S5-S8,S10-S12), DJoee (S9-S15)
 
-**6 Seasons (5):** _Fost_ (S2-S3,S6-S8,S15), Kaddyn (S6-S9,S13-S14), Jordtim (S8-S12,S14), WackoFlipper (S8,S10-S12,S14-S15), Karliffu (S9-S13,S15)
+**6 Seasons (5):** _Fost_ (S2-S3,S6-S8,S15), Kaddyn (S6-S9,S13-S14), Jordtim (S8-S12,S14), WackoFlipper (S8,S10-S12,S14-S15), KarlFlasagen (S9-S13,S15)
 
 **5 Seasons (7):** Chrominize (S1-S3,S6,S13), FrostBros (S3,S6,S10,S13-S14), CHAINGE (S5-S7,S10,S13), DarrenBGP (S5,S7,S11-S12,S15), TehBaconBrawlerZ (S5-S7,S10,S15), Eluniel (S10-S11,S13-S15), benidk (S11-S15)
 
@@ -498,7 +498,7 @@
 
 **S8 (5):** Gorgerous, Jordtim, Microus, Sharkbob94349, WackoFlipper
 
-**S9 (5):** cherryblawsom, DJoee, Karliffu, pigghetti, Zevulpes
+**S9 (5):** cherryblawsom, DJoee, KarlFlasagen, pigghetti, Zevulpes
 
 **S10 (3):** azoof, Eluniel, turicake
 

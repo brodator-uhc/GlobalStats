@@ -25,7 +25,7 @@
 ---
 ### Most Kills
 
-**S1:** AdobeNerd, AtomicCrossbow, JaqOnCraq (3)
+**S1:** AdobeNerd, chromairis, JaqOnCraq (3)
 
 **S2:** Jorgeeay (3)
 
@@ -101,7 +101,7 @@
 
 **5th - AdobeNerd (3):** Sneaky26 (S1), Fcrm (S1), violetwow (S1)
 
-**5th - AtomicCrossbow (3):** Wilsonkong (S1), HyperTotodile (S1), AdobeNerd (S1)
+**5th - chromairis (3):** Wilsonkong (S1), HyperTotodile (S1), AdobeNerd (S1)
 
 **5th - JaqOnCraq (3):** xExtro (S1), TheRealHagrid (S1), krangxd (S1)
 
@@ -115,9 +115,9 @@
 
 **10th - HyperTotodile (2):** HigmanFreud (S1), LoafOZ (S2)
 
-**10th - LexTank (2):** AtomicCrossbow (S3), FerreMC (S3)
+**10th - LexTank (2):** chromairis (S3), FerreMC (S3)
 
-**10th - xExtro (2):** AtomicCrossbow (S1), NeededCheese (S1)
+**10th - xExtro (2):** chromairis (S1), NeededCheese (S1)
 
 **10th - ZebraPantz (2):** Andronify (S2), violetwow (S2)
 
@@ -151,14 +151,14 @@
 
 **3 Seasons (6):** Andronify (S1-S2,S4), Djmandude (S1-S3), Fcrm (S1-S2,S4), Frxnkey (S1-S3), krangxd (S1-S3), violetwow (S1-S3)
 
-**2 Seasons (8):** AtomicCrossbow (S1,S3), HyperTotodile (S1-S2), JaqOnCraq (S1,S4), NeededCheese (S1-S2), Codwhy (S2-S3), FerreMC (S3-S4), natsuvi (S3-S4), Sharkbob94349 (S3-S4)
+**2 Seasons (8):** chromairis (S1,S3), HyperTotodile (S1-S2), JaqOnCraq (S1,S4), NeededCheese (S1-S2), Codwhy (S2-S3), FerreMC (S3-S4), natsuvi (S3-S4), Sharkbob94349 (S3-S4)
 
 **1 Season (19):** AdobeNerd (S1), HigmanFreud (S1), Sneaky26 (S1), TheRealHagrid (S1), Wilsonkong (S1), xExtro (S1), Caydone (S2), Diisu (S2), Jorgeeay (S2), Chugabunga (S3), InProper (S3), LexTank (S3), Zcin (S3), brinkwhy (S4), CipherKai (S4), FrostBros (S4), ikyy (S4), ItzRealMe (S4), St0rmplayz (S4)
 
 ---
 ### Debutants
 
-**S1 (18):** AdobeNerd, Andronify, AtomicCrossbow, Djmandude, Fcrm, Frxnkey, HigmanFreud, HyperTotodile, JaqOnCraq, krangxd, LoafOZ, NeededCheese, Sneaky26, TheRealHagrid, violetwow, Wilsonkong, xExtro, ZebraPantz
+**S1 (18):** AdobeNerd, Andronify, chromairis, Djmandude, Fcrm, Frxnkey, HigmanFreud, HyperTotodile, JaqOnCraq, krangxd, LoafOZ, NeededCheese, Sneaky26, TheRealHagrid, violetwow, Wilsonkong, xExtro, ZebraPantz
 
 **S2 (4):** Caydone, Codwhy, Diisu, Jorgeeay
 

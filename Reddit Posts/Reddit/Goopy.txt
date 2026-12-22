@@ -30,7 +30,7 @@
 
 **S2:** Brodator (1), CrowJRC (0), kalleina (0), PresidentFleb (1)
 
-**S3:** Karliffu (4), Pelycosaur (1), poWpaH (3)
+**S3:** KarlFlasagen (4), Pelycosaur (1), poWpaH (3)
 
 **S4:** _Fost_ (0), ShyGus (1), ZebraPantz (0)
 
@@ -42,7 +42,7 @@
 
 **S8:** ArcticSeagull (1), BoltsInCharge (3), SpaceFenix (1)
 
-**S9:** evuhlynx (1), Karliffu (0), ShootingGoats (0), wizarde (0)
+**S9:** evuhlynx (1), KarlFlasagen (0), ShootingGoats (0), wizarde (0)
 
 **S10:** _1mmortal_ (2), ArcticSeagull (0), ScaryPumpkinFace (1)
 
@@ -53,7 +53,7 @@
 
 **S2:** acadiangel, Pelycosaur (5)
 
-**S3:** Karliffu (4)
+**S3:** KarlFlasagen (4)
 
 **S4:** TayUHC (4)
 
@@ -76,7 +76,7 @@
 
 **S2:** aalaan (0), acadiangel (5), Pelycosaur (5), TayUHC (0)
 
-**S3:** poWpaH (3), Karliffu (4), Pelycosaur (1)
+**S3:** poWpaH (3), KarlFlasagen (4), Pelycosaur (1)
 
 **S4:** Captinn (3), pigghetti (2), TayUHC (4)
 
@@ -189,9 +189,9 @@
 
 **1st - alexnv (20):** BoltsInCharge (S6), Markedbooboy (S6), ScaryPumpkinFace (S6), CommanderK22_ (S6), benidk (S6), Psykl0ne (S6), TehBaconBrawlerZ (S6), CodeJoshua (S6), Westcraft00 (S7), Bobbytheturtle (S7), Blarkslol (S7), broccoliar (S9), TehBaconBrawlerZ (S9), Stravilight (S10), SmolHatChild (S10), Hecticity (S10), Flcnt (S10), ScaryPumpkinFace (S10), Fcrm (S10), _1mmortal_ (S10)
 
-**2nd - 4EyedSlime (11):** nFang (S3), Jayzize (S3), LoafOZ (S4), ZachMcD (S4), Greeples (S6), zCent (S8), ArcticSeagull (S10), Karliffu (S10), JustNolan (S10), ItzBeeZ (S10), AirInAirOut (S10)
+**2nd - 4EyedSlime (11):** nFang (S3), Jayzize (S3), LoafOZ (S4), ZachMcD (S4), Greeples (S6), zCent (S8), ArcticSeagull (S10), KarlFlasagen (S10), JustNolan (S10), ItzBeeZ (S10), AirInAirOut (S10)
 
-**3rd - benidk (10):** ArcticSeagull (S5), CodeJoshua (S5), Stravilight (S6), MercuryParadox (S6), vynil (S6), JampoJohn (S9), Bobbytheturtle (S9), BoltsInCharge (S9), Karliffu (S9), boyyoo (S10)
+**3rd - benidk (10):** ArcticSeagull (S5), CodeJoshua (S5), Stravilight (S6), MercuryParadox (S6), vynil (S6), JampoJohn (S9), Bobbytheturtle (S9), BoltsInCharge (S9), KarlFlasagen (S9), boyyoo (S10)
 
 **3rd - Hecticity (10):** broccoliar (S7), CommanderK22_ (S7), ScaryPumpkinFace (S7), Greeples (S8), 4EyedSlime (S8), Bobbytheturtle (S8), SpaceFenix (S8), wizarde (S9), grantfaker (S9), ItzBeeZ (S9)
 
@@ -223,7 +223,7 @@
 
 **17th - Kaddyn (5):** Ryfri (S7), Broseph (S7), evuhlynx (S7), _Dieter (S7), ArcticSeagull (S8)
 
-**17th - Karliffu (5):** ItsShqky (S3), FrostBros (S3), SpaceFenix (S3), poWpaH (S3), poWpaH (S4)
+**17th - KarlFlasagen (5):** ItsShqky (S3), FrostBros (S3), SpaceFenix (S3), poWpaH (S3), poWpaH (S4)
 
 **17th - Ryfri (5):** Stravilight (S7), _1mmortal_ (S7), ShootingGoats (S9), 4EyedSlime (S9), kabobaa (S9)
 
@@ -235,7 +235,7 @@
 
 **23rd - BoltsInCharge (4):** CAMKART100 (S8), Kaddyn (S8), Hecticity (S8), evuhlynx (S9)
 
-**23rd - Caydone (4):** Brodator (S1), MaxEvasion (S3), TayUHC (S3), Karliffu (S3)
+**23rd - Caydone (4):** Brodator (S1), MaxEvasion (S3), TayUHC (S3), KarlFlasagen (S3)
 
 **23rd - CipherKai (4):** emi1iano (S4), Zcin (S4), BoltsInCharge (S7), acadiangel (S7)
 
@@ -263,7 +263,7 @@
 
 **29th - Stravilight (3):** 4EyedSlime (S5), DogOfKrondor (S6), Hecticity (S7)
 
-**29th - ZachMcD (3):** Bofishkix (S4), Karliffu (S4), ArcticSeagull (S4)
+**29th - ZachMcD (3):** Bofishkix (S4), KarlFlasagen (S4), ArcticSeagull (S4)
 
 **40th - _1mmortal_ (2):** DevoyTTV (S10), BEANJEE (S10)
 
@@ -353,7 +353,7 @@
 
 **5 Seasons (3):** SpaceFenix (S1-S4,S8), _1mmortal_ (S5-S8,S10), benidk (S5-S7,S9-S10)
 
-**4 Seasons (20):** 78ford (S1-S4), acadiangel (S1-S2,S5,S7), Kaismartypants (S1,S6-S7,S10), PresidentFleb (S1-S3,S9), TayUHC (S1-S4), Vetmire (S1-S4), wizarde (S1-S2,S7,S9), Fcrm (S2,S5-S6,S10), ZebraPantz (S2,S4,S8-S9), DevoyTTV (S3,S7,S9-S10), Glarza (S3-S4,S6,S9), Karliffu (S3-S4,S9-S10), TehBaconBrawlerZ (S3,S5-S6,S9), Bobbytheturtle (S5,S7-S9), alexnv (S6-S7,S9-S10), BoltsInCharge (S6-S9), broccoliar (S6-S7,S9-S10), ScaryPumpkinFace (S6-S7,S9-S10), SmolHatChild (S6,S8-S10), Hecticity (S7-S10)
+**4 Seasons (20):** 78ford (S1-S4), acadiangel (S1-S2,S5,S7), Kaismartypants (S1,S6-S7,S10), PresidentFleb (S1-S3,S9), TayUHC (S1-S4), Vetmire (S1-S4), wizarde (S1-S2,S7,S9), Fcrm (S2,S5-S6,S10), ZebraPantz (S2,S4,S8-S9), DevoyTTV (S3,S7,S9-S10), Glarza (S3-S4,S6,S9), KarlFlasagen (S3-S4,S9-S10), TehBaconBrawlerZ (S3,S5-S6,S9), Bobbytheturtle (S5,S7-S9), alexnv (S6-S7,S9-S10), BoltsInCharge (S6-S9), broccoliar (S6-S7,S9-S10), ScaryPumpkinFace (S6-S7,S9-S10), SmolHatChild (S6,S8-S10), Hecticity (S7-S10)
 
 **3 Seasons (19):** _Fost_ (S1,S3-S4), Dawncy (S1,S3-S4), Fourbitplayer (S1-S3), kalleina (S1-S2,S4), MaxEvasion (S1-S3), Pelycosaur (S1-S3), Ryfri (S1,S7,S9), xRosss (S1-S3), Captinn (S2-S4), Jahrod (S2-S4), natsuvi (S3-S4,S8), poWpaH (S3-S4,S6), _Dieter (S5-S7), Blarkslol (S5-S7), CodeJoshua (S5-S6,S8), evuhlynx (S6-S7,S9), Greeples (S6-S8), Markedbooboy (S6-S8), CAMKART100 (S8-S10)
 
@@ -368,7 +368,7 @@
 
 **S2 (10):** Captinn, Codwhy, CrowJRC, Davidsid, egl_, Fcrm, Jahrod, nFang, Zcin, ZebraPantz
 
-**S3 (15):** _ChrisMS, Bofishkix, Charrlottie, commitstaxfraud, DevoyTTV, FrostBros, Glarza, ItsShqky, Jayzize, Karliffu, LoafOZ, natsuvi, poWpaH, ShyGus, TehBaconBrawlerZ
+**S3 (15):** _ChrisMS, Bofishkix, Charrlottie, commitstaxfraud, DevoyTTV, FrostBros, Glarza, ItsShqky, Jayzize, KarlFlasagen, LoafOZ, natsuvi, poWpaH, ShyGus, TehBaconBrawlerZ
 
 **S4 (7):** cherryblawsom, CipherKai, emi1iano, hazel_doe, olivieh, Stravilight, ZachMcD
 

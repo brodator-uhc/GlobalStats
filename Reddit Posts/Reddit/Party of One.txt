@@ -373,7 +373,7 @@
 
 **5th - TehBaconBrawlerZ (23):** Greeples (S6), Markedbooboy (S6), buttergolem1 (S6), aalaan (S6), ethodog (S6), Markedbooboy (S13), Fourbitplayer (S14), SmolHatChild (S14), DogOfKrondor (S14), Jahrod (S14), Kaddyn (S15), fruitlogic (S15), Klobb (S15), SmolHatChild (S17), MercuryParadox (S17), rippersteveM5 (S18a), Kaddyn (S18a), AirInAirOut (S18a), Ninetals38 (S18a), Rohcket (S18b), ShootingGoats (S18b), Nuclearsugar (S19), DancersTalon (S19)
 
-**6th - AirInAirOut (16):** DogOfKrondor (S16), lexicuhl (S17), TehBaconBrawlerZ (S17), CodeJoshua (S17), CrowJRC (S17), Klobb (S18a), brodioh (S18a), fruitlogic (S18a), Rohcket (S18a), Karliffu (S18b), CrowJRC (S18b), JDwb (S18b), fruitlogic (S18b), Greeples (S19), SmolHatChild (S20), Klobb (S20)
+**6th - AirInAirOut (16):** DogOfKrondor (S16), lexicuhl (S17), TehBaconBrawlerZ (S17), CodeJoshua (S17), CrowJRC (S17), Klobb (S18a), brodioh (S18a), fruitlogic (S18a), Rohcket (S18a), KarlFlasagen (S18b), CrowJRC (S18b), JDwb (S18b), fruitlogic (S18b), Greeples (S19), SmolHatChild (S20), Klobb (S20)
 
 **7th - ethodog (14):** SmolHatChild (S6), CodeJoshua (S6), FieryFate (S6), Dj8ninja (S6), rippersteveM5 (S6), Markedbooboy (S10), Charrlottie (S10), Compieuter (S11), buttergolem1 (S11), MeadowMoos (S11), Kaddyn (S11), TehBaconBrawlerZ (S11), fruitlogic (S11), lexicuhl (S11)
 
@@ -451,7 +451,7 @@
 
 **42nd - JDwb (1):** TehBaconBrawlerZ (S18b)
 
-**42nd - Karliffu (1):** Ullti (S18b)
+**42nd - KarlFlasagen (1):** Ullti (S18b)
 
 **42nd - Keelando (1):** WaXmAn24 (S6)
 
@@ -567,7 +567,7 @@
 
 **2 Seasons (18):** JamestheDouglas (S1-S2), kalleina (S2,S4), SmearBear (S3,S7), wibbol (S3,S5), Klanke (S4,S19), tooooobin (S4-S5), 78ford (S7,S12), Ghaosty (S8,S12), Jordtim (S8-S9), PrinceSix (S8,S10), Klickacat (S9,S20), JoshC2 (S14,S16), InsertDotJpeg (S15,S18a), kirbey (S15,S18a), Codwhy (S16,S19), brodioh (S18a,S20), Demomaker (S18a,S20), Nikikula (S19-S20)
 
-**1 Season (18):** Regifloat (S1), AyeeSammy (S2), ThePeridotKnight (S2), Zevulpes (S7), chloesad (S8), illuminaja (S8), BardMain2 (S9), BreakSalad (S11), Calliwags (S12), NikoAnimation (S12), LocSen (S13), TommySuX (S13), Cyonal (S14), Dactus_ (S16), PatrickTN_ (S16), 3Dspoders (S18b), JDwb (S18b), Karliffu (S18b)
+**1 Season (18):** Regifloat (S1), AyeeSammy (S2), ThePeridotKnight (S2), Zevulpes (S7), chloesad (S8), illuminaja (S8), BardMain2 (S9), BreakSalad (S11), Calliwags (S12), NikoAnimation (S12), LocSen (S13), TommySuX (S13), Cyonal (S14), Dactus_ (S16), PatrickTN_ (S16), 3Dspoders (S18b), JDwb (S18b), KarlFlasagen (S18b)
 
 ---
 ### Debutants
@@ -608,7 +608,7 @@
 
 **S18a (3):** brodioh, Demomaker, Ninetals38
 
-**S18b (5):** 3Dspoders, JDwb, Karliffu, ShootingGoats, Ullti
+**S18b (5):** 3Dspoders, JDwb, KarlFlasagen, ShootingGoats, Ullti
 
 **S19 (1):** Nikikula
 

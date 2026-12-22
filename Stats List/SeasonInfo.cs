@@ -9,6 +9,9 @@ namespace StatsAnalyzer
         public DateTime SeasonDate { get; set; }
         public String SeasonGamemodes { get; set; }
         public String SeasonTeamType { get; set; }
+        public String SeasonVersion { get; set; }
+        public String SeasonEpisodes { get; set; }
+        public String SeasonTeammates { get; set; }
         public int SeasonSize { get; set; }
         public int SeasonTeamSize { get; set; }
         public bool IsFFA { get; set; }
@@ -22,6 +25,9 @@ namespace StatsAnalyzer
             SeasonDate = roundPage.Cell(2, firstDataColumn).GetDateTime();
             SeasonGamemodes = roundPage.Cell(4, firstDataColumn).GetString();
             SeasonTeamType = roundPage.Cell(3, firstDataColumn + 1).GetString();
+            SeasonVersion = roundPage.Cell(3, firstDataColumn + 2).GetFormattedString().Trim();
+            SeasonEpisodes = roundPage.Cell(2, firstDataColumn + 1).GetString();
+            SeasonTeammates = roundPage.Cell(3, firstDataColumn).GetString();
             SeasonSize = 0;
             SeasonTeamSize = 0;
             IsFFA = roundPage.Cell(3, firstDataColumn + 1).GetString().Equals("FFA");

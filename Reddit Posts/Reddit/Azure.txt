@@ -11,11 +11,11 @@
 
 **S4: JasonBPE (5)**
 
-**S5: Coward (3), Pensul (1)**, *sigilyph (2), SpheaI (0)*
+**S5: Coward (3), Pensul (1)**, *ItsPollop (0), sigilyph (2)*
 
 **S6: Fictional (1)**
 
-**S7: JasonBPE (3), sigilyph (0), SpheaI (1)**, *ChainingVermin2 (1), DyeItTight (0), Fictional (0), MercuryParadox (3), MinecrafNinja (0)*
+**S7: ItsPollop (1), JasonBPE (3), sigilyph (0)**, *ChainingVermin2 (1), DyeItTight (0), Fictional (0), MercuryParadox (3), MinecrafNinja (0)*
 
 **S8: SoulRawr (5)**
 
@@ -152,11 +152,11 @@
 
 **S4:** N/A
 
-**S5:** babyhiccups (3), ChainingVermin2 (0), cherryblawsom (3), Sorvent (0) & Coward (3), Pensul (1), sigilyph (2), SpheaI (0)
+**S5:** babyhiccups (3), ChainingVermin2 (0), cherryblawsom (3), Sorvent (0) & Coward (3), Pensul (1), sigilyph (2), ItsPollop (0)
 
 **S6:** N/A
 
-**S7:** ChainingVermin2 (1), DyeItTight (0), Fictional (0), JasonBPE (3), MercuryParadox (3), MinecrafNinja (0), sigilyph (0), SpheaI (1)
+**S7:** ChainingVermin2 (1), DyeItTight (0), Fictional (0), JasonBPE (3), MercuryParadox (3), MinecrafNinja (0), sigilyph (0), ItsPollop (1)
 
 **S8:** N/A
 
@@ -201,7 +201,7 @@
 
 **S5:** Sorvent (0:2:17)
 
-**S6:** SpheaI (0:3:50)
+**S6:** ItsPollop (0:3:50)
 
 **S7:** chloesad (0:4:53)
 
@@ -385,11 +385,11 @@
 
 **3rd - JustNolan (15):** JasonBPE (S3), ItsColinn (S12a), commitstaxfraud (S12a), ColdBac (S12a), swishduck (S16), braidenOW (S16), brinkwhy (S16), natsuvi (S16), Spongey (S16), FrostBros (S16), SpaceFenix (S18), MaxEvasion (S20), GamerNthn (S20), skrunklee (S20), automavic (S20)
 
-**4th - fruitberries (13):** Potsie (S8), FrostBros (S10), Chasmic (S10), Potsie (S10), ItsColinn (S10), Centrios (S11), Daltun (S11), Kelawesome (S14), AmandaWest (S14), flameorb (S14), MercuryParadox (S14), Caydone (S14), puppygirlmaple (S20)
+**4th - fruitberries (13):** Potsie (S8), FrostBros (S10), Chasmic (S10), Potsie (S10), ItsColinn (S10), Centrios (S11), Daltun (S11), Kelawesome (S14), AmandaWest (S14), flameorb (S14), MercuryParadox (S14), Caydone (S14), uhMaple (S20)
 
-**4th - Spongey (13):** DrSliced (S12b), Arich (S12b), ItsColinn (S12b), kirbey (S13), marcusmtm (S15), Jayzize (S16), zCent (S17), _1mmortal_ (S20), JahMuis (S20), _1mmortal_ (S21), SpheaI (S21), commitstaxfraud (S21), mekolame (S21)
+**4th - Spongey (13):** DrSliced (S12b), Arich (S12b), ItsColinn (S12b), kirbey (S13), marcusmtm (S15), Jayzize (S16), zCent (S17), _1mmortal_ (S20), JahMuis (S20), _1mmortal_ (S21), ItsPollop (S21), commitstaxfraud (S21), mekolame (S21)
 
-**4th - Zudoia (13):** iRyciL (S2), SpheaI (S2), ConBeanJones (S2), ChainingVermin2 (S2), ItsColinn (S2), VyperMC (S3), EndFlame (S3), Fieryz (S3), Sorvent (S5), fruitberries (S9), _Vivac (S9), sigilyph (S9), Coward (S9)
+**4th - Zudoia (13):** iRyciL (S2), ItsPollop (S2), ConBeanJones (S2), ChainingVermin2 (S2), ItsColinn (S2), VyperMC (S3), EndFlame (S3), Fieryz (S3), Sorvent (S5), fruitberries (S9), _Vivac (S9), sigilyph (S9), Coward (S9)
 
 **7th - marcusmtm (12):** frogsella (S11), ColdBac (S11), CipherKai (S11), swishduck (S14), Codwhy (S15), AHSOKATANOSTAN (S15), Hecticity (S18), Greeples (S18), swishduck (S19), aalaan (S19), Iplayball (S20), ColdBac (S20)
 
@@ -425,9 +425,9 @@
 
 **21st - natsuvi (7):** cherryblawsom (S14), benidk (S14), zCent (S16), Daltun (S16), 4EyedSlime (S16), Austronomical (S20), Gorgerous (S20)
 
-**24th - Centrios (6):** smellay (S3), SpheaI (S3), vegis (S3), sigilyph (S3), ConBeanJones (S3), ChainingVermin2 (S9)
+**24th - Centrios (6):** smellay (S3), ItsPollop (S3), vegis (S3), sigilyph (S3), ConBeanJones (S3), ChainingVermin2 (S9)
 
-**24th - Iplayball (6):** JustNolan (S3), MercuryParadox (S4), Pelemelee (S4), SpheaI (S5), SpheaI (S6), Coward (S6)
+**24th - Iplayball (6):** JustNolan (S3), MercuryParadox (S4), Pelemelee (S4), ItsPollop (S5), ItsPollop (S6), Coward (S6)
 
 **24th - lexicuhl (6):** Potsie (S12a), Kaismartypants (S12a), olivieh (S13), _Fost_ (S15), CipherKai (S20), JustNolan (S20)
 
@@ -473,7 +473,7 @@
 
 **41st - Jayzize (4):** Zahkari (S12a), DrSliced (S13), megatallicayer (S20), Normoh (S20)
 
-**41st - JRjoos (4):** loveletterss (S1), Zahkari (S1), SpheaI (S1), cherryblawsom (S10)
+**41st - JRjoos (4):** loveletterss (S1), Zahkari (S1), ItsPollop (S1), cherryblawsom (S10)
 
 **49th - Codwhy (3):** ColdBac (S15), Fictional (S16), HshSlinginSlashr (S17)
 
@@ -509,6 +509,8 @@
 
 **59th - HigmanFreud (2):** DJoee (S12a), Jayzize (S12b)
 
+**59th - ItsPollop (2):** IceshardEleven (S7), YellowVitt (S21)
+
 **59th - Normoh (2):** Spongey (S13), xCand (S20)
 
 **59th - Pelemelee (2):** Centrios (S4), GoldenNs (S4)
@@ -518,8 +520,6 @@
 **59th - Rawkeyy (2):** cherryblawsom (S11), MinecrafNinja (S11)
 
 **59th - ShyGus (2):** Arich (S11), Sorvent (S11)
-
-**59th - SpheaI (2):** IceshardEleven (S7), YellowVitt (S21)
 
 **59th - srtortuga (2):** loveletterss (S9), Zahkari (S9)
 
@@ -575,9 +575,9 @@
 
 **78th - Plushy33 (1):** commitstaxfraud (S17)
 
-**78th - puppygirlmaple (1):** Fictional (S20)
-
 **78th - SiahStone (1):** Ryfri (S14)
+
+**78th - uhMaple (1):** Fictional (S20)
 
 **78th - xCand (1):** Brodator (S20)
 
@@ -637,7 +637,7 @@
 
 **8 Seasons (4):** ConBeanJones (S1-S4,S6-S7,S13-S14), Iplayball (S2-S6,S9,S18,S20), Fcrm (S11-S14,S18-S20), Kaismartypants (S11-S15,S20-S21)
 
-**7 Seasons (8):** SpheaI (S1-S3,S5-S7,S21), IceshardEleven (S2-S4,S6-S8,S20), JahMuis (S2-S5,S13,S17,S20), fruitberries (S8-S11,S14,S16,S20), CipherKai (S11,S12b,S14-S15,S17-S18,S20), marcusmtm (S11,S14-S15,S17-S20), GamerNthn (S12a-S14,S18,S20-S21), Codwhy (S13-S19)
+**7 Seasons (8):** ItsPollop (S1-S3,S5-S7,S21), IceshardEleven (S2-S4,S6-S8,S20), JahMuis (S2-S5,S13,S17,S20), fruitberries (S8-S11,S14,S16,S20), CipherKai (S11,S12b,S14-S15,S17-S18,S20), marcusmtm (S11,S14-S15,S17-S20), GamerNthn (S12a-S14,S18,S20-S21), Codwhy (S13-S19)
 
 **6 Seasons (11):** JRjoos (S1,S4,S6,S8,S10-S11), MercuryParadox (S3-S4,S7,S14,S16,S20), stupidgirltv (S3,S5,S8,S18-S20), MinecrafNinja (S6-S7,S11,S13-S14,S17), Kelawesome (S11-S14,S20), MaxEvasion (S11-S12b,S17-S18,S20), commitstaxfraud (S12a-S12b,S14-S15,S17,S21), Jayzize (S12a-S14,S16,S20), natsuvi (S12b,S14-S17,S20), 4EyedSlime (S16-S21), SpaceFenix (S16-S21)
 
@@ -649,12 +649,12 @@
 
 **2 Seasons (30):** loveletterss (S1,S9), DjSprayK (S2-S3), Fieryz (S3,S8), Abdalain (S4,S8), babyhiccups (S4-S5), chloesad (S7,S11), _Vivac (S8-S9), SoulRawr (S8-S9), srtortuga (S9,S11), handpicked (S10-S11), ShyGus (S10-S11), SiahStone (S11,S14), Broseph (S12a-S12b), HigmanFreud (S12a-S12b), DrSliced (S12b-S13), AsianCheatCode (S13-S14), benidk (S13-S14), flameorb (S13-S14), TehBaconBrawlerZ (S14,S17), _Fost_ (S15,S20), Digitale (S16-S17), Plushy33 (S16-S17), skrunklee (S16,S20), ThisIsHab (S16,S21), CodeJoshua (S18,S20), automavic (S19-S20), Arradir (S20-S21), ProGirlGamer (S20-S21), TonyEatWorld (S20-S21), wizarde (S20-S21)
 
-**1 Season (42):** _JJL (S1), allena (S1), DerkThePig (S1), VisionSkillz (S1), iRyciL (S2), ParkMc (S2), EndFlame (S3), Magiclz (S3), vegis (S3), VyperMC (S3), Pelemelee (S4), Triazale (S4), BlackGarrett (S5), heyitskylie (S5), Pensul (S5), wtbarce (S5), cynnamon (S9), Fensua (S10), guccibulletvest (S10), PenguinBagels (S10), frogsella (S11), azoof (S12b), BardMain2 (S12b), Cyndic (S13), lasdarling (S13), Zevulpes (S13), AmandaWest (S14), colbay (S14), Chandiggitydog (S15), Blxckinq (S16), ToontownOnline (S17), Hecticity (S18), 5kylord (S20), Brodator (S20), Cyclops (S20), megatallicayer (S20), Ozzyowo (S20), puppygirlmaple (S20), Ratchet6859 (S20), yistv2 (S20), mekolame (S21), YellowVitt (S21)
+**1 Season (42):** _JJL (S1), allena (S1), DerkThePig (S1), VisionSkillz (S1), iRyciL (S2), ParkMc (S2), EndFlame (S3), Magiclz (S3), vegis (S3), VyperMC (S3), Pelemelee (S4), Triazale (S4), BlackGarrett (S5), heyitskylie (S5), Pensul (S5), wtbarce (S5), cynnamon (S9), Fensua (S10), guccibulletvest (S10), PenguinBagels (S10), frogsella (S11), azoof (S12b), BardMain2 (S12b), Cyndic (S13), lasdarling (S13), Zevulpes (S13), AmandaWest (S14), colbay (S14), Chandiggitydog (S15), Blxckinq (S16), ToontownOnline (S17), Hecticity (S18), 5kylord (S20), Brodator (S20), Cyclops (S20), megatallicayer (S20), Ozzyowo (S20), Ratchet6859 (S20), uhMaple (S20), yistv2 (S20), mekolame (S21), YellowVitt (S21)
 
 ---
 ### Debutants
 
-**S1 (14):** _JJL, allena, ChainingVermin2, ConBeanJones, DerkThePig, Fictional, JRjoos, loveletterss, sigilyph, smellay, Sorvent, SpheaI, VisionSkillz, Zahkari
+**S1 (14):** _JJL, allena, ChainingVermin2, ConBeanJones, DerkThePig, Fictional, ItsPollop, JRjoos, loveletterss, sigilyph, smellay, Sorvent, VisionSkillz, Zahkari
 
 **S2 (9):** DjSprayK, IceshardEleven, Iplayball, iRyciL, ItsColinn, JahMuis, JasonBPE, ParkMc, Zudoia
 
@@ -694,7 +694,7 @@
 
 **S19 (1):** automavic
 
-**S20 (12):** 5kylord, Arradir, Brodator, Cyclops, megatallicayer, Ozzyowo, ProGirlGamer, puppygirlmaple, Ratchet6859, TonyEatWorld, wizarde, yistv2
+**S20 (12):** 5kylord, Arradir, Brodator, Cyclops, megatallicayer, Ozzyowo, ProGirlGamer, Ratchet6859, TonyEatWorld, uhMaple, wizarde, yistv2
 
 **S21 (2):** mekolame, YellowVitt
 

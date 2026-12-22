@@ -21,7 +21,7 @@
 
 **S9: brinkwhy (7)**, *Tunaisheree (0)*
 
-**S10: brinkwhy (5)**, *Karliffu (0), lasdarling (0), Stravilight (0)*
+**S10: brinkwhy (5)**, *KarlFlasagen (0), lasdarling (0), Stravilight (0)*
 
 **S11: DevoyTTV (9), Rebelghost (3)**, *_Fost_ (1), Julse (0)*
 
@@ -231,7 +231,7 @@
 
 **13th - Flcnt (7):** Dredex (S4), ArcticSeagull (S4), StoneZey (S4), ItsShqky (S6), Superjimyeah (S7), Lsnce (S11), poWpaH (S11)
 
-**15th - _1mmortal_ (6):** Captinn (S6), ArcticSeagull (S6), MangoPlayz (S6), Stravilight (S6), Karliffu (S8), Fearx_ (S11)
+**15th - _1mmortal_ (6):** Captinn (S6), ArcticSeagull (S6), MangoPlayz (S6), Stravilight (S6), KarlFlasagen (S8), Fearx_ (S11)
 
 **15th - poWpaH (6):** ItsShqky (S2), AvyleZ (S4), Charrlottie (S4), ImChile (S4), evuhlynx (S8), ItsShqky (S11)
 
@@ -241,7 +241,7 @@
 
 **17th - evuhlynx (5):** kirbey (S8), broccoliar (S9), _1mmortal_ (S9), Stravilight (S9), lasdarling (S10)
 
-**17th - MangoPlayz (5):** AvyleZ (S7), Blarkslol (S7), Karliffu (S9), IdkKiller (S10), Julse (S11)
+**17th - MangoPlayz (5):** AvyleZ (S7), Blarkslol (S7), KarlFlasagen (S9), IdkKiller (S10), Julse (S11)
 
 **21st - CodeJoshua (4):** Superjimyeah (S8), MangoPlayz (S8), Kaddyn (S8), Lsnce (S9)
 
@@ -273,7 +273,7 @@
 
 **33rd - Julse (2):** Forgot_N (S6), Qmos (S6)
 
-**33rd - Karliffu (2):** Captinn (S8), UbiquityHD (S9)
+**33rd - KarlFlasagen (2):** Captinn (S8), UbiquityHD (S9)
 
 **33rd - KingFl1p (2):** LightingMC (S3), broccoliar (S3)
 
@@ -329,7 +329,7 @@
 
 **41st - TehBaconBrawlerZ (1):** Julse (S7)
 
-**41st - TheSheepMasters (1):** Karliffu (S10)
+**41st - TheSheepMasters (1):** KarlFlasagen (S10)
 
 **41st - Yesnobody (1):** RuneTactics (S5)
 
@@ -369,7 +369,7 @@
 
 **4 Seasons (7):** ADinoPlayingMC (S2-S5), Blarkslol (S2,S5,S7,S11), TehBaconBrawlerZ (S3-S4,S7-S8), zeesue (S3,S5,S7,S11), Bofishkix (S4-S7), DevoyTTV (S4,S8-S9,S11), CodeJoshua (S8-S11)
 
-**3 Seasons (13):** xWestOfficial (S1-S3), kirbey (S2,S7-S8), AdonisGaming (S3-S4,S6), LightingMC (S3,S5-S6), PitSolitayrh (S3,S5-S6), ImChile (S4,S6-S7), Jaceon02 (S5-S6,S10), Qmos (S5-S6,S10), RuneTactics (S5-S7), IdkKiller (S6-S7,S10), evuhlynx (S8-S10), Karliffu (S8-S10), TheSlimeBrother (S8-S10)
+**3 Seasons (13):** xWestOfficial (S1-S3), kirbey (S2,S7-S8), AdonisGaming (S3-S4,S6), LightingMC (S3,S5-S6), PitSolitayrh (S3,S5-S6), ImChile (S4,S6-S7), Jaceon02 (S5-S6,S10), Qmos (S5-S6,S10), RuneTactics (S5-S7), IdkKiller (S6-S7,S10), evuhlynx (S8-S10), KarlFlasagen (S8-S10), TheSlimeBrother (S8-S10)
 
 **2 Seasons (23):** adamowo (S1-S2), darkexe (S1-S2), Dredex (S1,S4), emi1iano (S1,S4), coldified (S2-S3), ItzIgglesPiggles (S2,S5), KingFl1p (S2-S3), hendy53 (S4,S6), Moonlitess (S4-S5), Yesnobody (S4-S5), brinniex (S5,S7), HenryPlays (S5,S9), OCTAMAN (S5-S6), TitaniumDino25 (S5-S6), Forgot_N (S6-S7), Superjimyeah (S7-S8), Normoh (S8-S9), _carn (S9-S10), Tunaisheree (S9,S11), UbiquityHD (S9-S10), zac083 (S9,S11), Kaismartypants (S10-S11), Rebelghost (S10-S11)
 
@@ -392,7 +392,7 @@
 
 **S7 (4):** ghostblurr, St0rmplayz, Superjimyeah, Zebobo10
 
-**S8 (7):** AiroKun, CodeJoshua, evuhlynx, Karliffu, Normoh, strategy, TheSlimeBrother
+**S8 (7):** AiroKun, CodeJoshua, evuhlynx, KarlFlasagen, Normoh, strategy, TheSlimeBrother
 
 **S9 (7):** _carn, benidk, Cinnamiinii, SpaceFenix, Tunaisheree, UbiquityHD, zac083
 

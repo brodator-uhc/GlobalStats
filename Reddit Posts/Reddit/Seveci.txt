@@ -103,7 +103,7 @@
 
 **S5:** xtiger34 (Dcrpy)
 
-**S6:** SOAKLE (Krbreb)
+**S6:** soakle (Krbreb)
 
 ---
 ### First Death
@@ -118,18 +118,18 @@
 
 **S5:** Dcrpy (xtiger34)
 
-**S6:** Krbreb (SOAKLE)
+**S6:** Krbreb (soakle)
 
 ---
 ### Kills
 
-**1st - CipherKai (20):** coldified (S1), violetwow (S1), Moonlitess (S1), loyaltea (S1), AHSOKATANOSTAN (S1), Dcrpy (S1), ERHDude (S2), DevoyTTV (S2), FrostBros (S2), Kelawesome (S2), Cyndic (S3), Zebobo10 (S3), LightingMC (S4), Bulbexe (S4), Karliffu (S4), brinkwhy (S4), Kelawesome (S4), DJoee (S5), _carn (S5), xtiger34 (S5)
+**1st - CipherKai (20):** coldified (S1), violetwow (S1), Moonlitess (S1), loyaltea (S1), AHSOKATANOSTAN (S1), Dcrpy (S1), ERHDude (S2), DevoyTTV (S2), FrostBros (S2), Kelawesome (S2), Cyndic (S3), Zebobo10 (S3), LightingMC (S4), Bulbexe (S4), KarlFlasagen (S4), brinkwhy (S4), Kelawesome (S4), DJoee (S5), _carn (S5), xtiger34 (S5)
 
 **2nd - Kelawesome (8):** xDiversity (S2), natsuvi (S2), loyaltea (S2), DrSliced (S2), DevoyTTV (S4), _carn (S4), Fcrm (S4), Flcnt (S4)
 
 **3rd - benidk (7):** AiroKun (S4), RohanSmashBro (S4), _1mmortal_ (S4), SimplySam (S5), Fcrm (S5), RohanSmashBro (S6), broccoliar (S6)
 
-**3rd - xDiversity (7):** Karliffu (S1), _1mmortal_ (S1), ItsColinn (S1), DripGodDavid (S6), Lighte (S6), carterwarterbear (S6), Cyndic (S6)
+**3rd - xDiversity (7):** KarlFlasagen (S1), _1mmortal_ (S1), ItsColinn (S1), DripGodDavid (S6), Lighte (S6), carterwarterbear (S6), Cyndic (S6)
 
 **5th - colbay (6):** RemyChingling (S5), Krbreb (S5), UbiquityHD (S5), Captinn (S5), benidk (S5), Batusko (S5)
 
@@ -141,7 +141,7 @@
 
 **9th - Fcrm (5):** fruitberries (S1), CipherKai (S1), cherryblawsom (S1), Dcrpy (S4), Bobbytheturtle (S5)
 
-**9th - RohanSmashBro (5):** Kelawesome (S3), CipherKai (S3), Karliffu (S3), DevoyTTV (S3), SOAKLE (S6)
+**9th - RohanSmashBro (5):** Kelawesome (S3), CipherKai (S3), KarlFlasagen (S3), DevoyTTV (S3), soakle (S6)
 
 **11th - Bornyo (4):** _Fost_ (S6), Lucarrio (S6), _1mmortal_ (S6), skyzfy (S6)
 
@@ -193,7 +193,7 @@
 
 **28th - ERHDude (1):** vynil (S2)
 
-**28th - Karliffu (1):** St0rmplayz (S3)
+**28th - KarlFlasagen (1):** St0rmplayz (S3)
 
 **28th - Lighte (1):** SiahStone (S6)
 
@@ -211,7 +211,7 @@
 
 **28th - SimplySam (1):** CipherKai (S5)
 
-**28th - SOAKLE (1):** Krbreb (S6)
+**28th - soakle (1):** Krbreb (S6)
 
 **28th - strategy (1):** Jayzize (S3)
 
@@ -233,16 +233,16 @@
 
 **4 Seasons (3):** Fcrm (S1,S4-S6), natsuvi (S2-S5), RohanSmashBro (S3-S6)
 
-**3 Seasons (14):** cherryblawsom (S1-S2,S6), Dcrpy (S1,S4-S5), Karliffu (S1,S3-S4), Moonlitess (S1-S3), violetwow (S1-S3), xDiversity (S1-S2,S6), brinkwhy (S2-S4), broccoliar (S2,S4,S6), zac083 (S2-S4), Jayzize (S3-S5), zeesue (S3-S5), _carn (S4-S6), benidk (S4-S6), Krbreb (S4-S6)
+**3 Seasons (14):** cherryblawsom (S1-S2,S6), Dcrpy (S1,S4-S5), KarlFlasagen (S1,S3-S4), Moonlitess (S1-S3), violetwow (S1-S3), xDiversity (S1-S2,S6), brinkwhy (S2-S4), broccoliar (S2,S4,S6), zac083 (S2-S4), Jayzize (S3-S5), zeesue (S3-S5), _carn (S4-S6), benidk (S4-S6), Krbreb (S4-S6)
 
 **2 Seasons (15):** AHSOKATANOSTAN (S1-S2), colbay (S1,S5), Cubic44 (S1-S2), ItsColinn (S1,S6), loyaltea (S1-S2), vynil (S2,S6), Cyndic (S3,S6), LightingMC (S3-S4), Lucarrio (S3,S6), strategy (S3,S6), SpaceFenix (S4-S5), UbiquityHD (S4-S5), carterwarterbear (S5-S6), Cloversss (S5-S6), sgouche (S5-S6)
 
-**1 Season (46):** Bohe (S1), coldified (S1), eliexists (S1), fruitberries (S1), Jorgeeay (S1), Vetmire (S1), _shi (S2), _Txchno_ (S2), AvyleZ (S2), Coward (S2), DrSliced (S2), ERHDude (S2), FrostBros (S2), poWpaH (S2), ZachMcD (S2), DragonGlory (S3), ImChile (S3), IyaIsMad (S3), onstep (S3), St0rmplayz (S3), swishduck (S3), Zebobo10 (S3), AiroKun (S4), Fearx_ (S4), Flcnt (S4), solnyki (S4), SSGSS4Goku (S4), willif (S4), wizarde (S4), Batusko (S5), Bobbytheturtle (S5), Captinn (S5), DJoee (S5), NotMyLights (S5), RemyChingling (S5), SimplySam (S5), xtiger34 (S5), _Fost_ (S6), Bornyo (S6), CHAINGE (S6), DripGodDavid (S6), Lighte (S6), PupperKun (S6), SiahStone (S6), skyzfy (S6), SOAKLE (S6)
+**1 Season (46):** Bohe (S1), coldified (S1), eliexists (S1), fruitberries (S1), Jorgeeay (S1), Vetmire (S1), _shi (S2), _Txchno_ (S2), AvyleZ (S2), Coward (S2), DrSliced (S2), ERHDude (S2), FrostBros (S2), poWpaH (S2), ZachMcD (S2), DragonGlory (S3), ImChile (S3), IyaIsMad (S3), onstep (S3), St0rmplayz (S3), swishduck (S3), Zebobo10 (S3), AiroKun (S4), Fearx_ (S4), Flcnt (S4), solnyki (S4), SSGSS4Goku (S4), willif (S4), wizarde (S4), Batusko (S5), Bobbytheturtle (S5), Captinn (S5), DJoee (S5), NotMyLights (S5), RemyChingling (S5), SimplySam (S5), xtiger34 (S5), _Fost_ (S6), Bornyo (S6), CHAINGE (S6), DripGodDavid (S6), Lighte (S6), PupperKun (S6), SiahStone (S6), skyzfy (S6), soakle (S6)
 
 ---
 ### Debutants
 
-**S1 (21):** _1mmortal_, AHSOKATANOSTAN, Bohe, cherryblawsom, CipherKai, colbay, coldified, Cubic44, Dcrpy, DevoyTTV, eliexists, Fcrm, fruitberries, ItsColinn, Jorgeeay, Karliffu, loyaltea, Moonlitess, Vetmire, violetwow, xDiversity
+**S1 (21):** _1mmortal_, AHSOKATANOSTAN, Bohe, cherryblawsom, CipherKai, colbay, coldified, Cubic44, Dcrpy, DevoyTTV, eliexists, Fcrm, fruitberries, ItsColinn, Jorgeeay, KarlFlasagen, loyaltea, Moonlitess, Vetmire, violetwow, xDiversity
 
 **S2 (16):** _shi, _Txchno_, AvyleZ, brinkwhy, broccoliar, Bulbexe, Coward, DrSliced, ERHDude, FrostBros, Kelawesome, natsuvi, poWpaH, vynil, zac083, ZachMcD
 
@@ -252,6 +252,6 @@
 
 **S5 (11):** Batusko, Bobbytheturtle, Captinn, carterwarterbear, Cloversss, DJoee, NotMyLights, RemyChingling, sgouche, SimplySam, xtiger34
 
-**S6 (9):** _Fost_, Bornyo, CHAINGE, DripGodDavid, Lighte, PupperKun, SiahStone, skyzfy, SOAKLE
+**S6 (9):** _Fost_, Bornyo, CHAINGE, DripGodDavid, Lighte, PupperKun, SiahStone, skyzfy, soakle
 
 ---

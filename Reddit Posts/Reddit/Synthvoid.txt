@@ -13,6 +13,8 @@
 
 **S5: _1mmortal_ (2), brinkwhy (2), ItsShqky (0), ItzBeeZ (0), Klickacat (0), m4ku (5), MaxEvasion (1), MuchoLinguine (0), omchris (2), zoeywithawhy (0)**, *Keelando (1), MercuryParadox (0), ShootingGoats (0), SpaceFenix (0)*
 
+**S6: Kaismartypants (2), ScaryPumpkinFace (4)**, *MichaelPlayMC (0)*
+
 ---
 ### Runner Ups
 
@@ -25,6 +27,8 @@
 **S4:** cherryblawsom (0), Klickacat (0), Louiwe (2), Queequa (0)
 
 **S5:** 5kylord (0), AHSOKATANOSTAN (0), broccoliar (0), cherryblawsom (0), FroztiSnowman (0), Geroot (0), Kaismartypants (0), MichaelPlayMC (0), ScaryPumpkinFace (0), Sharkbob94349 (0), SmolHatChild (1), Ullti (0), Vetmire (2), Westcraft00 (1)
+
+**S6:** cherryblawsom (0), TonyEatWorld (0), Vetmire (3)
 
 ---
 ### Most Kills
@@ -39,6 +43,8 @@
 
 **S5:** m4ku (5)
 
+**S6:** ItzBeeZ (7)
+
 ---
 ### Most Kills (Team)
 
@@ -51,6 +57,8 @@
 **S4:** brayuhn (0), brinkwhy (4), DarrenBGP (0), Vetmire (6)
 
 **S5:** _1mmortal_ (2), brinkwhy (2), ItsShqky (0), ItzBeeZ (0), Keelando (1), Klickacat (0), m4ku (5), MaxEvasion (1), MercuryParadox (0), MuchoLinguine (0), omchris (2), ShootingGoats (0), SpaceFenix (0), zoeywithawhy (0)
+
+**S6:** ItzBeeZ (7), MaxEvasion (2), zoeywithawhy (0)
 
 ---
 ### First Damage
@@ -65,6 +73,8 @@
 
 **S5:** Sharkbob94349 (0:7:34)
 
+**S6:** jsr_ (0:1:52)
+
 ---
 ### Ironman
 
@@ -77,6 +87,8 @@
 **S4:** Westcraft00 (1:39:35)
 
 **S5:** MercuryParadox (1:57:20)
+
+**S6:** Buzzy_Bee_120 (1:34:13)
 
 ---
 ### First Blood
@@ -91,6 +103,8 @@
 
 **S5:** _1mmortal_ (MichaelPlayMC)
 
+**S6:** broccoliar (zoeywithawhy)
+
 ---
 ### First Death
 
@@ -104,76 +118,88 @@
 
 **S5:** ScaryPumpkinFace (Creeper)
 
+**S6:** zoeywithawhy (broccoliar)
+
 ---
 ### Kills
 
-**1st - _1mmortal_ (10):** CommanderK22_ (S1), lasdarling (S1), Vetmire (S1), Greeples (S2), Blarkslol (S2), DJoee (S2), Kaismartypants (S2), 5kylord (S3), MichaelPlayMC (S5), Kaismartypants (S5)
+**1st - Vetmire (13):** CodeJoshua (S1), broccoliar (S3), MaxEvasion (S4), Blarkslol (S4), fruitlogic (S4), omchris (S4), _1mmortal_ (S4), CodeJoshua (S4), ShootingGoats (S5), SpaceFenix (S5), ItzBeeZ (S6), broccoliar (S6), Buzzy_Bee_120 (S6)
 
-**1st - Vetmire (10):** CodeJoshua (S1), broccoliar (S3), MaxEvasion (S4), Blarkslol (S4), fruitlogic (S4), omchris (S4), _1mmortal_ (S4), CodeJoshua (S4), ShootingGoats (S5), SpaceFenix (S5)
+**2nd - wizarde (11):** broccoliar (S2), _1mmortal_ (S3), cherryblawsom (S3), Vetmire (S3), MercuryParadox (S3), DevoyTTV (S3), omchris (S3), Keelando (S4), m4ku (S4), grantfaker (S4), _1mmortal_ (S6)
 
-**1st - wizarde (10):** broccoliar (S2), _1mmortal_ (S3), cherryblawsom (S3), Vetmire (S3), MercuryParadox (S3), DevoyTTV (S3), omchris (S3), Keelando (S4), m4ku (S4), grantfaker (S4)
+**3rd - _1mmortal_ (10):** CommanderK22_ (S1), lasdarling (S1), Vetmire (S1), Greeples (S2), Blarkslol (S2), DJoee (S2), Kaismartypants (S2), 5kylord (S3), MichaelPlayMC (S5), Kaismartypants (S5)
 
-**4th - omchris (9):** Broseph (S2), ItzBeeZ (S3), Klickacat (S3), Greeples (S3), fruitlogic (S3), Nuclearsugar (S3), broccoliar (S4), SmolHatChild (S5), cherryblawsom (S5)
+**3rd - omchris (10):** Broseph (S2), ItzBeeZ (S3), Klickacat (S3), Greeples (S3), fruitlogic (S3), Nuclearsugar (S3), broccoliar (S4), SmolHatChild (S5), cherryblawsom (S5), Queequa (S6)
+
+**5th - DevoyTTV (7):** ItsShqky (S3), ShootingGoats (S3), brinkwhy (S3), ShootingGoats (S6), Ullti (S6), TonyEatWorld (S6), Keelando (S6)
+
+**5th - ItzBeeZ (7):** fruitlogic (S6), MercuryParadox (S6), Stravilight (S6), Flcnt (S6), InsertDotJpeg (S6), poWpaH (S6), cherryblawsom (S6)
 
 **5th - m4ku (7):** Klickacat (S4), pierce981 (S4), Ullti (S5), broccoliar (S5), Sharkbob94349 (S5), 5kylord (S5), Geroot (S5)
 
-**6th - brinkwhy (6):** SpaceFenix (S4), ItsShqky (S4), wizarde (S4), Louiwe (S4), Westcraft00 (S5), AHSOKATANOSTAN (S5)
+**5th - MaxEvasion (7):** SoupestGlobe (S2), Ryfri (S2), ItzBeeZ (S2), DarrenBGP (S4), Vetmire (S5), EndestroyerEpic (S6), DevoyTTV (S6)
 
-**6th - poWpaH (6):** ChainingVermin2 (S1), ShootingGoats (S1), Geroot (S1), broccoliar (S1), fruitlogic (S1), Nuclearsugar (S1)
+**5th - poWpaH (7):** ChainingVermin2 (S1), ShootingGoats (S1), Geroot (S1), broccoliar (S1), fruitlogic (S1), Nuclearsugar (S1), MaxEvasion (S6)
 
-**8th - broccoliar (5):** ItsShqky (S1), grantfaker (S1), Br8dy_ (S2), _1mmortal_ (S2), Caydone (S2)
+**10th - brinkwhy (6):** SpaceFenix (S4), ItsShqky (S4), wizarde (S4), Louiwe (S4), Westcraft00 (S5), AHSOKATANOSTAN (S5)
 
-**8th - CodeJoshua (5):** jsr_ (S2), 5kylord (S2), ChainingVermin2 (S2), Queequa (S4), lasdarling (S4)
+**10th - broccoliar (6):** ItsShqky (S1), grantfaker (S1), Br8dy_ (S2), _1mmortal_ (S2), Caydone (S2), zoeywithawhy (S6)
 
-**8th - MaxEvasion (5):** SoupestGlobe (S2), Ryfri (S2), ItzBeeZ (S2), DarrenBGP (S4), Vetmire (S5)
+**12th - CodeJoshua (5):** jsr_ (S2), 5kylord (S2), ChainingVermin2 (S2), Queequa (S4), lasdarling (S4)
 
-**11th - DevoyTTV (3):** ItsShqky (S3), ShootingGoats (S3), brinkwhy (S3)
+**13th - ScaryPumpkinFace (4):** omchris (S6), Klickacat (S6), ItsShqky (S6), Vetmire (S6)
 
-**11th - SpaceFenix (3):** Br8dy_ (S3), ChainingVermin2 (S3), ItzBeeZ (S4)
+**14th - SpaceFenix (3):** Br8dy_ (S3), ChainingVermin2 (S3), ItzBeeZ (S4)
 
-**13th - 5kylord (2):** JustNolan (S2), Westcraft00 (S2)
+**15th - 5kylord (2):** JustNolan (S2), Westcraft00 (S2)
 
-**13th - BoltsInCharge (2):** DarrenBGP (S1), m4ku (S2)
+**15th - BoltsInCharge (2):** DarrenBGP (S1), m4ku (S2)
 
-**13th - Broseph (2):** Nuclearsugar (S2), grantfaker (S2)
+**15th - Broseph (2):** Nuclearsugar (S2), grantfaker (S2)
 
-**13th - ChainingVermin2 (2):** CAMKART100 (S2), MichaelPlayMC (S3)
+**15th - ChainingVermin2 (2):** CAMKART100 (S2), MichaelPlayMC (S3)
 
-**13th - CommanderK22_ (2):** Stravilight (S1), Blarkslol (S1)
+**15th - CommanderK22_ (2):** Stravilight (S1), Blarkslol (S1)
 
-**13th - DarrenBGP (2):** MercuryParadox (S2), EndestroyerEpic (S2)
+**15th - DarrenBGP (2):** MercuryParadox (S2), EndestroyerEpic (S2)
 
-**13th - EndestroyerEpic (2):** omchris (S2), cherryblawsom (S4)
+**15th - EndestroyerEpic (2):** omchris (S2), cherryblawsom (S4)
 
-**13th - fruitlogic (2):** EndestroyerEpic (S3), TalonBX (S4)
+**15th - fruitlogic (2):** EndestroyerEpic (S3), TalonBX (S4)
 
-**13th - ItsShqky (2):** Ryfri (S1), CAMKART100 (S3)
+**15th - ItsShqky (2):** Ryfri (S1), CAMKART100 (S3)
 
-**13th - Louiwe (2):** MichaelPlayMC (S4), EndestroyerEpic (S4)
+**15th - Kaismartypants (2):** jsr_ (S6), wizarde (S6)
 
-**13th - Westcraft00 (2):** Klickacat (S2), MercuryParadox (S5)
+**15th - Louiwe (2):** MichaelPlayMC (S4), EndestroyerEpic (S4)
 
-**24th - Caydone (1):** strategy (S2)
+**15th - Westcraft00 (2):** Klickacat (S2), MercuryParadox (S5)
 
-**24th - DJoee (1):** Sharkbob94349 (S2)
+**27th - Buzzy_Bee_120 (1):** brinkwhy (S6)
 
-**24th - JustNolan (1):** CommanderK22_ (S2)
+**27th - Caydone (1):** strategy (S2)
 
-**24th - Keelando (1):** FroztiSnowman (S5)
+**27th - DJoee (1):** Sharkbob94349 (S2)
 
-**24th - lasdarling (1):** Westcraft00 (S4)
+**27th - jsr_ (1):** MichaelPlayMC (S6)
 
-**24th - MercuryParadox (1):** BoltsInCharge (S2)
+**27th - JustNolan (1):** CommanderK22_ (S2)
 
-**24th - MichaelPlayMC (1):** Rebelghost (S4)
+**27th - Keelando (1):** FroztiSnowman (S5)
 
-**24th - Rebelghost (1):** CAMKART100 (S4)
+**27th - lasdarling (1):** Westcraft00 (S4)
 
-**24th - ShootingGoats (1):** MaxEvasion (S2)
+**27th - MercuryParadox (1):** BoltsInCharge (S2)
 
-**24th - SmolHatChild (1):** Keelando (S5)
+**27th - MichaelPlayMC (1):** Rebelghost (S4)
 
-**24th - Stravilight (1):** BoltsInCharge (S1)
+**27th - Rebelghost (1):** CAMKART100 (S4)
+
+**27th - ShootingGoats (1):** MaxEvasion (S2)
+
+**27th - SmolHatChild (1):** Keelando (S5)
+
+**27th - Stravilight (1):** BoltsInCharge (S1)
 
 ---
 ### PvE Deaths
@@ -189,15 +215,17 @@
 ---
 ### Participation
 
-**5 Seasons (3):** _1mmortal_ (S1-S5), broccoliar (S1-S5), Vetmire (S1-S5)
+**6 Seasons (3):** _1mmortal_ (S1-S6), broccoliar (S1-S6), Vetmire (S1-S6)
 
-**4 Seasons (8):** CodeJoshua (S1-S4), ItsShqky (S1,S3-S5), Nuclearsugar (S1-S4), ShootingGoats (S1-S3,S5), ItzBeeZ (S2-S5), Klickacat (S2-S5), MercuryParadox (S2-S5), omchris (S2-S5)
+**5 Seasons (6):** ItsShqky (S1,S3-S6), ShootingGoats (S1-S3,S5-S6), ItzBeeZ (S2-S6), Klickacat (S2-S6), MercuryParadox (S2-S6), omchris (S2-S6)
 
-**3 Seasons (17):** Blarkslol (S1-S2,S4), ChainingVermin2 (S1-S3), DarrenBGP (S1-S2,S4), fruitlogic (S1,S3-S4), grantfaker (S1-S2,S4), 5kylord (S2-S3,S5), CAMKART100 (S2-S4), EndestroyerEpic (S2-S4), Kaismartypants (S2-S3,S5), m4ku (S2,S4-S5), MaxEvasion (S2,S4-S5), Westcraft00 (S2,S4-S5), wizarde (S2-S4), brinkwhy (S3-S5), cherryblawsom (S3-S5), MichaelPlayMC (S3-S5), SpaceFenix (S3-S5)
+**4 Seasons (10):** CodeJoshua (S1-S4), fruitlogic (S1,S3-S4,S6), Nuclearsugar (S1-S4), EndestroyerEpic (S2-S4,S6), Kaismartypants (S2-S3,S5-S6), MaxEvasion (S2,S4-S6), wizarde (S2-S4,S6), brinkwhy (S3-S6), cherryblawsom (S3-S6), MichaelPlayMC (S3-S6)
 
-**2 Seasons (10):** BoltsInCharge (S1-S2), CommanderK22_ (S1-S2), Geroot (S1,S5), lasdarling (S1,S4), Ryfri (S1-S2), Stravilight (S1,S3), Br8dy_ (S2-S3), Greeples (S2-S3), Sharkbob94349 (S2,S5), Keelando (S4-S5)
+**3 Seasons (11):** Blarkslol (S1-S2,S4), ChainingVermin2 (S1-S3), DarrenBGP (S1-S2,S4), grantfaker (S1-S2,S4), Stravilight (S1,S3,S6), 5kylord (S2-S3,S5), CAMKART100 (S2-S4), m4ku (S2,S4-S5), Westcraft00 (S2,S4-S5), SpaceFenix (S3-S5), Keelando (S4-S6)
 
-**1 Season (23):** ArcticSeagull (S1), poWpaH (S1), Broseph (S2), Caydone (S2), DJoee (S2), jsr_ (S2), JustNolan (S2), SoupestGlobe (S2), strategy (S2), DevoyTTV (S3), brayuhn (S4), Louiwe (S4), pierce981 (S4), Queequa (S4), Rebelghost (S4), TalonBX (S4), AHSOKATANOSTAN (S5), FroztiSnowman (S5), MuchoLinguine (S5), ScaryPumpkinFace (S5), SmolHatChild (S5), Ullti (S5), zoeywithawhy (S5)
+**2 Seasons (15):** BoltsInCharge (S1-S2), CommanderK22_ (S1-S2), Geroot (S1,S5), lasdarling (S1,S4), poWpaH (S1,S6), Ryfri (S1-S2), Br8dy_ (S2-S3), Greeples (S2-S3), jsr_ (S2,S6), Sharkbob94349 (S2,S5), DevoyTTV (S3,S6), Queequa (S4,S6), ScaryPumpkinFace (S5-S6), Ullti (S5-S6), zoeywithawhy (S5-S6)
+
+**1 Season (20):** ArcticSeagull (S1), Broseph (S2), Caydone (S2), DJoee (S2), JustNolan (S2), SoupestGlobe (S2), strategy (S2), brayuhn (S4), Louiwe (S4), pierce981 (S4), Rebelghost (S4), TalonBX (S4), AHSOKATANOSTAN (S5), FroztiSnowman (S5), MuchoLinguine (S5), SmolHatChild (S5), Buzzy_Bee_120 (S6), Flcnt (S6), InsertDotJpeg (S6), TonyEatWorld (S6)
 
 ---
 ### Debutants
@@ -211,5 +239,7 @@
 **S4 (7):** brayuhn, Keelando, Louiwe, pierce981, Queequa, Rebelghost, TalonBX
 
 **S5 (7):** AHSOKATANOSTAN, FroztiSnowman, MuchoLinguine, ScaryPumpkinFace, SmolHatChild, Ullti, zoeywithawhy
+
+**S6 (4):** Buzzy_Bee_120, Flcnt, InsertDotJpeg, TonyEatWorld
 
 ---

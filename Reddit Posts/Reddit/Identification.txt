@@ -27,7 +27,7 @@
 
 **S12a: acadiangel (0), JustNolan (7), Kaismartypants (1)**, *m4ku (0)*
 
-**S12b: _carn (4), DripGodDavid (3)**, *Drake132667596 (0), SOAKLE (3)*
+**S12b: _carn (4), DripGodDavid (3)**, *Drake132667596 (0), soakle (3)*
 
 **S13: Drake132667596 (6)**, *evuhlynx (2), nsket (2), sgouche (0)*
 
@@ -66,7 +66,7 @@
 
 **S12b:** CommanderK22_ (0), Nuclearsugar (0), skyzfy (5), SpaceFenix (0)
 
-**S13:** _carn (4), BoltsInCharge (0), Dj8ninja (0), puppygirlmaple (0), ShootingGoats (0)
+**S13:** _carn (4), BoltsInCharge (0), Dj8ninja (0), ShootingGoats (0), uhMaple (0)
 
 **S14:** Fcrm (4), Ginzburg (2), Glarza (0), PupperKun (3)
 
@@ -122,7 +122,7 @@
 
 **S4:** N/A
 
-**S5:** _carn (4), Brodator (3), Fcrm (0), Glarza (2), Kaddyn (3), Karliffu (0), Kelawesome (2), strategy (1), wizarde (0)
+**S5:** _carn (4), Brodator (3), Fcrm (0), Glarza (2), Kaddyn (3), KarlFlasagen (0), Kelawesome (2), strategy (1), wizarde (0)
 
 **S6:** Captureee (6), fruitlogic (3), natsuvi (1), zCent (5)
 
@@ -134,11 +134,11 @@
 
 **S10:** 4EyedSlime (5), Drake132667596 (6)
 
-**S11:** Glarza (5), SiahStone (1), SOAKLE (3) & benidk (7), Fra49 (1), zCent (1)
+**S11:** Glarza (5), SiahStone (1), soakle (3) & benidk (7), Fra49 (1), zCent (1)
 
 **S12a:** CommanderK22_ (0), evuhlynx (2), natsuvi (1), SAYNAR (6)
 
-**S12b:** _carn (4), Drake132667596 (0), DripGodDavid (3), SOAKLE (3) & AuroreIkuyo (3), dahii (6), DJoee (0), evuhlynx (1)
+**S12b:** _carn (4), Drake132667596 (0), DripGodDavid (3), soakle (3) & AuroreIkuyo (3), dahii (6), DJoee (0), evuhlynx (1)
 
 **S13:** broccoliar (3), Caydone (3), Plushy33 (2), Tonylmao (5)
 
@@ -159,7 +159,7 @@
 
 **S4:** Kaismartypants (0:0:20)
 
-**S5:** Karliffu (0:15:13)
+**S5:** KarlFlasagen (0:15:13)
 
 **S6:** Kaismartypants (0:15:3)
 
@@ -198,7 +198,7 @@
 
 **S5:** ColdBac (0:56:23)
 
-**S6:** puppygirlmaple (1:14:42)
+**S6:** uhMaple (1:14:42)
 
 **S7:** cherryblawsom (1:11:22)
 
@@ -303,35 +303,35 @@
 
 **2nd - _carn (29):** Randehh (S2), Ryfri (S2), Codwhy (S2), xDiversity (S3), Randehh (S3), Kaismartypants (S4), MangoPlayz (S4), SpaceFenix (S5), BardMain2 (S5), PresidentFleb (S5), alexnv (S5), strategy (S8), Zenithu (S8), BoltsInCharge (S11), CoDrake (S11), _shi (S11), Bobbytheturtle (S12a), Lighte (S12b), nsket (S12b), AuroreIkuyo (S12b), skyzfy (S12b), zCent (S13), SAYNAR (S13), Gleoss (S13), nsket (S13), Lighte (S14), vynil (S14), Bulbexe (S14), BEANJEE (S16)
 
-**3rd - SAYNAR (27):** ColdBac (S9), 4EyedSlime (S9), benidk (S9), alexnv (S11), natsuvi (S11), PresidentFleb (S12a), LightingMC (S12a), SOAKLE (S12a), DripGodDavid (S12a), Glarza (S12a), 4EyedSlime (S12a), Gleoss (S12b), 4EyedSlime (S12b), Karliffu (S12b), 4EyedSlime (S13), SOAKLE (S13), Rohcket (S13), FrostBros (S13), Caydone (S13), ArcticSeagull (S14), DJoee (S14), kabobaa (S14), MichaelPlayMC (S15), vDyre (S15), Nuclearsugar (S15), EndestroyerEpic (S15), benidk (S15)
+**3rd - SAYNAR (27):** ColdBac (S9), 4EyedSlime (S9), benidk (S9), alexnv (S11), natsuvi (S11), PresidentFleb (S12a), LightingMC (S12a), soakle (S12a), DripGodDavid (S12a), Glarza (S12a), 4EyedSlime (S12a), Gleoss (S12b), 4EyedSlime (S12b), KarlFlasagen (S12b), 4EyedSlime (S13), soakle (S13), Rohcket (S13), FrostBros (S13), Caydone (S13), ArcticSeagull (S14), DJoee (S14), kabobaa (S14), MichaelPlayMC (S15), vDyre (S15), Nuclearsugar (S15), EndestroyerEpic (S15), benidk (S15)
 
-**4th - benidk (26):** ThePeridotKnight (S2), natsuvi (S3), tagggz (S3), stupidsylvia (S6), Aybel (S6), dahii (S6), MinimanTurtle (S9), stupidsylvia (S9), DevoyTTV (S9), BoltsInCharge (S10), Stravilight (S10), Nuclearsugar (S10), broccoliar (S11), CommanderK22_ (S11), dahii (S11), Ryfri (S11), strategy (S11), SiahStone (S11), SOAKLE (S11), DripGodDavid (S13), sgouche (S13), PupperKun (S15), Cloversss (S15), CommanderK22_ (S15), CodeJoshua (S15), Broseph (S15)
+**4th - benidk (26):** ThePeridotKnight (S2), natsuvi (S3), tagggz (S3), stupidsylvia (S6), Aybel (S6), dahii (S6), MinimanTurtle (S9), stupidsylvia (S9), DevoyTTV (S9), BoltsInCharge (S10), Stravilight (S10), Nuclearsugar (S10), broccoliar (S11), CommanderK22_ (S11), dahii (S11), Ryfri (S11), strategy (S11), SiahStone (S11), soakle (S11), DripGodDavid (S13), sgouche (S13), PupperKun (S15), Cloversss (S15), CommanderK22_ (S15), CodeJoshua (S15), Broseph (S15)
 
-**5th - DJoee (25):** strategy (S1), Lucarrio (S1), Charrlottie (S1), Glarza (S1), BardMain2 (S2), SpaceFenix (S3), _ChrisMS (S3), Stravilight (S4), AsianCheatCode (S4), Drake132667596 (S5), nsket (S5), Drkrai (S5), Gleoss (S6), alexnv (S6), acadiangel (S7), _Dieter (S7), benidk (S7), WackoFlipper (S11), bayweafs (S11), Ryfri (S12a), skyzfy (S14), Kaismartypants (S15), m4ku (S16), Karliffu (S16), Bobbytheturtle (S16)
+**5th - DJoee (25):** strategy (S1), Lucarrio (S1), Charrlottie (S1), Glarza (S1), BardMain2 (S2), SpaceFenix (S3), _ChrisMS (S3), Stravilight (S4), AsianCheatCode (S4), Drake132667596 (S5), nsket (S5), Drkrai (S5), Gleoss (S6), alexnv (S6), acadiangel (S7), _Dieter (S7), benidk (S7), WackoFlipper (S11), bayweafs (S11), Ryfri (S12a), skyzfy (S14), Kaismartypants (S15), m4ku (S16), KarlFlasagen (S16), Bobbytheturtle (S16)
 
 **6th - skyzfy (23):** cherryblawsom (S11), Lucarrio (S11), benidk (S12a), strategy (S12a), Fcrm (S12a), strategy (S12b), TheRealHagrid (S12b), JaqOnCraq (S12b), Stravilight (S12b), dahii (S12b), Boomblade60 (S13), poWpaH (S13), DevoyTTV (S13), flameh (S13), ShootingGoats (S14), CommanderK22_ (S14), Fcrm (S15), ProGirlGamer (S15), DevoyTTV (S15), evuhlynx (S16), MichaelPlayMC (S16), _carn (S16), FroztiSnowman (S16)
 
 **7th - Lighte (20):** benidk (S3), sleepingxd (S4), Fra49 (S4), ToontownOnline (S4), MercuryParadox (S4), Omertosa (S4), SpyroJ (S7), LightingMC (S8), evuhlynx (S8), benidk (S8), Kaismartypants (S9), ArcticSeagull (S9), dahii (S9), Drake132667596 (S9), Lucarrio (S9), CAMKART100 (S10), poWpaH (S12a), Ryfri (S12b), Drake132667596 (S12b), Ginzburg (S16)
 
-**8th - CurdledDrip (19):** Stravilight (S11), Glarza (S11), bayweafs (S12b), CipherKai (S12b), zCent (S12b), Glarza (S12b), Logan_S_ (S12b), Westcraft00 (S14), Caydone (S14), _Dieter (S14), MajorWoof (S14), ColdBac (S14), Hecticity (S14), Broseph (S14), Karliffu (S14), Glarza (S14), _carn (S14), Fcrm (S14), CAMKART100 (S15)
+**8th - CurdledDrip (19):** Stravilight (S11), Glarza (S11), bayweafs (S12b), CipherKai (S12b), zCent (S12b), Glarza (S12b), Logan_S_ (S12b), Westcraft00 (S14), Caydone (S14), _Dieter (S14), MajorWoof (S14), ColdBac (S14), Hecticity (S14), Broseph (S14), KarlFlasagen (S14), Glarza (S14), _carn (S14), Fcrm (S14), CAMKART100 (S15)
 
 **9th - alexnv (17):** Glarza (S5), wizarde (S5), ShmeckleBoy (S9), m4ku (S11), Fearx_ (S12a), Kaddyn (S12a), zCent (S12a), Cloversss (S12b), evuhlynx (S12b), CAMKART100 (S14), benidk (S16), CHANGA (S16), TehBaconBrawlerZ (S16), nsket (S16), Sharkbob94349 (S16), kabobaa (S16), ChrisCD (S16)
 
-**9th - CodeJoshua (17):** Dj8ninja (S1), puppygirlmaple (S2), Drkrai (S2), Lighte (S2), natsuvi (S2), strategy (S9), Gorgerous (S9), Fcrm (S9), DJoee (S9), Stravilight (S9), PupperKun (S9), ArcticSeagull (S12b), stupidsylvia (S12b), _1mmortal_ (S15), JampoJohn (S15), kabobaa (S15), Omertosa (S16)
+**9th - CodeJoshua (17):** Dj8ninja (S1), uhMaple (S2), Drkrai (S2), Lighte (S2), natsuvi (S2), strategy (S9), Gorgerous (S9), Fcrm (S9), DJoee (S9), Stravilight (S9), PupperKun (S9), ArcticSeagull (S12b), stupidsylvia (S12b), _1mmortal_ (S15), JampoJohn (S15), kabobaa (S15), Omertosa (S16)
 
 **9th - PupperKun (17):** _carn (S7), Kelawesome (S7), cherryblawsom (S7), MercuryParadox (S7), JaqOnCraq (S8), 4EyedSlime (S8), cherryblawsom (S8), Fra49 (S9), poWpaH (S11), JustNolan (S11), grantfaker (S14), Zenithu (S14), LightingMC (S14), TacoDab (S15), zCent (S15), alexnv (S15), dahii (S15)
 
 **12th - nsket (16):** Kaddyn (S3), Aybel (S3), _Dieter (S3), Rohcket (S8), zCent (S8), Stravilight (S8), Boomblade60 (S11), CurdledDrip (S11), Sharkbob94349 (S11), alexnv (S12a), JaqOnCraq (S12a), Lighte (S12a), PresidentFleb (S12b), Plushy33 (S13), Tonylmao (S13), Pgy (S15)
 
-**12th - zCent (16):** Dyoza (S6), Bobbytheturtle (S6), ScaryPumpkinFace (S6), Omertosa (S6), wizarde (S6), flameh (S8), DarrenBGP (S8), SOAKLE (S9), TehBaconBrawlerZ (S9), Bobbytheturtle (S11), Codwhy (S12b), Fcrm (S13), grantfaker (S13), Bobbytheturtle (S13), CAMKART100 (S13), ArcticSeagull (S15)
+**12th - zCent (16):** Dyoza (S6), Bobbytheturtle (S6), ScaryPumpkinFace (S6), Omertosa (S6), wizarde (S6), flameh (S8), DarrenBGP (S8), soakle (S9), TehBaconBrawlerZ (S9), Bobbytheturtle (S11), Codwhy (S12b), Fcrm (S13), grantfaker (S13), Bobbytheturtle (S13), CAMKART100 (S13), ArcticSeagull (S15)
 
 **14th - Cloversss (15):** Kelawesome (S5), lexicuhl (S6), Lynxo (S7), Glarza (S7), JaqOnCraq (S7), Eluniel (S7), DevoyTTV (S7), xJuliian (S12a), Andronify (S12b), _shi (S12b), Fra49 (S12b), _1mmortal_ (S12b), ColdBac (S13), dahii (S13), Nuclearsugar (S13)
 
-**14th - DripGodDavid (15):** Stravilight (S2), natsuvi (S6), _1mmortal_ (S12a), natsuvi (S12a), Psykl0ne (S12b), gartbak (S12b), alexnv (S12b), Ginzburg (S14), ZebraPantz (S15), ShootingGoats (S15), Psykl0ne (S15), evuhlynx (S15), SOAKLE (S15), silverteeth (S15), nsket (S15)
+**14th - DripGodDavid (15):** Stravilight (S2), natsuvi (S6), _1mmortal_ (S12a), natsuvi (S12a), Psykl0ne (S12b), gartbak (S12b), alexnv (S12b), Ginzburg (S14), ZebraPantz (S15), ShootingGoats (S15), Psykl0ne (S15), evuhlynx (S15), soakle (S15), silverteeth (S15), nsket (S15)
 
-**16th - Drake132667596 (14):** Brodator (S9), dahii (S10), TheRealHagrid (S10), Fcrm (S10), zCent (S10), wizarde (S10), MercuryParadox (S10), _1mmortal_ (S13), Karliffu (S13), goompah (S13), benidk (S13), Brodator (S13), _carn (S13), Bobbytheturtle (S14)
+**16th - Drake132667596 (14):** Brodator (S9), dahii (S10), TheRealHagrid (S10), Fcrm (S10), zCent (S10), wizarde (S10), MercuryParadox (S10), _1mmortal_ (S13), KarlFlasagen (S13), goompah (S13), benidk (S13), Brodator (S13), _carn (S13), Bobbytheturtle (S14)
 
-**17th - Bobbytheturtle (13):** CHAINGE (S3), Fcrm (S4), cherryblawsom (S9), Lighte (S9), alexnv (S9), Charrlottie (S11), Karliffu (S12a), poWpaH (S12b), strategy (S15), SpaceFenix (S15), OOGAABOOGA3 (S15), zCent (S16), flameh (S16)
+**17th - Bobbytheturtle (13):** CHAINGE (S3), Fcrm (S4), cherryblawsom (S9), Lighte (S9), alexnv (S9), Charrlottie (S11), KarlFlasagen (S12a), poWpaH (S12b), strategy (S15), SpaceFenix (S15), OOGAABOOGA3 (S15), zCent (S16), flameh (S16)
 
 **17th - dahii (13):** Brodator (S8), SpyroJ (S8), SAYNAR (S8), FroztiSnowman (S12b), wizarde (S12b), CurdledDrip (S12b), natsuvi (S12b), SAYNAR (S12b), CommanderK22_ (S12b), natsuvi (S13), JustNolan (S13), ArcticSeagull (S13), Dj8ninja (S15)
 
@@ -341,7 +341,7 @@
 
 **21st - natsuvi (12):** Drake132667596 (S2), MaxEvasion (S2), ColdBac (S2), strategy (S3), Bobbytheturtle (S4), Kaddyn (S5), Omertosa (S5), strategy (S6), ArcticSeagull (S11), ShootingGoats (S11), CipherKai (S12a), noktime (S13)
 
-**21st - SOAKLE (12):** stupidsylvia (S8), Bobbytheturtle (S8), ColdBac (S8), puppygirlmaple (S11), stupidsylvia (S11), Fra49 (S11), CommanderK22_ (S12a), ethodog (S12b), MercuryParadox (S12b), goompah (S12b), CommanderK22_ (S13), DarrenBGP (S15)
+**21st - soakle (12):** stupidsylvia (S8), Bobbytheturtle (S8), ColdBac (S8), uhMaple (S11), stupidsylvia (S11), Fra49 (S11), CommanderK22_ (S12a), ethodog (S12b), MercuryParadox (S12b), goompah (S12b), CommanderK22_ (S13), DarrenBGP (S15)
 
 **23rd - ColdBac (11):** benidk (S2), JaqOnCraq (S3), Lighte (S3), Lucarrio (S4), ToontownOnline (S5), gartbak (S5), TehBaconBrawlerZ (S6), fruitlogic (S6), JaqOnCraq (S6), benidk (S6), MercuryParadox (S8)
 
@@ -351,7 +351,7 @@
 
 **26th - _shi (10):** CHAINGE (S10), Lighte (S10), Broseph (S10), wizarde (S11), Psykl0ne (S11), broccoliar (S14), acadiangel (S14), alexnv (S14), PupperKun (S14), kendawg_g (S14)
 
-**26th - checog (10):** alexnv (S7), puppygirlmaple (S7), SAYNAR (S7), PupperKun (S7), Cloversss (S7), wizarde (S7), skebrown (S16), omchris (S16), SpyroJ (S16), brinkwhy (S16)
+**26th - checog (10):** alexnv (S7), uhMaple (S7), SAYNAR (S7), PupperKun (S7), Cloversss (S7), wizarde (S7), skebrown (S16), omchris (S16), SpyroJ (S16), brinkwhy (S16)
 
 **28th - ChrisCD (9):** Stravilight (S13), CipherKai (S16), Kaismartypants (S16), SPEEDYDIGS (S16), DevoyTTV (S16), CodeJoshua (S16), CommanderK22_ (S16), sgouche (S16), skyzfy (S16)
 
@@ -361,17 +361,17 @@
 
 **28th - swishduck (9):** Charrlottie (S3), Drake132667596 (S3), DripGodDavid (S4), _Fost_ (S4), Brodator (S4), natsuvi (S4), Drake132667596 (S4), DJoee (S4), _carn (S4)
 
-**32nd - 4EyedSlime (8):** Rebelghost (S6), Charrlottie (S6), Karliffu (S6), Normoh (S10), broccoliar (S10), ColdBac (S10), BENJADDD (S10), Lynxo (S10)
+**32nd - 4EyedSlime (8):** Rebelghost (S6), Charrlottie (S6), KarlFlasagen (S6), Normoh (S10), broccoliar (S10), ColdBac (S10), BENJADDD (S10), Lynxo (S10)
 
 **32nd - Brodator (8):** WackoFlipper (S2), _Dieter (S4), jimmyjegs (S5), FrostBros (S5), zac083 (S5), lzmur (S6), gartbak (S7), Fcrm (S7)
 
-**32nd - m4ku (8):** Gronyak (S5), strategy (S5), Fcrm (S5), Kaismartypants (S8), CHAINGE (S8), _carn (S8), SOAKLE (S8), wizarde (S16)
+**32nd - m4ku (8):** Gronyak (S5), strategy (S5), Fcrm (S5), Kaismartypants (S8), CHAINGE (S8), _carn (S8), soakle (S8), wizarde (S16)
 
 **32nd - strategy (8):** Kaddyn (S2), AsianCheatCode (S2), _ChrisMS (S2), Ezehh (S5), Logan_S_ (S11), Flcnt (S13), gartbak (S15), Ryfri (S15)
 
 **36th - _Dieter (7):** Normoh (S1), zac083 (S1), Drake132667596 (S1), Arich (S1), SpaceFenix (S8), evuhlynx (S11), ChainingVermin2 (S11)
 
-**36th - broccoliar (7):** JustNolan (S10), Normoh (S11), SpyroJ (S12b), Bobbytheturtle (S12b), SpyroJ (S13), turicake (S13), puppygirlmaple (S13)
+**36th - broccoliar (7):** JustNolan (S10), Normoh (S11), SpyroJ (S12b), Bobbytheturtle (S12b), SpyroJ (S13), turicake (S13), uhMaple (S13)
 
 **36th - Broseph (7):** Rebelghost (S1), wizarde (S1), poWpaH (S14), ChrisCD (S15), _carn (S15), Fra49 (S15), eBrand0 (S15)
 
@@ -383,7 +383,7 @@
 
 **36th - Kelawesome (7):** Gorgerous (S1), Rebelghost (S2), Brodator (S2), DripGodDavid (S5), lexicuhl (S5), Livin423 (S7), LightingMC (S7)
 
-**43rd - Captureee (6):** DripGodDavid (S6), flameh (S6), Demomaker (S6), MercuryParadox (S6), Brodator (S6), puppygirlmaple (S6)
+**43rd - Captureee (6):** DripGodDavid (S6), flameh (S6), Demomaker (S6), MercuryParadox (S6), Brodator (S6), uhMaple (S6)
 
 **43rd - flameh (6):** vynil (S12a), skyzfy (S12a), Ninetals38 (S12a), Gorgerous (S12a), PresidentFleb (S13), broccoliar (S13)
 
@@ -393,7 +393,7 @@
 
 **43rd - Ryfri (6):** Psykl0ne (S2), Normoh (S2), CipherKai (S2), m4ku (S15), LUCRODIUM (S16), Lynxo (S16)
 
-**48th - AsianCheatCode (5):** CodeJoshua (S1), ERHDude (S3), Karliffu (S4), wizarde (S4), AHSOKATANOSTAN (S9)
+**48th - AsianCheatCode (5):** CodeJoshua (S1), ERHDude (S3), KarlFlasagen (S4), wizarde (S4), AHSOKATANOSTAN (S9)
 
 **48th - Aybel (5):** pigghetti (S2), OnlyHalf (S3), DJoee (S3), Normoh (S3), strategy (S4)
 
@@ -421,7 +421,7 @@
 
 **54th - Gleoss (4):** vynil (S13), Kaismartypants (S13), CipherKai (S13), AuroreIkuyo (S13)
 
-**54th - kabobaa (4):** ScaryPumpkinFace (S15), puppygirlmaple (S16), trashtro (S16), Ryfri (S16)
+**54th - kabobaa (4):** ScaryPumpkinFace (S15), uhMaple (S16), StrawHatAstro (S16), Ryfri (S16)
 
 **54th - Kaddyn (4):** Broseph (S2), ItsMeAR10 (S5), Andronify (S5), Cloversss (S5)
 
@@ -443,13 +443,13 @@
 
 **71st - CommanderK22_ (3):** DripGodDavid (S15), boyyoo (S16), Dj8ninja (S16)
 
-**71st - ERHDude (3):** Fcrm (S3), stupidsylvia (S3), puppygirlmaple (S3)
+**71st - ERHDude (3):** Fcrm (S3), stupidsylvia (S3), uhMaple (S3)
 
 **71st - fruitlogic (3):** PresidentFleb (S6), DJoee (S6), cherryblawsom (S6)
 
 **71st - gartbak (3):** stupidsylvia (S7), Nuclearsugar (S7), m4ku (S12a)
 
-**71st - Karliffu (3):** Fra49 (S13), DevoyTTV (S14), SAYNAR (S16)
+**71st - KarlFlasagen (3):** Fra49 (S13), DevoyTTV (S14), SAYNAR (S16)
 
 **71st - LightingMC (3):** Potsie (S6), flameh (S12a), evuhlynx (S12a)
 
@@ -467,7 +467,7 @@
 
 **71st - YellowVitt (3):** vynil (S16), Stravilight (S16), DJoee (S16)
 
-**71st - zac083 (3):** Dj8ninja (S5), Karliffu (S5), _carn (S5)
+**71st - zac083 (3):** Dj8ninja (S5), KarlFlasagen (S5), _carn (S5)
 
 **86th - _1mmortal_ (2):** wizarde (S12a), DeluxeSniper (S13)
 
@@ -497,7 +497,7 @@
 
 **86th - ethodog (2):** goompah (S10), SpaceFenix (S10)
 
-**86th - goompah (2):** SOAKLE (S12b), Psykl0ne (S13)
+**86th - goompah (2):** soakle (S12b), Psykl0ne (S13)
 
 **86th - grantfaker (2):** ScaryPumpkinFace (S14), boyyoo (S15)
 
@@ -543,8 +543,6 @@
 
 **106th - ogrechugbo (1):** nsket (S14)
 
-**106th - puppygirlmaple (1):** Dj8ninja (S7)
-
 **106th - Rebelghost (1):** PresidentFleb (S1)
 
 **106th - ScaryPumpkinFace (1):** azoof (S6)
@@ -553,9 +551,11 @@
 
 **106th - skebrown (1):** _shi (S16)
 
+**106th - StrawHatAstro (1):** Fra49 (S16)
+
 **106th - stupidsylvia (1):** Ninetals38 (S8)
 
-**106th - trashtro (1):** Fra49 (S16)
+**106th - uhMaple (1):** Dj8ninja (S7)
 
 **106th - ZebraPantz (1):** Lsnce (S13)
 
@@ -566,7 +566,7 @@
 
 **Creeper (4):** ToontownOnline (S2), CHAINGE (S7), Charrlottie (S9), MajorWoof (S12b)
 
-**Lava (4):** Psykl0ne (S12a), nsket (S12a), Ninetals38 (S12b), puppygirlmaple (S12b)
+**Lava (4):** Psykl0ne (S12a), nsket (S12a), Ninetals38 (S12b), uhMaple (S12b)
 
 **Explosion (1):** BardMain2 (S7)
 
@@ -593,9 +593,9 @@
 
 **9 Seasons (9):** _Dieter (S1,S3-S4,S7-S9,S11,S14-S15), Broseph (S1-S2,S10,S12a-S16), CodeJoshua (S1-S2,S8-S9,S12a-S13,S15-S16), Glarza (S1,S3,S5,S7,S9,S11-S12b,S14), Fra49 (S2-S4,S9,S11,S12b-S13,S15-S16), stupidsylvia (S3,S6-S11,S12b,S14), 4EyedSlime (S6,S8-S10,S12a-S13,S15-S16), dahii (S6,S8-S11,S12b-S13,S15-S16), CommanderK22_ (S8-S9,S11-S16)
 
-**8 Seasons (7):** Normoh (S1-S3,S6,S9-S11,S13), puppygirlmaple (S2-S3,S6-S7,S11,S12b-S13,S16), SpaceFenix (S3,S5,S7-S8,S10-S11,S12b,S15), Karliffu (S4-S6,S12a-S14,S16), Cloversss (S5-S8,S12a-S13,S15), SpyroJ (S7-S11,S12b-S13,S16), evuhlynx (S8,S10-S13,S15-S16)
+**8 Seasons (7):** Normoh (S1-S3,S6,S9-S11,S13), uhMaple (S2-S3,S6-S7,S11,S12b-S13,S16), SpaceFenix (S3,S5,S7-S8,S10-S11,S12b,S15), KarlFlasagen (S4-S6,S12a-S14,S16), Cloversss (S5-S8,S12a-S13,S15), SpyroJ (S7-S11,S12b-S13,S16), evuhlynx (S8,S10-S13,S15-S16)
 
-**7 Seasons (11):** Dj8ninja (S1,S3,S5,S7,S13,S15-S16), PresidentFleb (S1-S2,S5-S6,S12a-S13), Ryfri (S1-S2,S11-S12b,S15-S16), MercuryParadox (S4,S6-S8,S10-S11,S12b), vynil (S4,S7,S11-S12a,S13-S14,S16), acadiangel (S7-S10,S12a-S12b,S14), BoltsInCharge (S7-S11,S13-S14), DevoyTTV (S7,S9,S12a,S13-S16), Nuclearsugar (S7,S10,S12b-S16), SOAKLE (S8-S9,S11-S13,S15), skyzfy (S11-S16)
+**7 Seasons (11):** Dj8ninja (S1,S3,S5,S7,S13,S15-S16), PresidentFleb (S1-S2,S5-S6,S12a-S13), Ryfri (S1-S2,S11-S12b,S15-S16), MercuryParadox (S4,S6-S8,S10-S11,S12b), vynil (S4,S7,S11-S12a,S13-S14,S16), acadiangel (S7-S10,S12a-S12b,S14), BoltsInCharge (S7-S11,S13-S14), DevoyTTV (S7,S9,S12a,S13-S16), Nuclearsugar (S7,S10,S12b-S16), soakle (S8-S9,S11-S13,S15), skyzfy (S11-S16)
 
 **6 Seasons (11):** Charrlottie (S1-S3,S6,S9,S11), Lucarrio (S1,S4-S5,S8-S9,S11), CipherKai (S2,S11-S13,S16), Codwhy (S2,S5,S8,S10,S12a-S12b), Psykl0ne (S2,S11-S13,S15), m4ku (S5,S8,S11-S12a,S15-S16), flameh (S6,S8-S9,S12a,S13,S16), TehBaconBrawlerZ (S6,S9-S12a,S16), PupperKun (S7-S9,S11,S14-S15), CAMKART100 (S10-S11,S13-S16), poWpaH (S10-S14)
 
@@ -607,18 +607,18 @@
 
 **2 Seasons (25):** Eluniel (S1,S7), MaxEvasion (S1-S2), Drkrai (S2,S5), Randehh (S2-S3), Demomaker (S5-S6), fruitlogic (S5-S6), lzmur (S5-S6), automavic (S6,S8), checog (S7,S16), Pooliox (S8,S13), Rohcket (S8,S13), Zenithu (S8,S14), Westcraft00 (S10,S14), Boomblade60 (S11,S13), brinkwhy (S11,S16), AuroreIkuyo (S12b-S13), silverteeth (S13,S15), Tonylmao (S13,S16), ZebraPantz (S13,S15), Bulbexe (S14,S16), Pgy (S14-S15), boyyoo (S15-S16), MichaelPlayMC (S15-S16), omchris (S15-S16), OOGAABOOGA3 (S15-S16)
 
-**1 Season (61):** aalaan (S1), Arich (S1), HigmanFreud (S1), Jordtim (S1), Sten_Stone (S1), pigghetti (S2), ThePeridotKnight (S2), Alacan (S3), ERHDude (S3), jommyappleseed (S3), tagggz (S3), xDiversity (S3), _Fost_ (S4), MangoPlayz (S4), sleepingxd (S4), DKPMatt (S5), Ezehh (S5), Gronyak (S5), jimmyjegs (S5), Captureee (S6), Dyoza (S6), Potsie (S6), commitstaxfraud (S7), jakeyx3 (S7), Livin423 (S7), Phyrrus (S7), AiroKun (S8), _pbo (S9), MinimanTurtle (S9), ShmeckleBoy (S9), smurpes (S9), BENJADDD (S10), kirbey (S10), Cacedoupamso (S11), CoDrake (S11), DogOfKrondor (S11), SiahStone (S11), FearThrows (S12a), xJuliian (S12a), DeluxeSniper (S13), Lsnce (S13), noktime (S13), Plushy33 (S13), turicake (S13), GodlySteal (S14), ogrechugbo (S14), eBrand0 (S15), EndestroyerEpic (S15), ProGirlGamer (S15), TacoDab (S15), vDyre (S15), AlolanSandshrew (S16), BEANJEE (S16), CHANGA (S16), ItzBeeZ (S16), LUCRODIUM (S16), painterwanabe (S16), skebrown (S16), SPEEDYDIGS (S16), trashtro (S16), YellowVitt (S16)
+**1 Season (61):** aalaan (S1), Arich (S1), HigmanFreud (S1), Jordtim (S1), Sten_Stone (S1), pigghetti (S2), ThePeridotKnight (S2), Alacan (S3), ERHDude (S3), jommyappleseed (S3), tagggz (S3), xDiversity (S3), _Fost_ (S4), MangoPlayz (S4), sleepingxd (S4), DKPMatt (S5), Ezehh (S5), Gronyak (S5), jimmyjegs (S5), Captureee (S6), Dyoza (S6), Potsie (S6), commitstaxfraud (S7), jakeyx3 (S7), Livin423 (S7), Phyrrus (S7), AiroKun (S8), _pbo (S9), MinimanTurtle (S9), ShmeckleBoy (S9), smurpes (S9), BENJADDD (S10), kirbey (S10), Cacedoupamso (S11), CoDrake (S11), DogOfKrondor (S11), SiahStone (S11), FearThrows (S12a), xJuliian (S12a), DeluxeSniper (S13), Lsnce (S13), noktime (S13), Plushy33 (S13), turicake (S13), GodlySteal (S14), ogrechugbo (S14), eBrand0 (S15), EndestroyerEpic (S15), ProGirlGamer (S15), TacoDab (S15), vDyre (S15), AlolanSandshrew (S16), BEANJEE (S16), CHANGA (S16), ItzBeeZ (S16), LUCRODIUM (S16), painterwanabe (S16), skebrown (S16), SPEEDYDIGS (S16), StrawHatAstro (S16), YellowVitt (S16)
 
 ---
 ### Debutants
 
 **S1 (36):** _ChrisMS, _Dieter, aalaan, ArcticSeagull, Arich, AsianCheatCode, azoof, benidk, Brodator, Broseph, Charrlottie, CodeJoshua, Dj8ninja, DJoee, Drake132667596, Eluniel, Fcrm, Flcnt, Glarza, Gorgerous, HigmanFreud, JaqOnCraq, Jordtim, Kaismartypants, Kelawesome, Lucarrio, MaxEvasion, Normoh, PresidentFleb, Rebelghost, Ryfri, Sten_Stone, strategy, Stravilight, wizarde, zac083
 
-**S2 (21):** _carn, Aybel, BardMain2, CipherKai, Codwhy, ColdBac, DripGodDavid, Drkrai, Fra49, Kaddyn, lexicuhl, Lighte, natsuvi, pigghetti, Psykl0ne, puppygirlmaple, Randehh, swishduck, ThePeridotKnight, ToontownOnline, WackoFlipper
+**S2 (21):** _carn, Aybel, BardMain2, CipherKai, Codwhy, ColdBac, DripGodDavid, Drkrai, Fra49, Kaddyn, lexicuhl, Lighte, natsuvi, pigghetti, Psykl0ne, Randehh, swishduck, ThePeridotKnight, ToontownOnline, uhMaple, WackoFlipper
 
 **S3 (12):** Alacan, Bobbytheturtle, CHAINGE, ERHDude, jommyappleseed, nsket, OnlyHalf, SpaceFenix, stupidsylvia, tagggz, xDiversity, zCent
 
-**S4 (8):** _Fost_, ItsMeAR10, Karliffu, MangoPlayz, MercuryParadox, Omertosa, sleepingxd, vynil
+**S4 (8):** _Fost_, ItsMeAR10, KarlFlasagen, MangoPlayz, MercuryParadox, Omertosa, sleepingxd, vynil
 
 **S5 (13):** alexnv, Andronify, Cloversss, Demomaker, DKPMatt, Ezehh, FrostBros, fruitlogic, gartbak, Gronyak, jimmyjegs, lzmur, m4ku
 
@@ -626,7 +626,7 @@
 
 **S7 (13):** acadiangel, BoltsInCharge, checog, commitstaxfraud, DevoyTTV, jakeyx3, Livin423, Lynxo, Nuclearsugar, Phyrrus, PupperKun, SAYNAR, SpyroJ
 
-**S8 (11):** AHSOKATANOSTAN, AiroKun, CommanderK22_, DarrenBGP, evuhlynx, Ninetals38, Pooliox, Rohcket, sgouche, SOAKLE, Zenithu
+**S8 (11):** AHSOKATANOSTAN, AiroKun, CommanderK22_, DarrenBGP, evuhlynx, Ninetals38, Pooliox, Rohcket, sgouche, soakle, Zenithu
 
 **S9 (7):** _pbo, Caydone, Ginzburg, MinimanTurtle, ShmeckleBoy, smurpes, TheRealHagrid
 
@@ -644,6 +644,6 @@
 
 **S15 (9):** boyyoo, eBrand0, EndestroyerEpic, MichaelPlayMC, omchris, OOGAABOOGA3, ProGirlGamer, TacoDab, vDyre
 
-**S16 (10):** AlolanSandshrew, BEANJEE, CHANGA, ItzBeeZ, LUCRODIUM, painterwanabe, skebrown, SPEEDYDIGS, trashtro, YellowVitt
+**S16 (10):** AlolanSandshrew, BEANJEE, CHANGA, ItzBeeZ, LUCRODIUM, painterwanabe, skebrown, SPEEDYDIGS, StrawHatAstro, YellowVitt
 
 ---

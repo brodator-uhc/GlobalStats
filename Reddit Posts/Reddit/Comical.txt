@@ -7,12 +7,12 @@
 
 **S2: DevoyTTV (7)**
 
-**S3: Karliffu (3), Stravilight (0), TheSlimeBrother (3)**
+**S3: KarlFlasagen (3), Stravilight (0), TheSlimeBrother (3)**
 
 ---
 ### Runner Ups
 
-**S1:** Crafters (2), Karliffu (0), Slooshyy (0), TheSheepMasters (0)
+**S1:** Crafters (2), KarlFlasagen (0), Slooshyy (0), TheSheepMasters (0)
 
 **S2:** DatGuyAdam (3)
 
@@ -34,7 +34,7 @@
 
 **S2:** N/A
 
-**S3:** Fcrm (1), Glarza (1), Tharve (4) & Karliffu (3), Stravilight (0), TheSlimeBrother (3)
+**S3:** Fcrm (1), Glarza (1), Tharve (4) & KarlFlasagen (3), Stravilight (0), TheSlimeBrother (3)
 
 ---
 ### First Damage
@@ -75,7 +75,7 @@
 ---
 ### Kills
 
-**1st - DevoyTTV (7):** Evzenitable (S2), Rebelghost (S2), Cubic44 (S2), ghostblurr (S2), Karliffu (S2), _1mmortal_ (S2), DatGuyAdam (S2)
+**1st - DevoyTTV (7):** Evzenitable (S2), Rebelghost (S2), Cubic44 (S2), ghostblurr (S2), KarlFlasagen (S2), _1mmortal_ (S2), DatGuyAdam (S2)
 
 **2nd - _1mmortal_ (5):** ItsShqky (S1), _Fost_ (S1), Crafters (S1), nFang (S2), whitetimewolf (S2)
 
@@ -83,7 +83,7 @@
 
 **4th - Tharve (4):** Zcin (S3), _Dieter (S3), TayUHC (S3), natsuvi (S3)
 
-**5th - Bofishkix (3):** Karliffu (S1), Slooshyy (S1), TayUHC (S2)
+**5th - Bofishkix (3):** KarlFlasagen (S1), Slooshyy (S1), TayUHC (S2)
 
 **5th - DatGuyAdam (3):** Phyrrus (S2), Glarza (S2), Fxther (S2)
 
@@ -91,7 +91,7 @@
 
 **5th - JamestheDouglas (3):** ghostblurr (S1), Vetmire (S1), TonyEatWorld (S1)
 
-**5th - Karliffu (3):** Zebobo10 (S3), Rebelghost (S3), _1mmortal_ (S3)
+**5th - KarlFlasagen (3):** Zebobo10 (S3), Rebelghost (S3), _1mmortal_ (S3)
 
 **5th - TheSlimeBrother (3):** Rohcket (S3), NickPlaysGames15 (S3), egl_ (S3)
 
@@ -139,7 +139,7 @@
 ---
 ### Participation
 
-**3 Seasons (5):** _1mmortal_ (S1-S3), ItsShqky (S1-S3), Karliffu (S1-S3), TayUHC (S1-S3), Vetmire (S1-S3)
+**3 Seasons (5):** _1mmortal_ (S1-S3), ItsShqky (S1-S3), KarlFlasagen (S1-S3), TayUHC (S1-S3), Vetmire (S1-S3)
 
 **2 Seasons (12):** _Fost_ (S1-S2), Bofishkix (S1-S2), Cubic44 (S1-S2), egl_ (S1,S3), Fxther (S1-S2), ghostblurr (S1-S2), Plushy33 (S1-S2), Slooshyy (S1-S2), ArcticSeagull (S2-S3), Glarza (S2-S3), NickPlaysGames15 (S2-S3), Rebelghost (S2-S3)
 
@@ -148,7 +148,7 @@
 ---
 ### Debutants
 
-**S1 (20):** _1mmortal_, _Fost_, Bofishkix, Crafters, Cubic44, egl_, Fxther, ghostblurr, ItsShqky, JamestheDouglas, Karliffu, Nyxana, Plushy33, QuilJ1, Slooshyy, TayUHC, TheBP, TheSheepMasters, TonyEatWorld, Vetmire
+**S1 (20):** _1mmortal_, _Fost_, Bofishkix, Crafters, Cubic44, egl_, Fxther, ghostblurr, ItsShqky, JamestheDouglas, KarlFlasagen, Nyxana, Plushy33, QuilJ1, Slooshyy, TayUHC, TheBP, TheSheepMasters, TonyEatWorld, Vetmire
 
 **S2 (14):** ArcticSeagull, DatGuyAdam, DevoyTTV, Evzenitable, FrozenBenny, Glarza, nFang, NickPlaysGames15, Nikanod, Phyrrus, Rebelghost, Sten_Stone, SummerBqsh, whitetimewolf
 

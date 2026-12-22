@@ -7,26 +7,34 @@
 
 **S2: benidk (4)**, *Dj8ninja (0)*
 
+**S3: alexnv (7)**
+
 ---
 ### Runner Ups
 
 **S1:** _Dieter (1), benidk (1), Fra49 (1), Psykl0ne (0)
 
-**S2:** MajorWoof (3), trashtro (4)
+**S2:** MajorWoof (3), StrawHatAstro (4)
+
+**S3:** Fcrm (3)
 
 ---
 ### Most Kills
 
 **S1:** Bobbytheturtle (5)
 
-**S2:** benidk, trashtro (4)
+**S2:** benidk, StrawHatAstro (4)
+
+**S3:** alexnv (7)
 
 ---
 ### Most Kills (Team)
 
 **S1:** Bobbytheturtle (5), broccoliar (1), CodeJoshua (0), flameh (3)
 
-**S2:** MajorWoof (3), trashtro (4)
+**S2:** MajorWoof (3), StrawHatAstro (4)
+
+**S3:** N/A
 
 ---
 ### First Damage
@@ -35,12 +43,16 @@
 
 **S2:** Rebelghost (0:0:21)
 
+**S3:** Rebelghost (0:0:20)
+
 ---
 ### Ironman
 
 **S1:** MajorWoof (1:25:33)
 
 **S2:** zac083 (1:4:22)
+
+**S3:** MercuryParadox (0:52:19)
 
 ---
 ### First Blood
@@ -49,6 +61,8 @@
 
 **S2:** ArcticSeagull (Bobbytheturtle)
 
+**S3:** Lighte (broccoliar)
+
 ---
 ### First Death
 
@@ -56,58 +70,70 @@
 
 **S2:** Fra49 (Lava)
 
+**S3:** broccoliar (Lighte)
+
 ---
 ### Kills
 
-**1st - Fcrm (7):** CodeJoshua (S1), broccoliar (S1), alexnv (S1), strategy (S1), ArcticSeagull (S2), broccoliar (S2), boyyoo (S2)
+**1st - Fcrm (10):** CodeJoshua (S1), broccoliar (S1), alexnv (S1), strategy (S1), ArcticSeagull (S2), broccoliar (S2), boyyoo (S2), MajorWoof (S3), nsket (S3), Lynxo (S3)
 
-**2nd - benidk (5):** MajorWoof (S1), ShootingGoats (S2), ColdBac (S2), MajorWoof (S2), trashtro (S2)
+**2nd - alexnv (7):** Psykl0ne (S3), kabobaa (S3), JampoJohn (S3), _Dieter (S3), Cloversss (S3), benidk (S3), Fcrm (S3)
 
-**2nd - Bobbytheturtle (5):** DripGodDavid (S1), Karliffu (S1), Lighte (S1), _Dieter (S1), zac083 (S1)
+**2nd - benidk (7):** MajorWoof (S1), ShootingGoats (S2), ColdBac (S2), MajorWoof (S2), StrawHatAstro (S2), grantfaker (S3), CodeJoshua (S3)
 
-**4th - Lighte (4):** TheSlimeBrother (S1), JampoJohn (S1), ArcticSeagull (S1), CurdledDrip (S2)
+**4th - Lighte (6):** TheSlimeBrother (S1), JampoJohn (S1), ArcticSeagull (S1), CurdledDrip (S2), broccoliar (S3), SpaceFenix (S3)
 
-**4th - trashtro (4):** JampoJohn (S2), PresidentFleb (S2), _carn (S2), Fcrm (S2)
+**5th - Bobbytheturtle (5):** DripGodDavid (S1), KarlFlasagen (S1), Lighte (S1), _Dieter (S1), zac083 (S1)
 
-**6th - broccoliar (3):** TehBaconBrawlerZ (S1), strategy (S2), Lighte (S2)
+**5th - Cloversss (5):** Psykl0ne (S1), PresidentFleb (S1), Fra49 (S1), Dj8ninja (S3), TehBaconBrawlerZ (S3)
 
-**6th - Cloversss (3):** Psykl0ne (S1), PresidentFleb (S1), Fra49 (S1)
+**7th - nsket (4):** dahii (S1), Lighte (S3), vynil (S3), dahii (S3)
 
-**6th - flameh (3):** CurdledDrip (S1), Cloversss (S1), benidk (S1)
+**7th - StrawHatAstro (4):** JampoJohn (S2), PresidentFleb (S2), _carn (S2), Fcrm (S2)
 
-**6th - MajorWoof (3):** TheSlimeBrother (S2), CodeJoshua (S2), OOGAABOOGA3 (S2)
+**9th - broccoliar (3):** TehBaconBrawlerZ (S1), strategy (S2), Lighte (S2)
 
-**6th - OOGAABOOGA3 (3):** dahii (S2), Psykl0ne (S2), zac083 (S2)
+**9th - CodeJoshua (3):** flameh (S2), KarlFlasagen (S2), PresidentFleb (S3)
 
-**11th - ArcticSeagull (2):** Bobbytheturtle (S2), Dj8ninja (S2)
+**9th - flameh (3):** CurdledDrip (S1), Cloversss (S1), benidk (S1)
 
-**11th - CodeJoshua (2):** flameh (S2), Karliffu (S2)
+**9th - MajorWoof (3):** TheSlimeBrother (S2), CodeJoshua (S2), OOGAABOOGA3 (S2)
 
-**11th - Karliffu (2):** Rohcket (S1), Rebelghost (S2)
+**9th - OOGAABOOGA3 (3):** dahii (S2), Psykl0ne (S2), zac083 (S2)
 
-**14th - _carn (1):** Lynxo (S2)
+**14th - _Dieter (2):** Dj8ninja (S1), Broseph (S3)
 
-**14th - _Dieter (1):** Dj8ninja (S1)
+**14th - ArcticSeagull (2):** Bobbytheturtle (S2), Dj8ninja (S2)
 
-**14th - Broseph (1):** MercuryParadox (S1)
+**14th - KarlFlasagen (2):** Rohcket (S1), Rebelghost (S2)
 
-**14th - CurdledDrip (1):** lottebunny (S1)
+**17th - _carn (1):** Lynxo (S2)
 
-**14th - dahii (1):** Broseph (S1)
+**17th - boyyoo (1):** flameh (S3)
 
-**14th - Dj8ninja (1):** boyyoo (S1)
+**17th - Broseph (1):** MercuryParadox (S1)
 
-**14th - Fra49 (1):** zCent (S1)
+**17th - CurdledDrip (1):** lottebunny (S1)
 
-**14th - lottebunny (1):** Fcrm (S1)
+**17th - dahii (1):** Broseph (S1)
 
-**14th - nsket (1):** dahii (S1)
+**17th - Dj8ninja (1):** boyyoo (S1)
 
-**14th - PresidentFleb (1):** alexnv (S2)
+**17th - Fra49 (1):** zCent (S1)
 
-**14th - strategy (1):** nsket (S1)
+**17th - kabobaa (1):** Rebelghost (S3)
 
-**14th - TheSlimeBrother (1):** MercuryParadox (S2)
+**17th - lottebunny (1):** Fcrm (S1)
+
+**17th - PresidentFleb (1):** alexnv (S2)
+
+**17th - strategy (1):** nsket (S1)
+
+**17th - TehBaconBrawlerZ (1):** MercuryParadox (S3)
+
+**17th - TheSlimeBrother (1):** MercuryParadox (S2)
+
+**17th - vynil (1):** boyyoo (S3)
 
 ---
 ### PvE Deaths
@@ -117,15 +143,19 @@
 ---
 ### Participation
 
-**2 Seasons (23):** alexnv (S1-S2), ArcticSeagull (S1-S2), benidk (S1-S2), Bobbytheturtle (S1-S2), boyyoo (S1-S2), broccoliar (S1-S2), CodeJoshua (S1-S2), CurdledDrip (S1-S2), dahii (S1-S2), Dj8ninja (S1-S2), Fcrm (S1-S2), flameh (S1-S2), Fra49 (S1-S2), JampoJohn (S1-S2), Karliffu (S1-S2), Lighte (S1-S2), MajorWoof (S1-S2), MercuryParadox (S1-S2), PresidentFleb (S1-S2), Psykl0ne (S1-S2), strategy (S1-S2), TheSlimeBrother (S1-S2), zac083 (S1-S2)
+**3 Seasons (15):** alexnv (S1-S3), benidk (S1-S3), boyyoo (S1-S3), broccoliar (S1-S3), CodeJoshua (S1-S3), dahii (S1-S3), Dj8ninja (S1-S3), Fcrm (S1-S3), flameh (S1-S3), JampoJohn (S1-S3), Lighte (S1-S3), MajorWoof (S1-S3), MercuryParadox (S1-S3), PresidentFleb (S1-S3), Psykl0ne (S1-S3)
 
-**1 Season (16):** _Dieter (S1), Broseph (S1), Cloversss (S1), DripGodDavid (S1), lottebunny (S1), nsket (S1), Rohcket (S1), TehBaconBrawlerZ (S1), zCent (S1), _carn (S2), ColdBac (S2), Lynxo (S2), OOGAABOOGA3 (S2), Rebelghost (S2), ShootingGoats (S2), trashtro (S2)
+**2 Seasons (15):** _Dieter (S1,S3), ArcticSeagull (S1-S2), Bobbytheturtle (S1-S2), Broseph (S1,S3), Cloversss (S1,S3), CurdledDrip (S1-S2), Fra49 (S1-S2), KarlFlasagen (S1-S2), nsket (S1,S3), strategy (S1-S2), TehBaconBrawlerZ (S1,S3), TheSlimeBrother (S1-S2), zac083 (S1-S2), Lynxo (S2-S3), Rebelghost (S2-S3)
+
+**1 Season (13):** DripGodDavid (S1), lottebunny (S1), Rohcket (S1), zCent (S1), _carn (S2), ColdBac (S2), OOGAABOOGA3 (S2), ShootingGoats (S2), StrawHatAstro (S2), grantfaker (S3), kabobaa (S3), SpaceFenix (S3), vynil (S3)
 
 ---
 ### Debutants
 
-**S1 (32):** _Dieter, alexnv, ArcticSeagull, benidk, Bobbytheturtle, boyyoo, broccoliar, Broseph, Cloversss, CodeJoshua, CurdledDrip, dahii, Dj8ninja, DripGodDavid, Fcrm, flameh, Fra49, JampoJohn, Karliffu, Lighte, lottebunny, MajorWoof, MercuryParadox, nsket, PresidentFleb, Psykl0ne, Rohcket, strategy, TehBaconBrawlerZ, TheSlimeBrother, zac083, zCent
+**S1 (32):** _Dieter, alexnv, ArcticSeagull, benidk, Bobbytheturtle, boyyoo, broccoliar, Broseph, Cloversss, CodeJoshua, CurdledDrip, dahii, Dj8ninja, DripGodDavid, Fcrm, flameh, Fra49, JampoJohn, KarlFlasagen, Lighte, lottebunny, MajorWoof, MercuryParadox, nsket, PresidentFleb, Psykl0ne, Rohcket, strategy, TehBaconBrawlerZ, TheSlimeBrother, zac083, zCent
 
-**S2 (7):** _carn, ColdBac, Lynxo, OOGAABOOGA3, Rebelghost, ShootingGoats, trashtro
+**S2 (7):** _carn, ColdBac, Lynxo, OOGAABOOGA3, Rebelghost, ShootingGoats, StrawHatAstro
+
+**S3 (4):** grantfaker, kabobaa, SpaceFenix, vynil
 
 ---

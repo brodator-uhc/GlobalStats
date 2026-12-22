@@ -71,27 +71,27 @@
 
 **S1:** Greeples (ShyGus)
 
-**S2:** benidk (puppygirlmaple)
+**S2:** benidk (uhMaple)
 
-**S3:** Glarza & puppygirlmaple (Double Kill)
+**S3:** Glarza & uhMaple (Double Kill)
 
-**S4:** strategy (Karliffu)
+**S4:** strategy (KarlFlasagen)
 
 ---
 ### First Death
 
 **S1:** IyaIsMad (Creeper)
 
-**S2:** puppygirlmaple (benidk)
+**S2:** uhMaple (benidk)
 
-**S3:** puppygirlmaple & Glarza (Double Kill)
+**S3:** uhMaple & Glarza (Double Kill)
 
-**S4:** Karliffu (strategy)
+**S4:** KarlFlasagen (strategy)
 
 ---
 ### Kills
 
-**1st - benidk (9):** puppygirlmaple (S2), Spacepod_ (S2), Dyoza (S2), Jordtim (S3), Charrlottie (S3), Normoh (S3), Bobbytheturtle (S3), 123SteveBob (S4), ColdBac (S4)
+**1st - benidk (9):** uhMaple (S2), Spacepod_ (S2), Dyoza (S2), Jordtim (S3), Charrlottie (S3), Normoh (S3), Bobbytheturtle (S3), 123SteveBob (S4), ColdBac (S4)
 
 **2nd - SpaceFenix (7):** Drkrai (S1), Gorgerous (S1), Livin423 (S1), Captinn (S2), Gorgerous (S2), Pie212_123 (S2), BardMain2 (S2)
 
@@ -103,7 +103,7 @@
 
 **6th - Caydone (4):** natsuvi (S3), lexicuhl (S3), BardMain2 (S3), wizarde (S3)
 
-**6th - ItsShqky (4):** Jordtim (S1), puppygirlmaple (S1), vynil (S2), evuhlynx (S4)
+**6th - ItsShqky (4):** Jordtim (S1), uhMaple (S1), vynil (S2), evuhlynx (S4)
 
 **8th - Aybel (3):** Dyoza (S3), WackoFlipper (S3), strategy (S4)
 
@@ -117,7 +117,7 @@
 
 **8th - Dyoza (3):** automavic (S1), CodeJoshua (S1), natsuvi (S1)
 
-**8th - FrostBros (3):** SpaceFenix (S1), Karliffu (S1), Eluniel (S1)
+**8th - FrostBros (3):** SpaceFenix (S1), KarlFlasagen (S1), Eluniel (S1)
 
 **8th - MaxEvasion (3):** DungusFluffy (S2), 123SteveBob (S2), ColdBac (S3)
 
@@ -133,7 +133,7 @@
 
 **18th - Eluniel (2):** Randehh (S1), Glarza (S2)
 
-**18th - Glarza (2):** SpyroJ (S2), puppygirlmaple (S3)
+**18th - Glarza (2):** SpyroJ (S2), uhMaple (S3)
 
 **18th - Kaddyn (2):** nsket (S2), CodeJoshua (S3)
 
@@ -157,7 +157,7 @@
 
 **28th - Greeples (1):** ShyGus (S1)
 
-**28th - Karliffu (1):** benidk (S1)
+**28th - KarlFlasagen (1):** benidk (S1)
 
 **28th - Livin423 (1):** Greeples (S1)
 
@@ -165,13 +165,13 @@
 
 **28th - Pie212_123 (1):** Jordtim (S2)
 
-**28th - puppygirlmaple (1):** Glarza (S3)
-
 **28th - Randehh (1):** Charrlottie (S1)
 
 **28th - Spacepod_ (1):** MaxEvasion (S2)
 
-**28th - strategy (1):** Karliffu (S4)
+**28th - strategy (1):** KarlFlasagen (S4)
+
+**28th - uhMaple (1):** Glarza (S3)
 
 **28th - WackoFlipper (1):** DogOfKrondor (S3)
 
@@ -189,16 +189,16 @@
 
 **4 Seasons (5):** benidk (S1-S4), Dyoza (S1-S4), ItsShqky (S1-S4), natsuvi (S1-S4), wizarde (S1-S4)
 
-**3 Seasons (8):** Charrlottie (S1,S3-S4), CodeJoshua (S1-S3), IyaIsMad (S1-S3), Jordtim (S1-S3), puppygirlmaple (S1-S3), Bobbytheturtle (S2-S4), ColdBac (S2-S4), omchris (S2-S4)
+**3 Seasons (8):** Charrlottie (S1,S3-S4), CodeJoshua (S1-S3), IyaIsMad (S1-S3), Jordtim (S1-S3), uhMaple (S1-S3), Bobbytheturtle (S2-S4), ColdBac (S2-S4), omchris (S2-S4)
 
-**2 Seasons (21):** automavic (S1,S4), Eluniel (S1-S2), FrostBros (S1-S2), Gorgerous (S1-S2), Karliffu (S1,S4), Randehh (S1-S2), SpaceFenix (S1-S2), SpyroJ (S1-S2), 123SteveBob (S2,S4), BardMain2 (S2-S3), Bradzi (S2-S3), Glarza (S2-S3), Kaddyn (S2-S3), MaxEvasion (S2-S3), nsket (S2,S4), Aybel (S3-S4), Biwitch (S3-S4), Davidsid (S3-S4), MajorWoof (S3-S4), Normoh (S3-S4), Spongey (S3-S4)
+**2 Seasons (21):** automavic (S1,S4), Eluniel (S1-S2), FrostBros (S1-S2), Gorgerous (S1-S2), KarlFlasagen (S1,S4), Randehh (S1-S2), SpaceFenix (S1-S2), SpyroJ (S1-S2), 123SteveBob (S2,S4), BardMain2 (S2-S3), Bradzi (S2-S3), Glarza (S2-S3), Kaddyn (S2-S3), MaxEvasion (S2-S3), nsket (S2,S4), Aybel (S3-S4), Biwitch (S3-S4), Davidsid (S3-S4), MajorWoof (S3-S4), Normoh (S3-S4), Spongey (S3-S4)
 
 **1 Season (29):** DevoyTTV (S1), Drkrai (S1), Greeples (S1), Livin423 (S1), ShyGus (S1), ToontownOnline (S1), 4EyedSlime (S2), Captinn (S2), Coward (S2), DungusFluffy (S2), Pie212_123 (S2), Spacepod_ (S2), vynil (S2), AHSOKATANOSTAN (S3), alexnv (S3), ArcticSeagull (S3), azoof (S3), Caydone (S3), DogOfKrondor (S3), lexicuhl (S3), WackoFlipper (S3), catgirlharmony (S4), cherryblawsom (S4), Cloversss (S4), DarrenBGP (S4), DJoee (S4), evuhlynx (S4), strategy (S4), TehBaconBrawlerZ (S4)
 
 ---
 ### Debutants
 
-**S1 (24):** automavic, benidk, Charrlottie, CodeJoshua, DevoyTTV, Drkrai, Dyoza, Eluniel, FrostBros, Gorgerous, Greeples, ItsShqky, IyaIsMad, Jordtim, Karliffu, Livin423, natsuvi, puppygirlmaple, Randehh, ShyGus, SpaceFenix, SpyroJ, ToontownOnline, wizarde
+**S1 (24):** automavic, benidk, Charrlottie, CodeJoshua, DevoyTTV, Drkrai, Dyoza, Eluniel, FrostBros, Gorgerous, Greeples, ItsShqky, IyaIsMad, Jordtim, KarlFlasagen, Livin423, natsuvi, Randehh, ShyGus, SpaceFenix, SpyroJ, ToontownOnline, uhMaple, wizarde
 
 **S2 (17):** 123SteveBob, 4EyedSlime, BardMain2, Bobbytheturtle, Bradzi, Captinn, ColdBac, Coward, DungusFluffy, Glarza, Kaddyn, MaxEvasion, nsket, omchris, Pie212_123, Spacepod_, vynil
 

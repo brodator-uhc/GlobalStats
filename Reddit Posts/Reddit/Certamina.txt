@@ -25,6 +25,8 @@
 
 **S11: chloesad (6)**, *centraleric (1), MercuryParadox (0)*
 
+**S12: Maxwellfifty (5)**, *SiahStone (1)*
+
 ---
 ### Runner Ups
 
@@ -49,6 +51,8 @@
 **S10:** ChainingVermin2 (4), SharkeyJaws (0), TalonBX (2)
 
 **S11:** floobel (1), Gorgerous (0), ShyGus (1)
+
+**S12:** cherryblawsom (0), JerseyTheDevil (1)
 
 ---
 ### Most Kills
@@ -75,6 +79,8 @@
 
 **S11:** chloesad (6)
 
+**S12:** Maxwellfifty (5)
+
 ---
 ### Most Kills (Team)
 
@@ -99,6 +105,8 @@
 **S10:** ChainingVermin2 (4), SharkeyJaws (0), TalonBX (2)
 
 **S11:** centraleric (1), chloesad (6), MercuryParadox (0)
+
+**S12:** Maxwellfifty (5), SiahStone (1) & ChainingVermin2 (4), YellowVitt (2)
 
 ---
 ### First Damage
@@ -125,6 +133,8 @@
 
 **S11:** Boomblade60 (0:5:27)
 
+**S12:** ColdBac (0:1:37)
+
 ---
 ### Ironman
 
@@ -149,6 +159,8 @@
 **S10:** Jakekub (1:9:30)
 
 **S11:** fruitlogic (1:14:23)
+
+**S12:** Brodator (0:53:6)
 
 ---
 ### First Blood
@@ -175,6 +187,8 @@
 
 **S11:** centraleric (Gorgerous)
 
+**S12:** Greeples (tagggz)
+
 ---
 ### First Death
 
@@ -200,10 +214,12 @@
 
 **S11:** Gorgerous (centraleric)
 
+**S12:** tagggz (Greeples)
+
 ---
 ### Kills
 
-**1st - Maxwellfifty (15):** Joeylinks (S4), MrCraftinator (S4), KatyLawson (S5), AttackZach_ (S6), Jordtim (S7), lottebunny (S7), 5hup (S7), Omertosa (S7), PaperVinnie (S8), Chasmic (S9), GeeSam (S9), TheKevJawn (S9), Nintendoshi (S9), fruitlogic (S9), MercuryParadox (S9)
+**1st - Maxwellfifty (20):** Joeylinks (S4), MrCraftinator (S4), KatyLawson (S5), AttackZach_ (S6), Jordtim (S7), lottebunny (S7), 5hup (S7), Omertosa (S7), PaperVinnie (S8), Chasmic (S9), GeeSam (S9), TheKevJawn (S9), Nintendoshi (S9), fruitlogic (S9), MercuryParadox (S9), TalonBX (S12), TheKevJawn (S12), YellowVitt (S12), ChainingVermin2 (S12), JerseyTheDevil (S12)
 
 **2nd - AttackZach_ (11):** Scurry_ (S1), elllzman619 (S1), epiccheese2 (S2), Pencilguy37 (S3), dashdude (S3), TheSonicJoey (S3), Megahero (S3), Kidfo (S4), Jakekub (S4), dashdude (S4), Maxwellfifty (S8)
 
@@ -213,121 +229,127 @@
 
 **4th - Scurry_ (10):** Archer_ (S1), Jpgesus (S1), 20Below (S1), numdegased (S2), DrDreVit (S2), zachattack416 (S2), Mathyy (S2), Pencilguy37 (S2), TheKevJawn (S2), _Bunnies (S2)
 
-**6th - fruitlogic (7):** TheSonicJoey (S9), lexicuhl (S9), tagggz (S9), SiahStone (S10), Greeples (S10), Chasmic (S10), lexicuhl (S10)
+**6th - ChainingVermin2 (9):** AttackZach_ (S10), Do_You_Minecraft (S10), ColdBac (S10), MaxEvasion (S10), Brodator (S11), Chasmic (S12), zachattack416 (S12), SiahStone (S12), cherryblawsom (S12)
 
-**7th - chloesad (6):** automavic (S11), zachattack416 (S11), cherryblawsom (S11), lexicuhl (S11), floobel (S11), ShyGus (S11)
+**7th - fruitlogic (7):** TheSonicJoey (S9), lexicuhl (S9), tagggz (S9), SiahStone (S10), Greeples (S10), Chasmic (S10), lexicuhl (S10)
 
-**7th - dkemelor (6):** numdegased (S1), Archer_ (S2), PaperVinnie (S5), PaperVinnie (S6), cheesymonkey78 (S6), Bobbytheturtle (S8)
+**7th - Jakekub (7):** MrPolzerino (S3), 20Below (S4), zachattack416 (S7), brodioh (S9), MarcC5M (S10), kirbey (S12), illuminaja (S12)
 
-**7th - MrPolzerino (6):** cheesymonkey78 (S3), Tomochevski (S3), ShyGus (S3), zachattack416 (S3), Maniacmagee (S3), dkemelor (S4)
+**9th - chloesad (6):** automavic (S11), zachattack416 (S11), cherryblawsom (S11), lexicuhl (S11), floobel (S11), ShyGus (S11)
 
-**7th - TheSonicJoey (6):** dkemelor (S1), jordanleevan (S1), Solarois (S1), epiccheese2 (S3), AttackZach_ (S7), Vawqer (S7)
+**9th - dkemelor (6):** numdegased (S1), Archer_ (S2), PaperVinnie (S5), PaperVinnie (S6), cheesymonkey78 (S6), Bobbytheturtle (S8)
 
-**11th - ChainingVermin2 (5):** AttackZach_ (S10), Do_You_Minecraft (S10), ColdBac (S10), MaxEvasion (S10), Brodator (S11)
+**9th - MrPolzerino (6):** cheesymonkey78 (S3), Tomochevski (S3), ShyGus (S3), zachattack416 (S3), Maniacmagee (S3), dkemelor (S4)
 
-**11th - cherryblawsom (5):** automavic (S10), YellowVitt (S10), ChainingVermin2 (S10), ColdBac (S11), TalonBX (S11)
+**9th - TheSonicJoey (6):** dkemelor (S1), jordanleevan (S1), Solarois (S1), epiccheese2 (S3), AttackZach_ (S7), Vawqer (S7)
 
-**11th - Eluniel (5):** dkemelor (S5), Mathyy (S5), TheKevJawn (S5), KaBoom (S5), Joeylinks (S5)
+**13th - cherryblawsom (5):** automavic (S10), YellowVitt (S10), ChainingVermin2 (S10), ColdBac (S11), TalonBX (S11)
 
-**11th - Jakekub (5):** MrPolzerino (S3), 20Below (S4), zachattack416 (S7), brodioh (S9), MarcC5M (S10)
+**13th - Eluniel (5):** dkemelor (S5), Mathyy (S5), TheKevJawn (S5), KaBoom (S5), Joeylinks (S5)
 
-**11th - ShyGus (5):** TheSonicJoey (S4), AttackZach_ (S4), floobel (S4), Hecticity (S5), fruitlogic (S11)
+**13th - ShyGus (5):** TheSonicJoey (S4), AttackZach_ (S4), floobel (S4), Hecticity (S5), fruitlogic (S11)
 
-**11th - tuxpeng (5):** I_is_cheesecake (S8), dkemelor (S8), GeeSam (S8), Emerric (S8), lottebunny (S8)
+**13th - TalonBX (5):** chloesad (S10), Brodator (S10), ChainingVermin2 (S11), automavic (S12), MaxEvasion (S12)
 
-**17th - automavic (4):** buttergolem1 (S10), TheKevJawn (S10), QuilJ1 (S11), Codwhy (S11)
+**13th - tuxpeng (5):** I_is_cheesecake (S8), dkemelor (S8), GeeSam (S8), Emerric (S8), lottebunny (S8)
 
-**17th - Mathyy (4):** WackoFlipper (S2), Norox_ (S2), KatyLawson (S3), floobel (S3)
+**13th - zachattack416 (5):** WackoFlipper (S1), floobel (S5), KatyLawson (S7), MercuryParadox (S12), Greeples (S12)
 
-**17th - tagggz (4):** zachattack416 (S9), Hayzeaux (S9), QuilJ1 (S9), buttergolem1 (S9)
+**19th - automavic (4):** buttergolem1 (S10), TheKevJawn (S10), QuilJ1 (S11), Codwhy (S11)
 
-**17th - WackoFlipper (4):** TheSonicJoey (S1), epiccheese2 (S1), jordanleevan (S2), dkemelor (S2)
+**19th - Chasmic (4):** friigiid (S7), lottebunny (S9), SharkeyJaws (S12), Brodator (S12)
 
-**21st - 5hup (3):** jvevo (S7), Vawqer (S8), TheSonicJoey (S8)
+**19th - Mathyy (4):** WackoFlipper (S2), Norox_ (S2), KatyLawson (S3), floobel (S3)
 
-**21st - Brodator (3):** Nikikula (S10), MaxEvasion (S11), Boomblade60 (S11)
+**19th - MaxEvasion (4):** zachattack416 (S10), TalonBX (S10), MercuryParadox (S10), wibbol (S12)
 
-**21st - floobel (3):** TheKevJawn (S4), AttackZach_ (S8), Greeples (S11)
+**19th - tagggz (4):** zachattack416 (S9), Hayzeaux (S9), QuilJ1 (S9), buttergolem1 (S9)
 
-**21st - jordanleevan (3):** c1n (S3), AttackZach_ (S3), ChocoTaco622 (S3)
+**19th - WackoFlipper (4):** TheSonicJoey (S1), epiccheese2 (S1), jordanleevan (S2), dkemelor (S2)
 
-**21st - KaBoom (3):** 20Below (S5), dashdude (S5), ShyGus (S5)
+**25th - 5hup (3):** jvevo (S7), Vawqer (S8), TheSonicJoey (S8)
 
-**21st - Maniacmagee (3):** miles1baseball (S3), KaBoom (S3), TheKevJawn (S3)
+**25th - Brodator (3):** Nikikula (S10), MaxEvasion (S11), Boomblade60 (S11)
 
-**21st - MaxEvasion (3):** zachattack416 (S10), TalonBX (S10), MercuryParadox (S10)
+**25th - floobel (3):** TheKevJawn (S4), AttackZach_ (S8), Greeples (S11)
 
-**21st - MercuryParadox (3):** Jakekub (S9), SiahStone (S9), Gorgerous (S10)
+**25th - Greeples (3):** tagggz (S12), chloesad (S12), lexicuhl (S12)
 
-**21st - ScottPirie (3):** MarcoHan (S4), _Bunnies (S4), ShyGus (S4)
+**25th - jordanleevan (3):** c1n (S3), AttackZach_ (S3), ChocoTaco622 (S3)
 
-**21st - TalonBX (3):** chloesad (S10), Brodator (S10), ChainingVermin2 (S11)
+**25th - KaBoom (3):** 20Below (S5), dashdude (S5), ShyGus (S5)
 
-**21st - zachattack416 (3):** WackoFlipper (S1), floobel (S5), KatyLawson (S7)
+**25th - Maniacmagee (3):** miles1baseball (S3), KaBoom (S3), TheKevJawn (S3)
 
-**32nd - 20Below (2):** insanegguy (S4), MrPolzerino (S4)
+**25th - MercuryParadox (3):** Jakekub (S9), SiahStone (S9), Gorgerous (S10)
 
-**32nd - Chasmic (2):** friigiid (S7), lottebunny (S9)
+**25th - ScottPirie (3):** MarcoHan (S4), _Bunnies (S4), ShyGus (S4)
 
-**32nd - ChocoTaco622 (2):** Jordtim (S1), jordanleevan (S3)
+**34th - 20Below (2):** insanegguy (S4), MrPolzerino (S4)
 
-**32nd - epiccheese2 (2):** Tomochevski (S1), AttackZach_ (S2)
+**34th - ChocoTaco622 (2):** Jordtim (S1), jordanleevan (S3)
 
-**32nd - Evader22 (2):** TommySuX (S6), ShyGus (S6)
+**34th - epiccheese2 (2):** Tomochevski (S1), AttackZach_ (S2)
 
-**32nd - GeeSam (2):** miles1baseball (S8), Brodator (S9)
+**34th - Evader22 (2):** TommySuX (S6), ShyGus (S6)
 
-**32nd - Joeylinks (2):** QuilJ1 (S5), Eluniel (S5)
+**34th - GeeSam (2):** miles1baseball (S8), Brodator (S9)
 
-**32nd - Jordtim (2):** TheKevJawn (S1), ChocoTaco622 (S1)
+**34th - Joeylinks (2):** QuilJ1 (S5), Eluniel (S5)
 
-**32nd - lexicuhl (2):** Jakekub (S10), JerseyTheDevil (S11)
+**34th - Jordtim (2):** TheKevJawn (S1), ChocoTaco622 (S1)
 
-**32nd - lottebunny (2):** Chasmic (S8), ShyGus (S9)
+**34th - lexicuhl (2):** Jakekub (S10), JerseyTheDevil (S11)
 
-**32nd - Norox_ (2):** WirdDirectioner (S1), KatyLawson (S1)
+**34th - lottebunny (2):** Chasmic (S8), ShyGus (S9)
 
-**32nd - PaperVinnie (2):** TheKevJawn (S6), oDogLFC (S8)
+**34th - Norox_ (2):** WirdDirectioner (S1), KatyLawson (S1)
 
-**32nd - Vawqer (2):** QuilJ1 (S6), GeeSam (S7)
+**34th - PaperVinnie (2):** TheKevJawn (S6), oDogLFC (S8)
 
-**45th - _Bunnies (1):** epiccheese2 (S4)
+**34th - SiahStone (2):** wibbol (S9), Jakekub (S12)
 
-**45th - AmbientDan (1):** SiahStone (S11)
+**34th - Vawqer (2):** QuilJ1 (S6), GeeSam (S7)
 
-**45th - Boomblade60 (1):** AmbientDan (S11)
+**34th - YellowVitt (2):** ColdBac (S12), starlxghtmoon (S12)
 
-**45th - centraleric (1):** Gorgerous (S11)
+**48th - _Bunnies (1):** epiccheese2 (S4)
 
-**45th - cheesymonkey78 (1):** Mathyy (S6)
+**48th - AmbientDan (1):** SiahStone (S11)
 
-**45th - Codwhy (1):** Maxwellfifty (S11)
+**48th - Boomblade60 (1):** AmbientDan (S11)
 
-**45th - ColdBac (1):** fruitlogic (S10)
+**48th - centraleric (1):** Gorgerous (S11)
 
-**45th - elllzman619 (1):** zachattack416 (S1)
+**48th - cheesymonkey78 (1):** Mathyy (S6)
 
-**45th - friigiid (1):** OnlyCosmia (S8)
+**48th - Codwhy (1):** Maxwellfifty (S11)
 
-**45th - I_is_cheesecake (1):** friigiid (S8)
+**48th - ColdBac (1):** fruitlogic (S10)
 
-**45th - illuminaja (1):** TheKevJawn (S11)
+**48th - elllzman619 (1):** zachattack416 (S1)
 
-**45th - numdegased (1):** Norox_ (S1)
+**48th - friigiid (1):** OnlyCosmia (S8)
 
-**45th - Omertosa (1):** ShyGus (S7)
+**48th - I_is_cheesecake (1):** friigiid (S8)
 
-**45th - OnlyCosmia (1):** floobel (S8)
+**48th - illuminaja (1):** TheKevJawn (S11)
 
-**45th - Pencilguy37 (1):** TheSonicJoey (S2)
+**48th - JerseyTheDevil (1):** jamertxn (S12)
 
-**45th - SiahStone (1):** wibbol (S9)
+**48th - numdegased (1):** Norox_ (S1)
 
-**45th - TehBaconBrawlerZ (1):** illuminaja (S11)
+**48th - Omertosa (1):** ShyGus (S7)
 
-**45th - Tomochevski (1):** alfierobey (S3)
+**48th - OnlyCosmia (1):** floobel (S8)
 
-**45th - wibbol (1):** VeniiiD (S9)
+**48th - Pencilguy37 (1):** TheSonicJoey (S2)
+
+**48th - TehBaconBrawlerZ (1):** illuminaja (S11)
+
+**48th - Tomochevski (1):** alfierobey (S3)
+
+**48th - wibbol (1):** VeniiiD (S9)
 
 ---
 ### PvE Deaths
@@ -353,27 +375,29 @@
 ---
 ### Participation
 
-**11 Seasons (0):** 
+**12 Seasons (0):** 
 
-**10 Seasons (2):** TheKevJawn (S1-S7,S9-S11), zachattack416 (S1-S7,S9-S11)
+**11 Seasons (2):** TheKevJawn (S1-S7,S9-S12), zachattack416 (S1-S7,S9-S12)
+
+**10 Seasons (0):** 
 
 **9 Seasons (1):** AttackZach_ (S1-S8,S10)
 
-**8 Seasons (1):** TheSonicJoey (S1-S4,S7-S10)
+**8 Seasons (2):** TheSonicJoey (S1-S4,S7-S10), Maxwellfifty (S4-S9,S11-S12)
 
-**7 Seasons (3):** KatyLawson (S1-S3,S5-S8), ShyGus (S3-S7,S9,S11), Maxwellfifty (S4-S9,S11)
+**7 Seasons (3):** KatyLawson (S1-S3,S5-S8), Jakekub (S3-S4,S6-S7,S9-S10,S12), ShyGus (S3-S7,S9,S11)
 
-**6 Seasons (2):** dkemelor (S1-S2,S4-S6,S8), Jakekub (S3-S4,S6-S7,S9-S10)
+**6 Seasons (1):** dkemelor (S1-S2,S4-S6,S8)
 
-**5 Seasons (2):** 20Below (S1-S5), floobel (S3-S5,S8,S11)
+**5 Seasons (3):** 20Below (S1-S5), floobel (S3-S5,S8,S11), Chasmic (S7-S10,S12)
 
-**4 Seasons (7):** epiccheese2 (S1-S4), numdegased (S1-S2,S5,S9), Mathyy (S2-S3,S5-S6), PaperVinnie (S5-S6,S8-S9), QuilJ1 (S5-S6,S9,S11), Chasmic (S7-S10), lottebunny (S7-S10)
+**4 Seasons (10):** epiccheese2 (S1-S4), numdegased (S1-S2,S5,S9), Mathyy (S2-S3,S5-S6), PaperVinnie (S5-S6,S8-S9), QuilJ1 (S5-S6,S9,S11), lottebunny (S7-S10), Brodator (S9-S12), lexicuhl (S9-S12), MercuryParadox (S9-S12), SiahStone (S9-S12)
 
-**3 Seasons (13):** jordanleevan (S1-S3), Jordtim (S1,S5,S7), MarcoHan (S1,S4-S5), dashdude (S3-S5), miles1baseball (S3,S6,S8), Hecticity (S4-S6), Vawqer (S6-S8), GeeSam (S7-S9), Brodator (S9-S11), fruitlogic (S9-S11), lexicuhl (S9-S11), MercuryParadox (S9-S11), SiahStone (S9-S11)
+**3 Seasons (17):** jordanleevan (S1-S3), Jordtim (S1,S5,S7), MarcoHan (S1,S4-S5), dashdude (S3-S5), miles1baseball (S3,S6,S8), Hecticity (S4-S6), Vawqer (S6-S8), GeeSam (S7-S9), fruitlogic (S9-S11), automavic (S10-S12), ChainingVermin2 (S10-S12), cherryblawsom (S10-S12), chloesad (S10-S12), ColdBac (S10-S12), Greeples (S10-S12), MaxEvasion (S10-S12), TalonBX (S10-S12)
 
-**2 Seasons (25):** Archer_ (S1-S2), ChocoTaco622 (S1,S3), Norox_ (S1-S2), Scurry_ (S1-S2), Tomochevski (S1,S3), WackoFlipper (S1-S2), _Bunnies (S2,S4), Pencilguy37 (S2-S3), cheesymonkey78 (S3,S6), KaBoom (S3,S5), MrPolzerino (S3-S4), Joeylinks (S4-S5), Emerric (S6,S8), 5hup (S7-S8), friigiid (S7-S8), buttergolem1 (S9-S10), automavic (S10-S11), ChainingVermin2 (S10-S11), cherryblawsom (S10-S11), chloesad (S10-S11), ColdBac (S10-S11), Gorgerous (S10-S11), Greeples (S10-S11), MaxEvasion (S10-S11), TalonBX (S10-S11)
+**2 Seasons (23):** Archer_ (S1-S2), ChocoTaco622 (S1,S3), Norox_ (S1-S2), Scurry_ (S1-S2), Tomochevski (S1,S3), WackoFlipper (S1-S2), _Bunnies (S2,S4), Pencilguy37 (S2-S3), cheesymonkey78 (S3,S6), KaBoom (S3,S5), MrPolzerino (S3-S4), Joeylinks (S4-S5), Emerric (S6,S8), 5hup (S7-S8), friigiid (S7-S8), buttergolem1 (S9-S10), tagggz (S9,S12), wibbol (S9,S12), Gorgerous (S10-S11), SharkeyJaws (S10,S12), YellowVitt (S10,S12), illuminaja (S11-S12), JerseyTheDevil (S11-S12)
 
-**1 Season (45):** elllzman619 (S1), Jpgesus (S1), Solarois (S1), WirdDirectioner (S1), adadaddam (S2), DrDreVit (S2), alfierobey (S3), c1n (S3), Maniacmagee (S3), Megahero (S3), insanegguy (S4), Kidfo (S4), MrCraftinator (S4), ScottPirie (S4), Eluniel (S5), Arich (S6), Evader22 (S6), TommySuX (S6), VeryNice (S6), jvevo (S7), LegoBeast (S7), Omertosa (S7), Bobbytheturtle (S8), I_is_cheesecake (S8), oDogLFC (S8), OnlyCosmia (S8), tuxpeng (S8), brodioh (S9), Hayzeaux (S9), Nintendoshi (S9), tagggz (S9), VeniiiD (S9), wibbol (S9), Do_You_Minecraft (S10), MarcC5M (S10), Nikikula (S10), SharkeyJaws (S10), YellowVitt (S10), AmbientDan (S11), Boomblade60 (S11), centraleric (S11), Codwhy (S11), illuminaja (S11), JerseyTheDevil (S11), TehBaconBrawlerZ (S11)
+**1 Season (42):** elllzman619 (S1), Jpgesus (S1), Solarois (S1), WirdDirectioner (S1), adadaddam (S2), DrDreVit (S2), alfierobey (S3), c1n (S3), Maniacmagee (S3), Megahero (S3), insanegguy (S4), Kidfo (S4), MrCraftinator (S4), ScottPirie (S4), Eluniel (S5), Arich (S6), Evader22 (S6), TommySuX (S6), VeryNice (S6), jvevo (S7), LegoBeast (S7), Omertosa (S7), Bobbytheturtle (S8), I_is_cheesecake (S8), oDogLFC (S8), OnlyCosmia (S8), tuxpeng (S8), brodioh (S9), Hayzeaux (S9), Nintendoshi (S9), VeniiiD (S9), Do_You_Minecraft (S10), MarcC5M (S10), Nikikula (S10), AmbientDan (S11), Boomblade60 (S11), centraleric (S11), Codwhy (S11), TehBaconBrawlerZ (S11), jamertxn (S12), kirbey (S12), starlxghtmoon (S12)
 
 ---
 ### Debutants
@@ -399,5 +423,7 @@
 **S10 (14):** automavic, ChainingVermin2, cherryblawsom, chloesad, ColdBac, Do_You_Minecraft, Gorgerous, Greeples, MarcC5M, MaxEvasion, Nikikula, SharkeyJaws, TalonBX, YellowVitt
 
 **S11 (7):** AmbientDan, Boomblade60, centraleric, Codwhy, illuminaja, JerseyTheDevil, TehBaconBrawlerZ
+
+**S12 (3):** jamertxn, kirbey, starlxghtmoon
 
 ---

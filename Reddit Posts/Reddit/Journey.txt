@@ -137,7 +137,7 @@
 
 **4th - wizarde (6):** WackoFlipper (S1), strategy (S2), dahii (S6), Hecticity (S6), Tharve (S6), Rohcket (S6)
 
-**8th - chloesad (5):** azoof (S3), ScottPirie (S3), 78ford (S3), Karliffu (S3), Pelycosaur (S3)
+**8th - chloesad (5):** azoof (S3), ScottPirie (S3), 78ford (S3), KarlFlasagen (S3), Pelycosaur (S3)
 
 **8th - Fcrm (5):** TheNintendoBustr (S4), WoodFired (S6), MajorWoof (S6), vynil (S6), alexnv (S6)
 
@@ -247,7 +247,7 @@
 
 **2 Seasons (20):** _ChrisMS (S1,S3), Bradzi (S1-S2), Digdude (S1-S2), FrostBros (S1,S3), TheBP (S1,S4), ToucanTom (S1-S2), MajorWoof (S2,S6), Dj8ninja (S3-S4), Eluniel (S3,S6), Rohcket (S3,S6), SiahStone (S3,S6), Aybel (S4,S6), Charrlottie (S4,S6), DJoee (S4-S5), Lighte (S4-S5), Omertosa (S4,S6), Spongey (S4-S5), tbhjosh (S4-S5), Ullti (S4,S6), benidk (S5-S6)
 
-**1 Season (51):** BBR_ (S1), Frozeno_ (S1), JamestheDouglas (S1), Ninjajaja (S1), PMC_Sanji (S1), spoocS_ (S1), SummerBqsh (S1), wibbol (S1), 016Nojr (S2), Harryb2k (S2), MBeaar (S2), QuilJ1 (S2), ShyGus (S2), Sten_Stone (S2), Arich (S3), centraleric (S3), chloesad (S3), discoczibi (S3), hazel_doe (S3), Karliffu (S3), pigghetti (S3), Awticon (S4), flameorb (S4), Fra49 (S4), friigiid (S4), Jordtim (S4), OOGAABOOGA3 (S4), Potsie (S4), swishduck (S4), BardMain2 (S5), Cacedoupamso (S5), CHAINGE (S5), CipherKai (S5), Cloversss (S5), ColdBac (S5), gartbak (S5), Kaddyn (S5), nsket (S5), PresidentFleb (S5), TorinFBF (S5), carterwarterbear (S6), dahii (S6), Flcnt (S6), Glarza (S6), Gorgerous (S6), Kaismartypants (S6), m4ku (S6), natsuvi (S6), Tharve (S6), ToontownOnline (S6), WoodFired (S6)
+**1 Season (51):** BBR_ (S1), Frozeno_ (S1), JamestheDouglas (S1), Ninjajaja (S1), PMC_Sanji (S1), spoocS_ (S1), SummerBqsh (S1), wibbol (S1), 016Nojr (S2), Harryb2k (S2), MBeaar (S2), QuilJ1 (S2), ShyGus (S2), Sten_Stone (S2), Arich (S3), centraleric (S3), chloesad (S3), discoczibi (S3), hazel_doe (S3), KarlFlasagen (S3), pigghetti (S3), Awticon (S4), flameorb (S4), Fra49 (S4), friigiid (S4), Jordtim (S4), OOGAABOOGA3 (S4), Potsie (S4), swishduck (S4), BardMain2 (S5), Cacedoupamso (S5), CHAINGE (S5), CipherKai (S5), Cloversss (S5), ColdBac (S5), gartbak (S5), Kaddyn (S5), nsket (S5), PresidentFleb (S5), TorinFBF (S5), carterwarterbear (S6), dahii (S6), Flcnt (S6), Glarza (S6), Gorgerous (S6), Kaismartypants (S6), m4ku (S6), natsuvi (S6), Tharve (S6), ToontownOnline (S6), WoodFired (S6)
 
 ---
 ### Debutants
@@ -256,7 +256,7 @@
 
 **S2 (9):** 016Nojr, 78ford, Harryb2k, MajorWoof, MBeaar, QuilJ1, Ryfri, ShyGus, Sten_Stone
 
-**S3 (17):** _carn, _Dieter, Arich, azoof, Broseph, centraleric, chloesad, discoczibi, Dj8ninja, Eluniel, hazel_doe, Karliffu, Nikikula, pigghetti, Rohcket, SiahStone, vynil
+**S3 (17):** _carn, _Dieter, Arich, azoof, Broseph, centraleric, chloesad, discoczibi, Dj8ninja, Eluniel, hazel_doe, KarlFlasagen, Nikikula, pigghetti, Rohcket, SiahStone, vynil
 
 **S4 (24):** alexnv, Awticon, Aybel, Bobbytheturtle, Charrlottie, DJoee, Fcrm, flameorb, Fra49, friigiid, Hecticity, Jordtim, lexicuhl, Lighte, Omertosa, OOGAABOOGA3, Potsie, Spongey, swishduck, tbhjosh, TheNintendoBustr, Ullti, zCent, Zenithu
 

@@ -13,6 +13,10 @@
 
 **S5: grantfaker (8)**, *MuchoLinguine (0), Queequa (0)*
 
+**S6: BEANJEE (8)**, *EndestroyerEpic (0)*
+
+**S7: boyyoo (4), Cubic44 (3)**, *Charrlottie (0), SpoiderEyes (0)*
+
 ---
 ### Runner Ups
 
@@ -25,6 +29,10 @@
 **S4:** BoltsInCharge (4), Slooshyy (0)
 
 **S5:** brinkwhy (0), JampoJohn (3), MichaelPlayMC (1)
+
+**S6:** DevoyTTV (3), ShootingGoats (1)
+
+**S7:** DevoyTTV (6), KarlFlasagen (0), ShootingGoats (0), Slooshyy (0)
 
 ---
 ### Most Kills
@@ -39,6 +47,10 @@
 
 **S5:** grantfaker (8)
 
+**S6:** BEANJEE (8)
+
+**S7:** DevoyTTV (6)
+
 ---
 ### Most Kills (Team)
 
@@ -51,6 +63,10 @@
 **S4:** BoltsInCharge (4), Slooshyy (0) & BEANJEE (3), JampoJohn (1) & ItzBeeZ (4), MichaelPlayMC (0)
 
 **S5:** grantfaker (8), MuchoLinguine (0), Queequa (0)
+
+**S6:** BEANJEE (8), EndestroyerEpic (0)
+
+**S7:** boyyoo (4), Charrlottie (0), Cubic44 (3), SpoiderEyes (0)
 
 ---
 ### First Damage
@@ -65,6 +81,10 @@
 
 **S5:** broccoliar (0:10:43)
 
+**S6:** Stravilight (0:4:56)
+
+**S7:** grantfaker (0:0:35)
+
 ---
 ### Ironman
 
@@ -77,6 +97,10 @@
 **S4:** boyyoo (0:58:5)
 
 **S5:** Queequa (1:29:31)
+
+**S6:** DogOfKrondor (0:41:44)
+
+**S7:** MercuryParadox (1:26:37)
 
 ---
 ### First Blood
@@ -91,6 +115,10 @@
 
 **S5:** grantfaker (ArcticSeagull)
 
+**S6:** Greeples (ImChile)
+
+**S7:** Stravilight (brayuhn)
+
 ---
 ### First Death
 
@@ -104,105 +132,121 @@
 
 **S5:** ArcticSeagull (grantfaker)
 
+**S6:** ImChile (Greeples)
+
+**S7:** MichaelPlayMC (Lava)
+
 ---
 ### Kills
 
-**1st - broccoliar (11):** ArcticSeagull (S1), Charrlottie (S1), TheSlimeBrother (S1), boyyoo (S1), ImChile (S1), AirInAirOut (S1), MichaelPlayMC (S2), Westcraft00 (S2), CodeJoshua (S2), Markedbooboy (S5), ScaryPumpkinFace (S5)
+**1st - BEANJEE (13):** DevoyTTV (S3), ShootingGoats (S4), Rebelghost (S4), Markedbooboy (S4), Greeples (S5), WackoFlipper (S6), Charrlottie (S6), EndestroyerEpic (S6), BoltsInCharge (S6), Cubic44 (S6), JampoJohn (S6), Greeples (S6), DevoyTTV (S6)
 
-**2nd - BoltsInCharge (9):** TheSlimeBrother (S3), MichaelPlayMC (S4), brinkwhy (S4), grantfaker (S4), BEANJEE (S4), ItzBeeZ (S5), ShootingGoats (S5), broccoliar (S5), WackoFlipper (S5)
+**1st - boyyoo (13):** Greeples (S1), TehBaconBrawlerZ (S1), Andronify (S1), Rebelghost (S1), Cubic44 (S1), ShootingGoats (S1), noktime (S3), Slooshyy (S3), ItzBeeZ (S6), St0rmplayz (S7), grantfaker (S7), AUD_ODD (S7), nuttym0nster (S7)
 
-**3rd - boyyoo (8):** Greeples (S1), TehBaconBrawlerZ (S1), Andronify (S1), Rebelghost (S1), Cubic44 (S1), ShootingGoats (S1), noktime (S3), Slooshyy (S3)
+**1st - broccoliar (13):** ArcticSeagull (S1), Charrlottie (S1), TheSlimeBrother (S1), boyyoo (S1), ImChile (S1), AirInAirOut (S1), MichaelPlayMC (S2), Westcraft00 (S2), CodeJoshua (S2), Markedbooboy (S5), ScaryPumpkinFace (S5), Hdud (S6), PitSolitayrh (S7)
 
-**3rd - grantfaker (8):** ArcticSeagull (S5), St0rmplayz (S5), noktime (S5), TheSlimeBrother (S5), brinkwhy (S5), BoltsInCharge (S5), MichaelPlayMC (S5), JampoJohn (S5)
+**4th - DevoyTTV (12):** Djmandude (S3), SpoiderEyes (S3), BEANJEE (S3), DogOfKrondor (S6), grantfaker (S6), SpoiderEyes (S6), BEANJEE (S7), Ullti (S7), Stravilight (S7), NickPlaysGames15 (S7), Charrlottie (S7), TehBaconBrawlerZ (S7)
 
-**5th - brinkwhy (7):** AirInAirOut (S2), ShootingGoats (S2), SpoiderEyes (S2), ItzBeeZ (S2), broccoliar (S2), Br8dy_ (S3), ScaryPumpkinFace (S4)
+**5th - BoltsInCharge (11):** TheSlimeBrother (S3), MichaelPlayMC (S4), brinkwhy (S4), grantfaker (S4), BEANJEE (S4), ItzBeeZ (S5), ShootingGoats (S5), broccoliar (S5), WackoFlipper (S5), ScaryPumpkinFace (S6), Stravilight (S6)
 
-**6th - BEANJEE (5):** DevoyTTV (S3), ShootingGoats (S4), Rebelghost (S4), Markedbooboy (S4), Greeples (S5)
+**6th - Cubic44 (9):** St0rmplayz (S1), Mafiat (S3), Stravilight (S3), Zebobo10 (S3), brinkwhy (S6), kirbey (S6), MercuryParadox (S7), Queequa (S7), DevoyTTV (S7)
 
-**6th - ImChile (5):** ScaryPumpkinFace (S1), AvyleZ (S1), brinkwhy (S3), _Fost_ (S3), NickPlaysGames15 (S3)
+**6th - grantfaker (9):** ArcticSeagull (S5), St0rmplayz (S5), noktime (S5), TheSlimeBrother (S5), brinkwhy (S5), BoltsInCharge (S5), MichaelPlayMC (S5), JampoJohn (S5), SpoiderEyes (S7)
 
-**6th - ItzBeeZ (5):** JampoJohn (S2), Slooshyy (S4), boyyoo (S4), JampoJohn (S4), BoltsInCharge (S4)
+**8th - brinkwhy (8):** AirInAirOut (S2), ShootingGoats (S2), SpoiderEyes (S2), ItzBeeZ (S2), broccoliar (S2), Br8dy_ (S3), ScaryPumpkinFace (S4), ScaryPumpkinFace (S7)
 
-**9th - CodeJoshua (4):** DogOfKrondor (S2), Cubic44 (S2), BoltsInCharge (S3), boyyoo (S3)
+**8th - ItzBeeZ (8):** JampoJohn (S2), Slooshyy (S4), boyyoo (S4), JampoJohn (S4), BoltsInCharge (S4), broccoliar (S6), KarlFlasagen (S7), brinkwhy (S7)
 
-**9th - Cubic44 (4):** St0rmplayz (S1), Mafiat (S3), Stravilight (S3), Zebobo10 (S3)
+**10th - JampoJohn (7):** MangoPlayz (S4), boyyoo (S5), BEANJEE (S5), AUD_ODD (S5), PitSolitayrh (S6), ShootingGoats (S6), boyyoo (S6)
 
-**9th - JampoJohn (4):** MangoPlayz (S4), boyyoo (S5), BEANJEE (S5), AUD_ODD (S5)
+**11th - ImChile (5):** ScaryPumpkinFace (S1), AvyleZ (S1), brinkwhy (S3), _Fost_ (S3), NickPlaysGames15 (S3)
 
-**9th - noktime (4):** zoeywithawhy (S2), ScaryPumpkinFace (S2), Rebelghost (S2), Stravilight (S2)
+**11th - ShootingGoats (5):** JampoJohn (S1), KarlFlasagen (S1), _Fost_ (S1), ImChile (S2), CodeJoshua (S6)
 
-**9th - ShootingGoats (4):** JampoJohn (S1), Karliffu (S1), _Fost_ (S1), ImChile (S2)
+**13th - CodeJoshua (4):** DogOfKrondor (S2), Cubic44 (S2), BoltsInCharge (S3), boyyoo (S3)
 
-**9th - St0rmplayz (4):** ImChile (S3), TehBaconBrawlerZ (S3), broccoliar (S3), Queequa (S5)
+**13th - Greeples (4):** Rebelghost (S3), DevoyTTV (S4), zoeywithawhy (S4), ImChile (S6)
 
-**9th - TehBaconBrawlerZ (4):** MangoPlayz (S1), Charrlottie (S3), Sharkbob94349 (S5), Charrlottie (S5)
+**13th - noktime (4):** zoeywithawhy (S2), ScaryPumpkinFace (S2), Rebelghost (S2), Stravilight (S2)
 
-**9th - Zebobo10 (4):** DogOfKrondor (S3), Sharkbob94349 (S3), grantfaker (S3), MichaelPlayMC (S3)
+**13th - St0rmplayz (4):** ImChile (S3), TehBaconBrawlerZ (S3), broccoliar (S3), Queequa (S5)
 
-**17th - DevoyTTV (3):** Djmandude (S3), SpoiderEyes (S3), BEANJEE (S3)
+**13th - TehBaconBrawlerZ (4):** MangoPlayz (S1), Charrlottie (S3), Sharkbob94349 (S5), Charrlottie (S5)
 
-**17th - Djmandude (3):** Westcraft00 (S1), Sharkbob94349 (S2), noktime (S2)
+**13th - Zebobo10 (4):** DogOfKrondor (S3), Sharkbob94349 (S3), grantfaker (S3), MichaelPlayMC (S3)
 
-**17th - Greeples (3):** Rebelghost (S3), DevoyTTV (S4), zoeywithawhy (S4)
+**19th - Djmandude (3):** Westcraft00 (S1), Sharkbob94349 (S2), noktime (S2)
 
-**17th - Markedbooboy (3):** MichaelPlayMC (S1), Zebobo10 (S1), DogOfKrondor (S4)
+**19th - Markedbooboy (3):** MichaelPlayMC (S1), Zebobo10 (S1), DogOfKrondor (S4)
 
-**17th - Rebelghost (3):** DogOfKrondor (S1), NickPlaysGames15 (S2), JampoJohn (S3)
+**19th - NickPlaysGames15 (3):** CharizOVO (S2), Greeples (S3), Nuclearsugar (S7)
 
-**22nd - _Fost_ (2):** Br8dy_ (S1), Djmandude (S1)
+**19th - Rebelghost (3):** DogOfKrondor (S1), NickPlaysGames15 (S2), JampoJohn (S3)
 
-**22nd - AirInAirOut (2):** Nuclearsugar (S1), Markedbooboy (S1)
+**19th - Stravilight (3):** brayuhn (S7), Greeples (S7), ShootingGoats (S7)
 
-**22nd - MichaelPlayMC (2):** CodeJoshua (S3), CodeJoshua (S5)
+**19th - WackoFlipper (3):** MercuryParadox (S5), TehBaconBrawlerZ (S5), Klickacat (S6)
 
-**22nd - NickPlaysGames15 (2):** CharizOVO (S2), Greeples (S3)
+**25th - _Fost_ (2):** Br8dy_ (S1), Djmandude (S1)
 
-**22nd - ScaryPumpkinFace (2):** Charrlottie (S4), Stravilight (S5)
+**25th - AirInAirOut (2):** Nuclearsugar (S1), Markedbooboy (S1)
 
-**22nd - SpoiderEyes (2):** boyyoo (S2), Br8dy_ (S2)
+**25th - kirbey (2):** Mafiat (S1), MichaelPlayMC (S6)
 
-**22nd - TheSlimeBrother (2):** SpoiderEyes (S1), MuchoLinguine (S5)
+**25th - MichaelPlayMC (2):** CodeJoshua (S3), CodeJoshua (S5)
 
-**22nd - WackoFlipper (2):** MercuryParadox (S5), TehBaconBrawlerZ (S5)
+**25th - ScaryPumpkinFace (2):** Charrlottie (S4), Stravilight (S5)
 
-**30th - Charrlottie (1):** Sharkbob94349 (S4)
+**25th - SpoiderEyes (2):** boyyoo (S2), Br8dy_ (S2)
 
-**30th - DogOfKrondor (1):** AirInAirOut (S3)
+**25th - TheSlimeBrother (2):** SpoiderEyes (S1), MuchoLinguine (S5)
 
-**30th - Karliffu (1):** PitSolitayrh (S1)
+**32nd - Charrlottie (1):** Sharkbob94349 (S4)
 
-**30th - kirbey (1):** Mafiat (S1)
+**32nd - DogOfKrondor (1):** AirInAirOut (S3)
 
-**30th - Nuclearsugar (1):** brinkwhy (S1)
+**32nd - KarlFlasagen (1):** PitSolitayrh (S1)
 
-**30th - zoeywithawhy (1):** Greeples (S4)
+**32nd - Nuclearsugar (1):** brinkwhy (S1)
+
+**32nd - nuttym0nster (1):** Slooshyy (S7)
+
+**32nd - PitSolitayrh (1):** broccoliar (S7)
+
+**32nd - zoeywithawhy (1):** Greeples (S4)
 
 ---
 ### PvE Deaths
 
+**Lava (3):** Andronify (S3), SpoiderEyes (S5), MichaelPlayMC (S7)
+
 **Fall (2):** kirbey (S1), Slooshyy (S5)
 
-**Lava (2):** Andronify (S3), SpoiderEyes (S5)
+**Creeper (1):** ItzBeeZ (S7)
 
 **Zombie (1):** DogOfKrondor (S5)
 
 ---
 ### Participation
 
-**5 Seasons (5):** boyyoo (S1-S5), brinkwhy (S1-S5), DogOfKrondor (S1-S5), JampoJohn (S1-S5), MichaelPlayMC (S1-S5)
+**7 Seasons (3):** boyyoo (S1-S7), brinkwhy (S1-S7), MichaelPlayMC (S1-S7)
 
-**4 Seasons (8):** broccoliar (S1-S3,S5), Charrlottie (S1,S3-S5), Greeples (S1,S3-S5), Rebelghost (S1-S4), ScaryPumpkinFace (S1-S2,S4-S5), ShootingGoats (S1-S2,S4-S5), SpoiderEyes (S1-S3,S5), Sharkbob94349 (S2-S5)
+**6 Seasons (8):** broccoliar (S1-S3,S5-S7), Charrlottie (S1,S3-S7), DogOfKrondor (S1-S6), Greeples (S1,S3-S7), JampoJohn (S1-S6), ScaryPumpkinFace (S1-S2,S4-S7), ShootingGoats (S1-S2,S4-S7), SpoiderEyes (S1-S3,S5-S7)
 
-**3 Seasons (17):** AirInAirOut (S1-S3), Br8dy_ (S1-S3), Cubic44 (S1-S3), Djmandude (S1-S3), ImChile (S1-S3), Markedbooboy (S1,S4-S5), St0rmplayz (S1,S3,S5), TehBaconBrawlerZ (S1,S3,S5), TheSlimeBrother (S1,S3,S5), CodeJoshua (S2-S3,S5), ItzBeeZ (S2,S4-S5), noktime (S2-S3,S5), Stravilight (S2-S3,S5), BEANJEE (S3-S5), BoltsInCharge (S3-S5), grantfaker (S3-S5), Slooshyy (S3-S5)
+**5 Seasons (5):** Cubic44 (S1-S3,S6-S7), ItzBeeZ (S2,S4-S7), Stravilight (S2-S3,S5-S7), BEANJEE (S3-S7), grantfaker (S3-S7)
 
-**2 Seasons (10):** _Fost_ (S1,S3), Andronify (S1,S3), ArcticSeagull (S1,S5), Mafiat (S1,S3), MangoPlayz (S1,S4), Westcraft00 (S1-S2), Zebobo10 (S1,S3), NickPlaysGames15 (S2-S3), zoeywithawhy (S2,S4), DevoyTTV (S3-S4)
+**4 Seasons (9):** ImChile (S1-S3,S6), Rebelghost (S1-S4), St0rmplayz (S1,S3,S5,S7), TehBaconBrawlerZ (S1,S3,S5,S7), CodeJoshua (S2-S3,S5-S6), Sharkbob94349 (S2-S5), BoltsInCharge (S3-S6), DevoyTTV (S3-S4,S6-S7), Slooshyy (S3-S5,S7)
 
-**1 Season (11):** AvyleZ (S1), Karliffu (S1), kirbey (S1), Nuclearsugar (S1), PitSolitayrh (S1), CharizOVO (S2), AUD_ODD (S5), MercuryParadox (S5), MuchoLinguine (S5), Queequa (S5), WackoFlipper (S5)
+**3 Seasons (8):** AirInAirOut (S1-S3), Br8dy_ (S1-S3), Djmandude (S1-S3), Markedbooboy (S1,S4-S5), PitSolitayrh (S1,S6-S7), TheSlimeBrother (S1,S3,S5), NickPlaysGames15 (S2-S3,S7), noktime (S2-S3,S5)
+
+**2 Seasons (15):** _Fost_ (S1,S3), Andronify (S1,S3), ArcticSeagull (S1,S5), KarlFlasagen (S1,S7), kirbey (S1,S6), Mafiat (S1,S3), MangoPlayz (S1,S4), Nuclearsugar (S1,S7), Westcraft00 (S1-S2), Zebobo10 (S1,S3), zoeywithawhy (S2,S4), AUD_ODD (S5,S7), MercuryParadox (S5,S7), Queequa (S5,S7), WackoFlipper (S5-S6)
+
+**1 Season (9):** AvyleZ (S1), CharizOVO (S2), MuchoLinguine (S5), EndestroyerEpic (S6), Hdud (S6), Klickacat (S6), brayuhn (S7), nuttym0nster (S7), Ullti (S7)
 
 ---
 ### Debutants
 
-**S1 (33):** _Fost_, AirInAirOut, Andronify, ArcticSeagull, AvyleZ, boyyoo, Br8dy_, brinkwhy, broccoliar, Charrlottie, Cubic44, Djmandude, DogOfKrondor, Greeples, ImChile, JampoJohn, Karliffu, kirbey, Mafiat, MangoPlayz, Markedbooboy, MichaelPlayMC, Nuclearsugar, PitSolitayrh, Rebelghost, ScaryPumpkinFace, ShootingGoats, SpoiderEyes, St0rmplayz, TehBaconBrawlerZ, TheSlimeBrother, Westcraft00, Zebobo10
+**S1 (33):** _Fost_, AirInAirOut, Andronify, ArcticSeagull, AvyleZ, boyyoo, Br8dy_, brinkwhy, broccoliar, Charrlottie, Cubic44, Djmandude, DogOfKrondor, Greeples, ImChile, JampoJohn, KarlFlasagen, kirbey, Mafiat, MangoPlayz, Markedbooboy, MichaelPlayMC, Nuclearsugar, PitSolitayrh, Rebelghost, ScaryPumpkinFace, ShootingGoats, SpoiderEyes, St0rmplayz, TehBaconBrawlerZ, TheSlimeBrother, Westcraft00, Zebobo10
 
 **S2 (8):** CharizOVO, CodeJoshua, ItzBeeZ, NickPlaysGames15, noktime, Sharkbob94349, Stravilight, zoeywithawhy
 
@@ -211,5 +255,9 @@
 **S4 (0):** 
 
 **S5 (5):** AUD_ODD, MercuryParadox, MuchoLinguine, Queequa, WackoFlipper
+
+**S6 (3):** EndestroyerEpic, Hdud, Klickacat
+
+**S7 (3):** brayuhn, nuttym0nster, Ullti
 
 ---

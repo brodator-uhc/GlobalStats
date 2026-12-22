@@ -11,7 +11,7 @@
 
 **S4: 1ime (1), Ancient_Bunny (0), Bofishkix (2)**, *trillibytes (0)*
 
-**S5: 1ime (6), Karliffu (2)**, *TheCatMurgatroyd (0)*
+**S5: 1ime (6), KarlFlasagen (2)**, *TheCatMurgatroyd (0)*
 
 **S6: _ChrisMS (6), Psykl0ne (2)**
 
@@ -61,6 +61,8 @@
 
 **S29: Chasmic (3), fruitlogic (1), Klobb (2)**, *Queequa (1)*
 
+**S30: CodeJoshua (7), ShootingGoats (4), Westcraft00 (1)**
+
 ---
 ### Runner Ups
 
@@ -102,7 +104,7 @@
 
 **S19:** Brodator (2), Kaismartypants (1), starlxghtmoon (1)
 
-**S20:** CaptainRichy (0), Karliffu (2), QuilJ1 (8), SiahStone (5)
+**S20:** CaptainRichy (0), KarlFlasagen (2), QuilJ1 (8), SiahStone (5)
 
 **S21:** 4EyedSlime (2), starlxghtmoon (0)
 
@@ -114,13 +116,15 @@
 
 **S25:** commitstaxfraud (1), Flouzemaker (2), Sfqkeur_ (0)
 
-**S26:** CodeJoshua (3), Karliffu (2), Treyyyl_ (0)
+**S26:** CodeJoshua (3), KarlFlasagen (2), Treyyyl_ (0)
 
 **S27:** CodeJoshua (5)
 
 **S28:** brodioh (0), Greeples (3), TheSlimeBrother (0)
 
-**S29:** commitstaxfraud (1), Karliffu (0), TheSlimeBrother (0), Ullti (0)
+**S29:** commitstaxfraud (1), KarlFlasagen (0), TheSlimeBrother (0), Ullti (0)
+
+**S30:** Jalapinecone (0), jimmyjegs (0), Klobb (0)
 
 ---
 ### Most Kills
@@ -183,6 +187,8 @@
 
 **S29:** Treyyyl_ (5)
 
+**S30:** CodeJoshua (7)
+
 ---
 ### Most Kills (Team)
 
@@ -194,7 +200,7 @@
 
 **S4:** Flouzemaker (4), Jahrod (3), Lazmark (0), SofaSeven (0)
 
-**S5:** 1ime (6), Karliffu (2), TheCatMurgatroyd (0)
+**S5:** 1ime (6), KarlFlasagen (2), TheCatMurgatroyd (0)
 
 **S6:** _ChrisMS (6), Psykl0ne (2)
 
@@ -224,7 +230,7 @@
 
 **S19:** ElGavinoSupremo (2), Flouzemaker (2), TehBaconBrawlerZ (2) & Rohcket (4), SilverShelby (2), Xzeaulor (0)
 
-**S20:** CaptainRichy (0), Karliffu (2), QuilJ1 (8), SiahStone (5)
+**S20:** CaptainRichy (0), KarlFlasagen (2), QuilJ1 (8), SiahStone (5)
 
 **S21:** commitstaxfraud (6), RoseCuycuy (0) & MarcC5M (3), SiahStone (3)
 
@@ -243,6 +249,8 @@
 **S28:** CrowJRC (6), RoseCuycuy (1), ShootingGoats (0) & AirInAirOut (0), CaptainRichy (0), Maxwellfifty (7)
 
 **S29:** CaptainRichy (0), Ninetals38 (2), TehBaconBrawlerZ (1), Treyyyl_ (5)
+
+**S30:** CodeJoshua (7), ShootingGoats (4), Westcraft00 (1)
 
 ---
 ### First Damage
@@ -305,6 +313,8 @@
 
 **S29:** BoltsInCharge (0:20:23)
 
+**S30:** DevoyTTV (0:11:34)
+
 ---
 ### Ironman
 
@@ -365,6 +375,8 @@
 **S28:** Brodator (1:18:26)
 
 **S29:** Klobb (1:38:40)
+
+**S30:** Maxwellfifty (1:12:53)
 
 ---
 ### First Blood
@@ -427,6 +439,8 @@
 
 **S29:** Brodator (BoltsInCharge)
 
+**S30:** ShootingGoats (Keelando)
+
 ---
 ### First Death
 
@@ -486,60 +500,62 @@
 
 **S28:** DevoyTTV (Creeper)
 
-**S29:** Karliffu (Zombie)
+**S29:** KarlFlasagen (Zombie)
+
+**S30:** Aschilon (Skeleton)
 
 ---
 ### Kills
 
 **1st - Brodator (32):** Banji3000 (S1), natsuvi (S2), SoberBartender (S2), Lazmark (S2), trillibytes (S2), BoltsInCharge (S2), MegaGran (S2), lizziekraft (S2), Pommes_Peter (S3), SofaSeven (S3), Bofishkix (S3), Eagris (S3), natsuvi (S5), TastyBaconZ (S6), Trinan6918 (S6), CaptainRichy (S6), TheSonicJoey (S6), NickPlaysGames15 (S10), CaptainRichy (S12), 798abc (S13), draylor09 (S15), Chasmic (S19), ItsShqky (S19), Fnassau (S20), jimmyjegs (S23), Kaismartypants (S23), BoltsInCharge (S24), Chasmic (S24), Ninetals38 (S24), Charrlottie (S24), Sfqkeur_ (S28), BoltsInCharge (S29)
 
+**2nd - 4EyedSlime (27):** GAMERxCOWBOY (S4), CaptainRichy (S4), Flouzemaker (S4), SofaSeven (S4), _Fost_ (S7), TheSonicJoey (S10), CaptainRichy (S10), Sparky_Taz (S11), 78ford (S11), Bofishkix (S11), Charrlottie (S11), Plushy33 (S11), Zeiyuri (S11), Eluniel (S12), Sparky_Taz (S12), Ghaosty (S12), Ullti (S12), Ninetals38 (S12), TheSonicJoey (S12), Flouzemaker (S12), 78ford (S21), jimmyjegs (S21), Brodator (S30), trillibytes (S30), jimmyjegs (S30), starlxghtmoon (S30), jamertxn (S30)
+
 **2nd - CrowJRC (27):** draylor09 (S10), Bofishkix (S10), Brodator (S10), 4EyedSlime (S10), CaptainRichy (S13), Flouzemaker (S13), ZebraPantz (S13), Ancient_Bunny (S13), NickPlaysGames15 (S13), CodeJoshua (S13), jimmyjegs (S15), AirInAirOut (S15), TehBaconBrawlerZ (S15), Ullti (S15), AlesandroDeMoor (S15), Jalapinecone (S15), Klickacat (S17), H_L_llama (S17), ItsShqky (S17), Ancient_Bunny (S17), WackoFlipper (S26), Brodator (S28), powermc (S28), AirInAirOut (S28), CaptainRichy (S28), Ninetals38 (S28), Greeples (S28)
 
-**3rd - 4EyedSlime (22):** GAMERxCOWBOY (S4), CaptainRichy (S4), Flouzemaker (S4), SofaSeven (S4), _Fost_ (S7), TheSonicJoey (S10), CaptainRichy (S10), Sparky_Taz (S11), 78ford (S11), Bofishkix (S11), Charrlottie (S11), Plushy33 (S11), Zeiyuri (S11), Eluniel (S12), Sparky_Taz (S12), Ghaosty (S12), Ullti (S12), Ninetals38 (S12), TheSonicJoey (S12), Flouzemaker (S12), 78ford (S21), jimmyjegs (S21)
+**4th - CodeJoshua (23):** Brodator (S12), 798abc (S12), Banji3000 (S13), ItsShqky (S15), AirInAirOut (S16), Chasmic (S16), Flouzemaker (S17), Toxic_Rex7 (S19), Ullti (S26), CrowJRC (S26), Chasmic (S26), Westcraft00 (S27), Kaismartypants (S27), plumjuice (S27), starlxghtmoon (S27), Queequa (S27), CrowJRC (S30), kirbey (S30), Flcnt (S30), Flouzemaker (S30), SpyroJ (S30), _Fost_ (S30), TheSlimeBrother (S30)
 
-**4th - Jahrod (21):** cbss (S4), CCRascal (S4), _ChrisMS (S4), EmIsThem (S7), ghostblurr (S7), MegaGran (S10), TastyBaconZ (S10), Ghaosty (S11), Charrlottie (S13), Charrlottie (S14), AWhivenGuy (S14), AlesandroDeMoor (S14), Ullti (S18), Chasmic (S18), Fra49 (S20), Jordtim (S20), Jalapinecone (S23), pigghetti (S23), nFang (S23), MarcC5M (S23), commitstaxfraud (S25)
+**5th - Jahrod (21):** cbss (S4), CCRascal (S4), _ChrisMS (S4), EmIsThem (S7), ghostblurr (S7), MegaGran (S10), TastyBaconZ (S10), Ghaosty (S11), Charrlottie (S13), Charrlottie (S14), AWhivenGuy (S14), AlesandroDeMoor (S14), Ullti (S18), Chasmic (S18), Fra49 (S20), Jordtim (S20), Jalapinecone (S23), pigghetti (S23), nFang (S23), MarcC5M (S23), commitstaxfraud (S25)
 
-**5th - Flouzemaker (19):** HappierUpHere (S1), natsuvi (S1), TheCatMurgatroyd (S3), lizziekraft (S3), trillibytes (S3), 1ime (S3), Magnam_Indie (S4), SILSKY (S4), Touatink (S4), StarkTehShark (S4), Brodator (S14), ItsShqky (S18), draylor09 (S19), DogOfKrondor (S19), RoseCuycuy (S22), Alisa_Muffins (S22), commitstaxfraud (S22), DogOfKrondor (S25), ShootingGoats (S25)
+**6th - SiahStone (20):** DogOfKrondor (S17), _ChrisMS (S17), Klobb (S17), MajesticV (S20), MegaGran (S20), Magnam_Indie (S20), Trinan6918 (S20), Jalapinecone (S20), BoltsInCharge (S21), Demomaker (S21), starlxghtmoon (S21), Nuclearsugar (S22), Phyrrus (S25), Maxwellfifty (S25), Flouzemaker (S25), Charrlottie (S30), Maxwellfifty (S30), Klobb (S30), Applepie78 (S30), AirInAirOut (S30)
 
-**6th - 1ime (18):** SoberBartender (S3), CameronJacob00 (S3), Brodator (S3), SoberBartender (S4), TastyBaconZ (S5), Fcrm (S5), DevoyTTV (S5), Brodator (S5), Ancient_Bunny (S5), Bofishkix (S5), Ancient_Bunny (S6), Pelycosaur (S9), SofaSeven (S9), FullRunThrough (S9), Sparky_Taz (S9), _ChrisMS (S9), TastyBaconZ (S9), Jahrod (S9)
+**7th - Flouzemaker (19):** HappierUpHere (S1), natsuvi (S1), TheCatMurgatroyd (S3), lizziekraft (S3), trillibytes (S3), 1ime (S3), Magnam_Indie (S4), SILSKY (S4), Touatink (S4), StarkTehShark (S4), Brodator (S14), ItsShqky (S18), draylor09 (S19), DogOfKrondor (S19), RoseCuycuy (S22), Alisa_Muffins (S22), commitstaxfraud (S22), DogOfKrondor (S25), ShootingGoats (S25)
 
-**7th - NickPlaysGames15 (17):** nFang (S6), MegaGran (S6), GReimer (S6), Flouzemaker (S6), MartyBoy392 (S7), Bofishkix (S7), C8sun (S7), nFang (S8), Zeiyuri (S10), _Fost_ (S10), Brodator (S11), Klobb (S13), Jordtim (S13), nFang (S13), ItsShqky (S14), chloesad (S15), ArcticSeagull (S16)
+**8th - 1ime (18):** SoberBartender (S3), CameronJacob00 (S3), Brodator (S3), SoberBartender (S4), TastyBaconZ (S5), Fcrm (S5), DevoyTTV (S5), Brodator (S5), Ancient_Bunny (S5), Bofishkix (S5), Ancient_Bunny (S6), Pelycosaur (S9), SofaSeven (S9), FullRunThrough (S9), Sparky_Taz (S9), _ChrisMS (S9), TastyBaconZ (S9), Jahrod (S9)
 
-**8th - _ChrisMS (16):** Lazmark (S4), HappierUpHere (S6), draylor09 (S6), 1ime (S6), Brodator (S6), NickPlaysGames15 (S6), Bofishkix (S6), DogOfKrondor (S7), Jahrod (S7), 4EyedSlime (S7), TastyBaconZ (S7), NickPlaysGames15 (S7), 1ime (S8), GReimer (S8), Eluniel (S15), Sparky_Taz (S20)
+**9th - BoltsInCharge (17):** Blugy (S1), Ixtaccihuatl (S1), InterstellarFish (S1), trillibytes (S1), CameronJacob00 (S1), lizziekraft (S1), Flouzemaker (S1), Lusa (S1), FullRunThrough (S1), Brodator (S1), Ixtaccihuatl (S2), DogOfKrondor (S22), Flouzemaker (S24), FullRunThrough (S24), Jahrod (S24), Greeples (S25), Ninetals38 (S30)
 
-**8th - BoltsInCharge (16):** Blugy (S1), Ixtaccihuatl (S1), InterstellarFish (S1), trillibytes (S1), CameronJacob00 (S1), lizziekraft (S1), Flouzemaker (S1), Lusa (S1), FullRunThrough (S1), Brodator (S1), Ixtaccihuatl (S2), DogOfKrondor (S22), Flouzemaker (S24), FullRunThrough (S24), Jahrod (S24), Greeples (S25)
+**9th - NickPlaysGames15 (17):** nFang (S6), MegaGran (S6), GReimer (S6), Flouzemaker (S6), MartyBoy392 (S7), Bofishkix (S7), C8sun (S7), nFang (S8), Zeiyuri (S10), _Fost_ (S10), Brodator (S11), Klobb (S13), Jordtim (S13), nFang (S13), ItsShqky (S14), chloesad (S15), ArcticSeagull (S16)
 
-**8th - CodeJoshua (16):** Brodator (S12), 798abc (S12), Banji3000 (S13), ItsShqky (S15), AirInAirOut (S16), Chasmic (S16), Flouzemaker (S17), Toxic_Rex7 (S19), Ullti (S26), CrowJRC (S26), Chasmic (S26), Westcraft00 (S27), Kaismartypants (S27), plumjuice (S27), starlxghtmoon (S27), Queequa (S27)
+**11th - _ChrisMS (16):** Lazmark (S4), HappierUpHere (S6), draylor09 (S6), 1ime (S6), Brodator (S6), NickPlaysGames15 (S6), Bofishkix (S6), DogOfKrondor (S7), Jahrod (S7), 4EyedSlime (S7), TastyBaconZ (S7), NickPlaysGames15 (S7), 1ime (S8), GReimer (S8), Eluniel (S15), Sparky_Taz (S20)
 
-**8th - pigghetti (16):** Fra49 (S14), Kaismartypants (S14), Demomaker (S17), CodeJoshua (S17), Xzeaulor (S18), ZebraTonic (S19), Blackbelt244 (S19), starlxghtmoon (S19), egl_ (S21), CodeJoshua (S21), Ninetals38 (S21), Plushy33 (S21), DogOfKrondor (S23), DogOfKrondor (S24), Kaismartypants (S24), CodeJoshua (S24)
+**11th - pigghetti (16):** Fra49 (S14), Kaismartypants (S14), Demomaker (S17), CodeJoshua (S17), Xzeaulor (S18), ZebraTonic (S19), Blackbelt244 (S19), starlxghtmoon (S19), egl_ (S21), CodeJoshua (S21), Ninetals38 (S21), Plushy33 (S21), DogOfKrondor (S23), DogOfKrondor (S24), Kaismartypants (S24), CodeJoshua (S24)
 
-**8th - Rohcket (16):** ArcticSeagull (S18), DogOfKrondor (S18), CodeJoshua (S19), CaptainRichy (S19), TehBaconBrawlerZ (S19), ElGavinoSupremo (S19), Ninetals38 (S20), Eagris (S20), ZebraTonic (S20), QuilJ1 (S20), Fcrm (S20), SiahStone (S20), FalingDutchman (S22), AirInAirOut (S22), MarcC5M (S22), TheSonicJoey (S24)
+**11th - Rohcket (16):** ArcticSeagull (S18), DogOfKrondor (S18), CodeJoshua (S19), CaptainRichy (S19), TehBaconBrawlerZ (S19), ElGavinoSupremo (S19), Ninetals38 (S20), Eagris (S20), ZebraTonic (S20), QuilJ1 (S20), Fcrm (S20), SiahStone (S20), FalingDutchman (S22), AirInAirOut (S22), MarcC5M (S22), TheSonicJoey (S24)
 
-**13th - commitstaxfraud (15):** Flishko (S10), ZebraPantz (S10), Karliffu (S10), _ChrisMS (S10), GReimer (S10), ItsShqky (S21), SpyroJ (S21), Charrlottie (S21), pigghetti (S21), Klobb (S21), SiahStone (S21), Karliffu (S25), TehBaconBrawlerZ (S27), pierce981 (S28), Queequa (S29)
+**11th - ShootingGoats (16):** Jahrod (S22), ItsShqky (S22), starlxghtmoon (S22), BoltsInCharge (S22), PatrickTN_ (S22), Sten_Stone (S22), TheSlimeBrother (S26), Sten_Stone (S26), TehBaconBrawlerZ (S26), Westcraft00 (S26), Blackbelt244 (S26), ProGirlGamer (S27), Keelando (S30), Chasmic (S30), 4EyedSlime (S30), Jalapinecone (S30)
 
-**13th - Ninetals38 (15):** ItsShqky (S16), TastyBaconZ (S16), Xzeaulor (S17), pigghetti (S17), ZebraTonic (S18), Sten_Stone (S20), FalingDutchman (S20), AmaraBella33 (S21), Trinan6918 (S22), Blackbelt244 (S24), Blackbelt244 (S25), 4EyedSlime (S28), Maxwellfifty (S28), Maxwellfifty (S29), Blackbelt244 (S29)
+**15th - commitstaxfraud (15):** Flishko (S10), ZebraPantz (S10), KarlFlasagen (S10), _ChrisMS (S10), GReimer (S10), ItsShqky (S21), SpyroJ (S21), Charrlottie (S21), pigghetti (S21), Klobb (S21), SiahStone (S21), KarlFlasagen (S25), TehBaconBrawlerZ (S27), pierce981 (S28), Queequa (S29)
 
-**13th - SiahStone (15):** DogOfKrondor (S17), _ChrisMS (S17), Klobb (S17), MajesticV (S20), MegaGran (S20), Magnam_Indie (S20), Trinan6918 (S20), Jalapinecone (S20), BoltsInCharge (S21), Demomaker (S21), starlxghtmoon (S21), Nuclearsugar (S22), Phyrrus (S25), Maxwellfifty (S25), Flouzemaker (S25)
+**15th - Ninetals38 (15):** ItsShqky (S16), TastyBaconZ (S16), Xzeaulor (S17), pigghetti (S17), ZebraTonic (S18), Sten_Stone (S20), FalingDutchman (S20), AmaraBella33 (S21), Trinan6918 (S22), Blackbelt244 (S24), Blackbelt244 (S25), 4EyedSlime (S28), Maxwellfifty (S28), Maxwellfifty (S29), Blackbelt244 (S29)
 
-**16th - egl_ (14):** CameronJacob00 (S6), Brodator (S7), Pelycosaur (S7), _ChrisMS (S7), Sparky_Taz (S8), 798abc (S8), Ninetals38 (S8), Ninetals38 (S9), Brodator (S9), Flouzemaker (S9), Klobb (S9), Eagris (S9), _Fost_ (S9), DogOfKrondor (S21)
+**17th - egl_ (14):** CameronJacob00 (S6), Brodator (S7), Pelycosaur (S7), _ChrisMS (S7), Sparky_Taz (S8), 798abc (S8), Ninetals38 (S8), Ninetals38 (S9), Brodator (S9), Flouzemaker (S9), Klobb (S9), Eagris (S9), _Fost_ (S9), DogOfKrondor (S21)
 
-**17th - Bofishkix (13):** FalingDutchman (S2), CameronJacob00 (S2), Kayker (S3), 4EyedSlime (S4), MegaGran (S4), Banji3000 (S6), SofaSeven (S6), MegaGran (S8), GReimer (S9), 798abc (S9), Tallone55 (S9), MegaGran (S11), ZebraPantz (S11)
+**18th - Bofishkix (13):** FalingDutchman (S2), CameronJacob00 (S2), Kayker (S3), 4EyedSlime (S4), MegaGran (S4), Banji3000 (S6), SofaSeven (S6), MegaGran (S8), GReimer (S9), 798abc (S9), Tallone55 (S9), MegaGran (S11), ZebraPantz (S11)
 
-**17th - MarcC5M (13):** SpyroJ (S20), _Fost_ (S20), Ancient_Bunny (S20), AirInAirOut (S20), Flouzemaker (S21), commitstaxfraud (S21), 4EyedSlime (S21), RoseCuycuy (S23), Eroe (S23), DevoyTTV (S24), jimmyjegs (S24), _Fost_ (S24), BoltsInCharge (S25)
+**18th - MarcC5M (13):** SpyroJ (S20), _Fost_ (S20), Ancient_Bunny (S20), AirInAirOut (S20), Flouzemaker (S21), commitstaxfraud (S21), 4EyedSlime (S21), RoseCuycuy (S23), Eroe (S23), DevoyTTV (S24), jimmyjegs (S24), _Fost_ (S24), BoltsInCharge (S25)
 
-**17th - Maxwellfifty (13):** Westcraft00 (S25), Kaismartypants (S25), Brodator (S25), Greeples (S26), ColdBac (S28), Toxic_Rex7 (S28), WackoFlipper (S28), ShootingGoats (S28), RoseCuycuy (S28), jimmyjegs (S28), Westcraft00 (S28), TehBaconBrawlerZ (S29), CaptainRichy (S29)
+**18th - Maxwellfifty (13):** Westcraft00 (S25), Kaismartypants (S25), Brodator (S25), Greeples (S26), ColdBac (S28), Toxic_Rex7 (S28), WackoFlipper (S28), ShootingGoats (S28), RoseCuycuy (S28), jimmyjegs (S28), Westcraft00 (S28), TehBaconBrawlerZ (S29), CaptainRichy (S29)
 
-**20th - ItsShqky (12):** _ChrisMS (S15), Ancient_Bunny (S15), Brodator (S16), FalingDutchman (S16), Ninetals38 (S17), omnikrxn (S17), breakbeat (S18), Demomaker (S18), Ancient_Bunny (S18), SiahStone (S19), Xzeaulor (S19), RoseCuycuy (S21)
+**21st - _Fost_ (12):** Caffeindiazepine (S8), whitetimewolf (S9), DogOfKrondor (S10), Trinan6918 (S10), ElGavinoSupremo (S12), Pelycosaur (S12), 798abc (S14), Ancient_Bunny (S19), TheCatMurgatroyd (S19), Brodator (S19), Brodator (S26), Klickacat (S30)
 
-**20th - ShootingGoats (12):** Jahrod (S22), ItsShqky (S22), starlxghtmoon (S22), BoltsInCharge (S22), PatrickTN_ (S22), Sten_Stone (S22), TheSlimeBrother (S26), Sten_Stone (S26), TehBaconBrawlerZ (S26), Westcraft00 (S26), Blackbelt244 (S26), ProGirlGamer (S27)
+**21st - fruitlogic (12):** Sfqkeur_ (S26), starlxghtmoon (S26), ZebraPantz (S26), CodeJoshua (S26), Treyyyl_ (S26), KarlFlasagen (S26), Greeples (S27), Flouzemaker (S27), KarlFlasagen (S27), Blackbelt244 (S27), Ullti (S29), DevoyTTV (S30)
 
-**22nd - _Fost_ (11):** Caffeindiazepine (S8), whitetimewolf (S9), DogOfKrondor (S10), Trinan6918 (S10), ElGavinoSupremo (S12), Pelycosaur (S12), 798abc (S14), Ancient_Bunny (S19), TheCatMurgatroyd (S19), Brodator (S19), Brodator (S26)
+**21st - ItsShqky (12):** _ChrisMS (S15), Ancient_Bunny (S15), Brodator (S16), FalingDutchman (S16), Ninetals38 (S17), omnikrxn (S17), breakbeat (S18), Demomaker (S18), Ancient_Bunny (S18), SiahStone (S19), Xzeaulor (S19), RoseCuycuy (S21)
 
-**22nd - CameronJacob00 (11):** _ChrisMS (S1), AmaraBella33 (S1), Magnam_Indie (S2), Banji3000 (S2), Bofishkix (S2), Tallone55 (S3), CaptainRichy (S3), MajesticTaco_ (S3), TastyBaconZ (S3), SILSKY (S6), TheCatMurgatroyd (S6)
+**24th - CameronJacob00 (11):** _ChrisMS (S1), AmaraBella33 (S1), Magnam_Indie (S2), Banji3000 (S2), Bofishkix (S2), Tallone55 (S3), CaptainRichy (S3), MajesticTaco_ (S3), TastyBaconZ (S3), SILSKY (S6), TheCatMurgatroyd (S6)
 
-**22nd - fruitlogic (11):** Sfqkeur_ (S26), starlxghtmoon (S26), ZebraPantz (S26), CodeJoshua (S26), Treyyyl_ (S26), Karliffu (S26), Greeples (S27), Flouzemaker (S27), Karliffu (S27), Blackbelt244 (S27), Ullti (S29)
-
-**22nd - Pelycosaur (11):** MegaGran (S5), Sparky_Taz (S7), CaptainRichy (S7), trillibytes (S8), CrowJRC (S9), DogOfKrondor (S9), Klobb (S12), Jordtim (S12), pigghetti (S12), Ancient_Bunny (S12), CodeJoshua (S12)
+**24th - Pelycosaur (11):** MegaGran (S5), Sparky_Taz (S7), CaptainRichy (S7), trillibytes (S8), CrowJRC (S9), DogOfKrondor (S9), Klobb (S12), Jordtim (S12), pigghetti (S12), Ancient_Bunny (S12), CodeJoshua (S12)
 
 **26th - Chasmic (10):** SpyroJ (S17), Sten_Stone (S18), Fra49 (S18), Rohcket (S18), Demomaker (S20), Kaismartypants (S20), Brodator (S22), TheSlimeBrother (S29), Treyyyl_ (S29), commitstaxfraud (S29)
 
@@ -547,21 +563,21 @@
 
 **26th - jimmyjegs (10):** Demomaker (S16), Sten_Stone (S16), Xzeaulor (S16), AirInAirOut (S17), Chasmic (S17), Brodator (S21), Chasmic (S22), SiahStone (S22), Flouzemaker (S22), Ninetals38 (S22)
 
-**26th - Karliffu (10):** SILSKY (S5), draylor09 (S5), Plushy33 (S10), egl_ (S10), DogOfKrondor (S20), natsuvi (S20), Sfqkeur_ (S25), AirInAirOut (S26), ShootingGoats (S26), Chasmic (S27)
+**26th - KarlFlasagen (10):** SILSKY (S5), draylor09 (S5), Plushy33 (S10), egl_ (S10), DogOfKrondor (S20), natsuvi (S20), Sfqkeur_ (S25), AirInAirOut (S26), ShootingGoats (S26), Chasmic (S27)
 
 **26th - QuilJ1 (10):** MegaGran (S7), whitetimewolf (S7), Flouzemaker (S20), RoseCuycuy (S20), H_L_llama (S20), starlxghtmoon (S20), jimmyjegs (S20), Jahrod (S20), MarcC5M (S20), Blackbelt244 (S20)
 
 **26th - Zeiyuri (10):** KoreyKeipe (S11), Ancient_Bunny (S11), Ninetals38 (S11), Jahrod (S11), Alisa_Muffins (S12), 4EyedSlime (S12), Flouzemaker (S16), Ancient_Bunny (S16), Rohcket (S16), jimmyjegs (S16)
 
+**32nd - AirInAirOut (9):** SiahStone (S15), Jahrod (S15), Ullti (S17), Alisa_Muffins (S20), ZebraPantz (S24), pigghetti (S24), MarcC5M (S24), BoltsInCharge (S30), Nuclearsugar (S30)
+
 **32nd - Plushy33 (9):** Skrebur (S9), Ancient_Bunny (S9), nFang (S9), egl_ (S9), Bofishkix (S9), TheCatMurgatroyd (S10), NickPlaysGames15 (S11), egl_ (S11), Blackbelt244 (S21)
 
-**33rd - natsuvi (8):** cbss (S2), Brodator (S4), SofaSeven (S5), Eagris (S5), TheCatMurgatroyd (S5), CaptainRichy (S5), Toxic_Rex7 (S20), Brodator (S20)
+**34th - natsuvi (8):** cbss (S2), Brodator (S4), SofaSeven (S5), Eagris (S5), TheCatMurgatroyd (S5), CaptainRichy (S5), Toxic_Rex7 (S20), Brodator (S20)
 
-**34th - AirInAirOut (7):** SiahStone (S15), Jahrod (S15), Ullti (S17), Alisa_Muffins (S20), ZebraPantz (S24), pigghetti (S24), MarcC5M (S24)
+**35th - Blackbelt244 (7):** H_L_llama (S19), Rohcket (S19), Xzeaulor (S20), SiahStone (S24), CaptainRichy (S25), CaptainRichy (S26), Brodator (S27)
 
-**34th - Blackbelt244 (7):** H_L_llama (S19), Rohcket (S19), Xzeaulor (S20), SiahStone (S24), CaptainRichy (S25), CaptainRichy (S26), Brodator (S27)
-
-**34th - Kaismartypants (7):** DogOfKrondor (S14), SilverShelby (S19), DevoyTTV (S20), ShootingGoats (S23), MarcC5M (S25), starlxghtmoon (S25), Maxwellfifty (S27)
+**35th - Kaismartypants (7):** DogOfKrondor (S14), SilverShelby (S19), DevoyTTV (S20), ShootingGoats (S23), MarcC5M (S25), starlxghtmoon (S25), Maxwellfifty (S27)
 
 **37th - Alisa_Muffins (6):** QuilJ1 (S8), Ancient_Bunny (S10), nFang (S10), 78ford (S12), AWhivenGuy (S12), DogOfKrondor (S12)
 
@@ -619,7 +635,11 @@
 
 **59th - Jordtim (3):** ArcticSeagull (S12), Ghaosty (S14), _Fost_ (S14)
 
+**59th - Nuclearsugar (3):** CodeJoshua (S22), Eagris (S30), MuchoLinguine (S30)
+
 **59th - SoberBartender (3):** SofaSeven (S2), Jahrod (S4), ArrowsofCara (S4)
+
+**59th - SpyroJ (3):** Ullti (S16), fruitlogic (S30), Ullti (S30)
 
 **59th - Sten_Stone (3):** Ninetals38 (S18), _Fost_ (S19), Kaismartypants (S19)
 
@@ -627,80 +647,80 @@
 
 **59th - Xzeaulor (3):** CodeJoshua (S16), H_L_llama (S16), breakbeat (S17)
 
-**69th - 78ford (2):** EmIsThem (S11), nFang (S11)
+**71st - 78ford (2):** EmIsThem (S11), nFang (S11)
 
-**69th - 798abc (2):** Brodator (S13), MegaGran (S15)
+**71st - 798abc (2):** Brodator (S13), MegaGran (S15)
 
-**69th - Banji3000 (2):** Magnam_Indie (S3), Flouzemaker (S5)
+**71st - Banji3000 (2):** Magnam_Indie (S3), Flouzemaker (S5)
 
-**69th - Blugy (2):** CCRascal (S1), Fnassau (S1)
+**71st - Blugy (2):** CCRascal (S1), Fnassau (S1)
 
-**69th - DevoyTTV (2):** Plushy33 (S20), C8sun (S20)
+**71st - DevoyTTV (2):** Plushy33 (S20), C8sun (S20)
 
-**69th - KoreyKeipe (2):** MegaGran (S1), CaptainRichy (S1)
+**71st - KoreyKeipe (2):** MegaGran (S1), CaptainRichy (S1)
 
-**69th - Magnam_Indie (2):** GAMERxCOWBOY (S3), draylor09 (S3)
+**71st - Magnam_Indie (2):** GAMERxCOWBOY (S3), draylor09 (S3)
 
-**69th - Psykl0ne (2):** whitetimewolf (S6), cbss (S6)
+**71st - Psykl0ne (2):** whitetimewolf (S6), cbss (S6)
 
-**69th - Queequa (2):** ColdBac (S27), Krimm (S29)
+**71st - Queequa (2):** ColdBac (S27), Krimm (S29)
 
-**69th - RoseCuycuy (2):** TehBaconBrawlerZ (S22), DogOfKrondor (S28)
+**71st - RoseCuycuy (2):** TehBaconBrawlerZ (S22), DogOfKrondor (S28)
 
-**69th - SilverShelby (2):** Ninetals38 (S19), Flouzemaker (S19)
+**71st - SilverShelby (2):** Ninetals38 (S19), Flouzemaker (S19)
 
-**69th - Tallone55 (2):** Skrebur (S8), draylor09 (S8)
+**71st - Tallone55 (2):** Skrebur (S8), draylor09 (S8)
 
-**69th - Touatink (2):** Trinan6918 (S4), aboogail (S4)
+**71st - Touatink (2):** Trinan6918 (S4), aboogail (S4)
 
-**69th - WackoFlipper (2):** ProGirlGamer (S28), Queequa (S28)
+**71st - WackoFlipper (2):** ProGirlGamer (S28), Queequa (S28)
 
-**83rd - AmaraBella33 (1):** CodeJoshua (S20)
+**71st - Westcraft00 (2):** Ninetals38 (S25), ProMapleSyrup (S30)
 
-**83rd - DogOfKrondor (1):** Hefaistros (S6)
+**86th - AmaraBella33 (1):** CodeJoshua (S20)
 
-**83rd - Eagris (1):** wickedreine (S3)
+**86th - DogOfKrondor (1):** Hefaistros (S6)
 
-**83rd - FalingDutchman (1):** SiahStone (S16)
+**86th - Eagris (1):** wickedreine (S3)
 
-**83rd - GAMERxCOWBOY (1):** natsuvi (S4)
+**86th - FalingDutchman (1):** SiahStone (S16)
 
-**83rd - InterstellarFish (1):** Mentalmad (S1)
+**86th - GAMERxCOWBOY (1):** natsuvi (S4)
 
-**83rd - MegaGran (1):** Eagris (S1)
+**86th - InterstellarFish (1):** Mentalmad (S1)
 
-**83rd - Nuclearsugar (1):** CodeJoshua (S22)
+**86th - jamertxn (1):** SiahStone (S30)
 
-**83rd - plumjuice (1):** Ullti (S27)
+**86th - MegaGran (1):** Eagris (S1)
 
-**83rd - SpoiderEyes (1):** brodioh (S28)
+**86th - plumjuice (1):** Ullti (S27)
 
-**83rd - SpyroJ (1):** Ullti (S16)
+**86th - ProMapleSyrup (1):** DogOfKrondor (S30)
 
-**83rd - starlxghtmoon (1):** MajesticV (S19)
+**86th - SpoiderEyes (1):** brodioh (S28)
 
-**83rd - TheSonicJoey (1):** DogOfKrondor (S6)
+**86th - starlxghtmoon (1):** MajesticV (S19)
 
-**83rd - TommySuX (1):** Krimm (S20)
+**86th - TheSonicJoey (1):** DogOfKrondor (S6)
 
-**83rd - trillibytes (1):** motherofmermaids (S3)
+**86th - TommySuX (1):** Krimm (S20)
 
-**83rd - Ullti (1):** draylor09 (S18)
+**86th - trillibytes (1):** motherofmermaids (S3)
 
-**83rd - Westcraft00 (1):** Ninetals38 (S25)
+**86th - Ullti (1):** draylor09 (S18)
 
 ---
 ### PvE Deaths
 
 **Creeper (20):** Mentalmad (S2), Bayfish (S3), DevoyTTV (S4), trillibytes (S4), 4EyedSlime (S5), commitstaxfraud (S5), ElGavinoSupremo (S7), SofaSeven (S7), TheCatMurgatroyd (S9), Magnam_Indie (S10), Pelycosaur (S11), NickPlaysGames15 (S12), Eagris (S12), Ullti (S14), Jordtim (S15), Rohcket (S17), ArcticSeagull (S24), Codwhy (S26), DevoyTTV (S28), commitstaxfraud (S28)
 
-**Fall (12):** Lord_Rainbowman (S1), HappierUpHere (S10), Plushy33 (S12), ArcticSeagull (S13), Jahrod (S13), ElGavinoSupremo (S18), CaptainRichy (S20), Karliffu (S20), ShootingGoats (S24), fruitlogic (S25), TastyBaconZ (S27), ElGavinoSupremo (S27)
+**Fall (12):** Lord_Rainbowman (S1), HappierUpHere (S10), Plushy33 (S12), ArcticSeagull (S13), Jahrod (S13), ElGavinoSupremo (S18), CaptainRichy (S20), KarlFlasagen (S20), ShootingGoats (S24), fruitlogic (S25), TastyBaconZ (S27), ElGavinoSupremo (S27)
 
-**Zombie (12):** ThatGuyTony909 (S1), Kayker (S1), Trinan6918 (S3), Lazmark (S3), MegaGran (S3), ILIKECAKEMAN (S7), Eagris (S10), Charrlottie (S12), Codwhy (S22), Eagris (S24), Klickacat (S25), Karliffu (S29)
+**Zombie (12):** ThatGuyTony909 (S1), Kayker (S1), Trinan6918 (S3), Lazmark (S3), MegaGran (S3), ILIKECAKEMAN (S7), Eagris (S10), Charrlottie (S12), Codwhy (S22), Eagris (S24), Klickacat (S25), KarlFlasagen (S29)
 
-**Skeleton (8):** Lazmark (S1), Wolfheart738 (S3), Psykl0ne (S8), AWhivenGuy (S11), ElGavinoSupremo (S11), Jalapinecone (S25), Codwhy (S27), ShootingGoats (S29)
+**Skeleton (9):** Lazmark (S1), Wolfheart738 (S3), Psykl0ne (S8), AWhivenGuy (S11), ElGavinoSupremo (S11), Jalapinecone (S25), Codwhy (S27), ShootingGoats (S29), Aschilon (S30)
 
-**Lava (7):** BannedEnergy (S2), Ancient_Bunny (S2), Charrlottie (S16), DogOfKrondor (S16), ItsShqky (S23), Blackbelt244 (S23), Jalapinecone (S24)
+**Lava (8):** BannedEnergy (S2), Ancient_Bunny (S2), Charrlottie (S16), DogOfKrondor (S16), ItsShqky (S23), Blackbelt244 (S23), Jalapinecone (S24), Treyyyl_ (S30)
 
 **Burning (3):** SpyroJ (S15), BoltsInCharge (S23), Charrlottie (S23)
 
@@ -726,6 +746,8 @@
 
 **Piglin Brute (1):** CaptainRichy (S23)
 
+**Spider (1):** RoseCuycuy (S30)
+
 **Vindicator (1):** SiahStone (S12)
 
 **World Border (1):** TheCatMurgatroyd (S18)
@@ -733,7 +755,9 @@
 ---
 ### Participation
 
-**29 Seasons (1):** Brodator (S1-S29)
+**30 Seasons (1):** Brodator (S1-S30)
+
+**29 Seasons (0):** 
 
 **28 Seasons (0):** 
 
@@ -741,17 +765,17 @@
 
 **26 Seasons (0):** 
 
-**25 Seasons (0):** 
+**25 Seasons (1):** DogOfKrondor (S5-S12,S14-S30)
 
-**24 Seasons (1):** DogOfKrondor (S5-S12,S14-S29)
+**24 Seasons (0):** 
 
 **23 Seasons (0):** 
 
-**22 Seasons (0):** 
+**22 Seasons (1):** Flouzemaker (S1,S3-S7,S9,S12-S14,S16-S22,S24-S25,S27,S29-S30)
 
-**21 Seasons (1):** Flouzemaker (S1,S3-S7,S9,S12-S14,S16-S22,S24-S25,S27,S29)
+**21 Seasons (1):** Ninetals38 (S8-S25,S28-S30)
 
-**20 Seasons (1):** Ninetals38 (S8-S25,S28-S29)
+**20 Seasons (0):** 
 
 **19 Seasons (2):** CaptainRichy (S1-S7,S10,S12-S13,S18-S20,S23,S25-S29), Ancient_Bunny (S2-S20)
 
@@ -761,35 +785,35 @@
 
 **16 Seasons (1):** Jahrod (S4-S5,S7,S9-S11,S13-S15,S18-S20,S22-S25)
 
-**15 Seasons (0):** 
+**15 Seasons (1):** Eagris (S1,S3-S6,S8-S13,S16,S20,S24,S30)
 
-**14 Seasons (1):** Eagris (S1,S3-S6,S8-S13,S16,S20,S24)
+**14 Seasons (0):** 
 
-**13 Seasons (1):** MegaGran (S1-S8,S10-S11,S15-S16,S20)
+**13 Seasons (3):** MegaGran (S1-S8,S10-S11,S15-S16,S20), _Fost_ (S7-S10,S12,S14,S18-S20,S24,S26,S29-S30), CodeJoshua (S12-S13,S15-S17,S19-S22,S24,S26-S27,S30)
 
-**12 Seasons (3):** draylor09 (S3,S5-S8,S10,S15-S19,S24), _Fost_ (S7-S10,S12,S14,S18-S20,S24,S26,S29), CodeJoshua (S12-S13,S15-S17,S19-S22,S24,S26-S27)
+**12 Seasons (2):** draylor09 (S3,S5-S8,S10,S15-S19,S24), Ullti (S12,S14-S19,S26-S30)
 
-**11 Seasons (3):** _ChrisMS (S1,S4,S6-S10,S15,S17-S18,S20), Ullti (S12,S14-S19,S26-S29), Blackbelt244 (S17-S21,S23-S27,S29)
+**11 Seasons (5):** _ChrisMS (S1,S4,S6-S10,S15,S17-S18,S20), SiahStone (S12,S15-S17,S19-S22,S24-S25,S30), Chasmic (S16-S20,S22,S24,S26-S27,S29-S30), Blackbelt244 (S17-S21,S23-S27,S29), starlxghtmoon (S18-S27,S30)
 
-**10 Seasons (9):** Bofishkix (S2-S11), TastyBaconZ (S3,S5-S10,S16-S17,S27), nFang (S5-S11,S13,S18,S23), NickPlaysGames15 (S6-S8,S10-S16), SiahStone (S12,S15-S17,S19-S22,S24-S25), ItsShqky (S14-S23), Kaismartypants (S14,S17-S20,S23-S25,S27,S29), Chasmic (S16-S20,S22,S24,S26-S27,S29), starlxghtmoon (S18-S27)
+**10 Seasons (10):** BoltsInCharge (S1-S3,S21-S25,S29-S30), Bofishkix (S2-S11), TastyBaconZ (S3,S5-S10,S16-S17,S27), nFang (S5-S11,S13,S18,S23), NickPlaysGames15 (S6-S8,S10-S16), Klobb (S9,S12-S15,S17,S21,S26,S29-S30), Charrlottie (S11-S14,S16,S20-S21,S23-S24,S30), ItsShqky (S14-S23), Kaismartypants (S14,S17-S20,S23-S25,S27,S29), jimmyjegs (S15-S17,S20-S24,S28,S30)
 
-**9 Seasons (4):** BoltsInCharge (S1-S3,S21-S25,S29), Klobb (S9,S12-S15,S17,S21,S26,S29), Charrlottie (S11-S14,S16,S20-S21,S23-S24), jimmyjegs (S15-S17,S20-S24,S28)
+**9 Seasons (5):** 4EyedSlime (S4-S5,S7,S10-S12,S21,S28,S30), CrowJRC (S9-S10,S13,S15,S17,S23,S26,S28,S30), Jalapinecone (S13,S15-S17,S20,S23-S25,S30), AirInAirOut (S15-S17,S20,S22,S24,S26,S28,S30), ShootingGoats (S22-S30)
 
-**8 Seasons (13):** TheCatMurgatroyd (S3,S5-S7,S9-S10,S18-S19), 4EyedSlime (S4-S5,S7,S10-S12,S21,S28), commitstaxfraud (S5,S10,S21-S22,S25,S27-S29), ElGavinoSupremo (S5,S7,S10-S12,S18-S19,S27), Sparky_Taz (S7-S9,S11-S13,S17,S20), CrowJRC (S9-S10,S13,S15,S17,S23,S26,S28), ArcticSeagull (S12-S14,S16-S19,S24), pigghetti (S12,S14,S17-S19,S21,S23-S24), Jalapinecone (S13,S15-S17,S20,S23-S25), AirInAirOut (S15-S17,S20,S22,S24,S26,S28), Rohcket (S16-S20,S22,S24,S26), MarcC5M (S18-S25), ShootingGoats (S22-S29)
+**8 Seasons (9):** trillibytes (S1-S6,S8,S30), TheCatMurgatroyd (S3,S5-S7,S9-S10,S18-S19), commitstaxfraud (S5,S10,S21-S22,S25,S27-S29), ElGavinoSupremo (S5,S7,S10-S12,S18-S19,S27), Sparky_Taz (S7-S9,S11-S13,S17,S20), ArcticSeagull (S12-S14,S16-S19,S24), pigghetti (S12,S14,S17-S19,S21,S23-S24), Rohcket (S16-S20,S22,S24,S26), MarcC5M (S18-S25)
 
-**7 Seasons (8):** Banji3000 (S1-S3,S5-S6,S10,S13), trillibytes (S1-S6,S8), SofaSeven (S2-S7,S9), Trinan6918 (S3-S4,S6,S8,S10,S20,S22), Karliffu (S5,S10,S20,S25-S27,S29), Pelycosaur (S5,S7-S12), egl_ (S6-S11,S21), TehBaconBrawlerZ (S13,S15,S19,S22,S26-S27,S29)
+**7 Seasons (7):** Banji3000 (S1-S3,S5-S6,S10,S13), SofaSeven (S2-S7,S9), Trinan6918 (S3-S4,S6,S8,S10,S20,S22), KarlFlasagen (S5,S10,S20,S25-S27,S29), Pelycosaur (S5,S7-S12), egl_ (S6-S11,S21), TehBaconBrawlerZ (S13,S15,S19,S22,S26-S27,S29)
 
-**6 Seasons (11):** FullRunThrough (S1,S9-S10,S13,S23-S24), 1ime (S3-S6,S8-S9), GReimer (S5-S10), Alisa_Muffins (S7-S8,S10,S12,S20,S22), 798abc (S8-S9,S12-S15), ZebraPantz (S8,S10-S11,S13,S24,S26), Plushy33 (S9-S12,S20-S21), Zeiyuri (S10-S12,S14-S16), H_L_llama (S15-S20), Demomaker (S16-S21), Sten_Stone (S16,S18-S20,S22,S26)
+**6 Seasons (18):** FullRunThrough (S1,S9-S10,S13,S23-S24), 1ime (S3-S6,S8-S9), DevoyTTV (S4-S5,S20,S24,S28,S30), GReimer (S5-S10), Alisa_Muffins (S7-S8,S10,S12,S20,S22), 798abc (S8-S9,S12-S15), ZebraPantz (S8,S10-S11,S13,S24,S26), Plushy33 (S9-S12,S20-S21), Zeiyuri (S10-S12,S14-S16), H_L_llama (S15-S20), SpyroJ (S15-S17,S20-S21,S30), Demomaker (S16-S21), Sten_Stone (S16,S18-S20,S22,S26), RoseCuycuy (S20-S23,S28,S30), fruitlogic (S25-S30), Maxwellfifty (S25-S30), Treyyyl_ (S25-S30), Westcraft00 (S25-S30)
 
-**5 Seasons (17):** CameronJacob00 (S1-S3,S6,S20), HappierUpHere (S1,S3,S5-S6,S10), natsuvi (S1-S2,S4-S5,S20), FalingDutchman (S2,S16,S20,S22,S27), Magnam_Indie (S2-S4,S10,S20), DevoyTTV (S4-S5,S20,S24,S28), TheSonicJoey (S6,S10,S12,S20,S24), Ghaosty (S10-S12,S14,S20), Jordtim (S12-S15,S20), Fra49 (S14-S15,S18-S20), SpyroJ (S15-S17,S20-S21), Xzeaulor (S16-S20), RoseCuycuy (S20-S23,S28), fruitlogic (S25-S29), Maxwellfifty (S25-S29), Treyyyl_ (S25-S29), Westcraft00 (S25-S29)
+**5 Seasons (12):** CameronJacob00 (S1-S3,S6,S20), HappierUpHere (S1,S3,S5-S6,S10), natsuvi (S1-S2,S4-S5,S20), FalingDutchman (S2,S16,S20,S22,S27), Magnam_Indie (S2-S4,S10,S20), TheSonicJoey (S6,S10,S12,S20,S24), Ghaosty (S10-S12,S14,S20), Jordtim (S12-S15,S20), Fra49 (S14-S15,S18-S20), Klickacat (S14,S17,S20,S25,S30), Xzeaulor (S16-S20), TheSlimeBrother (S26-S30)
 
-**4 Seasons (9):** Lazmark (S1-S4), whitetimewolf (S5-S7,S9), 78ford (S11-S13,S21), Eluniel (S12-S15), Klickacat (S14,S17,S20,S25), Toxic_Rex7 (S19-S20,S27-S28), Greeples (S25-S28), Sfqkeur_ (S25-S28), TheSlimeBrother (S26-S29)
+**4 Seasons (7):** Lazmark (S1-S4), whitetimewolf (S5-S7,S9), 78ford (S11-S13,S21), Eluniel (S12-S15), Toxic_Rex7 (S19-S20,S27-S28), Greeples (S25-S28), Sfqkeur_ (S25-S28)
 
 **3 Seasons (14):** AmaraBella33 (S1,S20-S21), lizziekraft (S1-S3), cbss (S2,S4,S6), SoberBartender (S2-S4), Tallone55 (S3,S8-S9), Krimm (S4,S20,S29), SILSKY (S4-S6), QuilJ1 (S7-S8,S20), AWhivenGuy (S11-S12,S14), MajesticV (S18-S20), ZebraTonic (S18-S20), Codwhy (S22,S26-S27), WackoFlipper (S26,S28-S29), Queequa (S27-S29)
 
-**2 Seasons (21):** CCRascal (S1,S4), Fnassau (S1,S20), Ixtaccihuatl (S1-S2), Kayker (S1,S3), KoreyKeipe (S1,S11), Mentalmad (S1-S2), ArrowsofCara (S3-S4), GAMERxCOWBOY (S3-S4), Fcrm (S5,S20), ghostblurr (S5,S7), Psykl0ne (S6,S8), C8sun (S7,S20), Caffeindiazepine (S7-S8), EmIsThem (S7,S11), Skrebur (S8-S9), AlesandroDeMoor (S14-S15), breakbeat (S17-S18), SilverShelby (S18-S19), ColdBac (S27-S28), plumjuice (S27-S28), ProGirlGamer (S27-S28)
+**2 Seasons (22):** CCRascal (S1,S4), Fnassau (S1,S20), Ixtaccihuatl (S1-S2), Kayker (S1,S3), KoreyKeipe (S1,S11), Mentalmad (S1-S2), ArrowsofCara (S3-S4), GAMERxCOWBOY (S3-S4), Fcrm (S5,S20), ghostblurr (S5,S7), Psykl0ne (S6,S8), C8sun (S7,S20), Caffeindiazepine (S7-S8), EmIsThem (S7,S11), Skrebur (S8-S9), AlesandroDeMoor (S14-S15), breakbeat (S17-S18), SilverShelby (S18-S19), Nuclearsugar (S22,S30), ColdBac (S27-S28), plumjuice (S27-S28), ProGirlGamer (S27-S28)
 
-**1 Season (33):** Blugy (S1), InterstellarFish (S1), Lord_Rainbowman (S1), Lusa (S1), ThatGuyTony909 (S1), BannedEnergy (S2), Bayfish (S3), MajesticTaco_ (S3), motherofmermaids (S3), Pommes_Peter (S3), wickedreine (S3), Wolfheart738 (S3), aboogail (S4), StarkTehShark (S4), Touatink (S4), Hefaistros (S6), ILIKECAKEMAN (S7), JamestheDouglas (S7), MartyBoy392 (S7), Flishko (S10), chloesad (S15), Espik (S17), omnikrxn (S17), Fensua (S20), TommySuX (S20), Nuclearsugar (S22), PatrickTN_ (S22), Eroe (S23), Phyrrus (S25), brodioh (S28), pierce981 (S28), powermc (S28), SpoiderEyes (S28)
+**1 Season (40):** Blugy (S1), InterstellarFish (S1), Lord_Rainbowman (S1), Lusa (S1), ThatGuyTony909 (S1), BannedEnergy (S2), Bayfish (S3), MajesticTaco_ (S3), motherofmermaids (S3), Pommes_Peter (S3), wickedreine (S3), Wolfheart738 (S3), aboogail (S4), StarkTehShark (S4), Touatink (S4), Hefaistros (S6), ILIKECAKEMAN (S7), JamestheDouglas (S7), MartyBoy392 (S7), Flishko (S10), chloesad (S15), Espik (S17), omnikrxn (S17), Fensua (S20), TommySuX (S20), PatrickTN_ (S22), Eroe (S23), Phyrrus (S25), brodioh (S28), pierce981 (S28), powermc (S28), SpoiderEyes (S28), Applepie78 (S30), Aschilon (S30), Flcnt (S30), jamertxn (S30), Keelando (S30), kirbey (S30), MuchoLinguine (S30), ProMapleSyrup (S30)
 
 ---
 ### Debutants
@@ -802,7 +826,7 @@
 
 **S4 (8):** 4EyedSlime, aboogail, DevoyTTV, Jahrod, Krimm, SILSKY, StarkTehShark, Touatink
 
-**S5 (10):** commitstaxfraud, DogOfKrondor, ElGavinoSupremo, Fcrm, ghostblurr, GReimer, Karliffu, nFang, Pelycosaur, whitetimewolf
+**S5 (10):** commitstaxfraud, DogOfKrondor, ElGavinoSupremo, Fcrm, ghostblurr, GReimer, KarlFlasagen, nFang, Pelycosaur, whitetimewolf
 
 **S6 (5):** egl_, Hefaistros, NickPlaysGames15, Psykl0ne, TheSonicJoey
 
@@ -851,5 +875,7 @@
 **S28 (4):** brodioh, pierce981, powermc, SpoiderEyes
 
 **S29 (0):** 
+
+**S30 (8):** Applepie78, Aschilon, Flcnt, jamertxn, Keelando, kirbey, MuchoLinguine, ProMapleSyrup
 
 ---

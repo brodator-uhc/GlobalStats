@@ -5,7 +5,7 @@
 
 **S1: ColdBac (6)**, *Keelando (2)*
 
-**S2: brinkwhy (2), Karliffu (2), TehBaconBrawlerZ (1)**
+**S2: brinkwhy (2), KarlFlasagen (2), TehBaconBrawlerZ (1)**
 
 **S3: chugmitchell (5)**, *ItzBeeZ (0)*
 
@@ -38,7 +38,7 @@
 
 **S1:** ColdBac (6), Keelando (2)
 
-**S2:** brinkwhy (2), Karliffu (2), TehBaconBrawlerZ (1)
+**S2:** brinkwhy (2), KarlFlasagen (2), TehBaconBrawlerZ (1)
 
 **S3:** chugmitchell (5), ItzBeeZ (0)
 
@@ -97,9 +97,9 @@
 
 **3rd - chugmitchell (7):** MaxEvasion (S1), MaxEvasion (S3), WackoFlipper (S3), Flufayy (S3), AirInAirOut (S3), JampoJohn (S3), automavic (S4)
 
-**4th - 4EyedSlime (6):** Kaismartypants (S1), chugmitchell (S1), Keelando (S1), CommanderK22_ (S2), centraleric (S3), Karliffu (S4)
+**4th - 4EyedSlime (6):** Kaismartypants (S1), chugmitchell (S1), Keelando (S1), CommanderK22_ (S2), centraleric (S3), KarlFlasagen (S4)
 
-**5th - Karliffu (5):** natsuvi (S2), PresidentFleb (S2), ItzBeeZ (S4), DarrenBGP (S4), Gorgerous (S4)
+**5th - KarlFlasagen (5):** natsuvi (S2), PresidentFleb (S2), ItzBeeZ (S4), DarrenBGP (S4), Gorgerous (S4)
 
 **6th - Maxwellfifty (4):** chloesad (S4), MaxEvasion (S4), MercuryParadox (S4), SpaceFenix (S4)
 
@@ -163,7 +163,7 @@
 
 **3 Seasons (7):** Kaismartypants (S1-S3), MercuryParadox (S1-S2,S4), SpaceFenix (S1-S2,S4), boyyoo (S2-S4), DarrenBGP (S2-S4), ItzBeeZ (S2-S4), JampoJohn (S2-S4)
 
-**2 Seasons (19):** acadiangel (S1-S2), Andronify (S1,S3), CommanderK22_ (S1-S2), Keelando (S1,S3), natsuvi (S1-S2), PresidentFleb (S1-S2), TehBaconBrawlerZ (S1-S2), brinkwhy (S2,S4), FrostBros (S2,S4), Greeples (S2,S4), Karliffu (S2,S4), Nuclearsugar (S2,S4), zac083 (S2-S3), Br8dy_ (S3-S4), centraleric (S3-S4), chloesad (S3-S4), Gorgerous (S3-S4), Maxwellfifty (S3-S4), TheSlimeBrother (S3-S4)
+**2 Seasons (19):** acadiangel (S1-S2), Andronify (S1,S3), CommanderK22_ (S1-S2), Keelando (S1,S3), natsuvi (S1-S2), PresidentFleb (S1-S2), TehBaconBrawlerZ (S1-S2), brinkwhy (S2,S4), FrostBros (S2,S4), Greeples (S2,S4), KarlFlasagen (S2,S4), Nuclearsugar (S2,S4), zac083 (S2-S3), Br8dy_ (S3-S4), centraleric (S3-S4), chloesad (S3-S4), Gorgerous (S3-S4), Maxwellfifty (S3-S4), TheSlimeBrother (S3-S4)
 
 **1 Season (17):** Bluests (S1), Bradzi (S1), Cyndic (S1), GoldenNs (S1), jakeyx3 (S1), RassL (S1), YellowVitt (S2), Zakkeagle (S2), AirInAirOut (S3), Flufayy (S3), MajorWoof (S3), noktime (S3), Ryfri (S3), WackoFlipper (S3), automavic (S4), ShootingGoats (S4), Vetmire (S4)
 
@@ -172,7 +172,7 @@
 
 **S1 (20):** 4EyedSlime, acadiangel, Andronify, Bluests, Bradzi, chugmitchell, ColdBac, CommanderK22_, Cyndic, GoldenNs, jakeyx3, Kaismartypants, Keelando, MaxEvasion, MercuryParadox, natsuvi, PresidentFleb, RassL, SpaceFenix, TehBaconBrawlerZ
 
-**S2 (12):** boyyoo, brinkwhy, DarrenBGP, FrostBros, Greeples, ItzBeeZ, JampoJohn, Karliffu, Nuclearsugar, YellowVitt, zac083, Zakkeagle
+**S2 (12):** boyyoo, brinkwhy, DarrenBGP, FrostBros, Greeples, ItzBeeZ, JampoJohn, KarlFlasagen, Nuclearsugar, YellowVitt, zac083, Zakkeagle
 
 **S3 (12):** AirInAirOut, Br8dy_, centraleric, chloesad, Flufayy, Gorgerous, MajorWoof, Maxwellfifty, noktime, Ryfri, TheSlimeBrother, WackoFlipper
 

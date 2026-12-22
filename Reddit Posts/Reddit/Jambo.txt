@@ -3,15 +3,15 @@
 ---
 ### Winners
 
-**S1: _ChrisMS (0), AtomicCrossbow (1), Brodator (1), brodioh (0), CodeJoshua (1), Dj8ninja (4), pigghetti (1), SpaceFenix (0), zac083 (0)**, *123SteveBob (0), AirInAirOut (0), Guardaxion (0), natsuvi (1), noktime (0), rippersteveM5 (0), Westcraft00 (0)*
+**S1: _ChrisMS (0), Brodator (1), brodioh (0), chromairis (1), CodeJoshua (1), Dj8ninja (4), pigghetti (1), SpaceFenix (0), zac083 (0)**, *123SteveBob (0), AirInAirOut (0), Guardaxion (0), natsuvi (1), noktime (0), rippersteveM5 (0), Westcraft00 (0)*
 
-**S2: ChainingVermin2 (2), pigghetti (2)**, *AirInAirOut (0), AtomicCrossbow (0), Brodator (0), ColdBac (0), Fcrm (1), natsuvi (0), noktime (1), puppygirlmaple (0), Sharkbob94349 (0), TehBaconBrawlerZ (0), Westcraft00 (0)*
+**S2: ChainingVermin2 (2), pigghetti (2)**, *AirInAirOut (0), Brodator (0), chromairis (0), ColdBac (0), Fcrm (1), natsuvi (0), noktime (1), Sharkbob94349 (0), TehBaconBrawlerZ (0), uhMaple (0), Westcraft00 (0)*
 
 **S3: cherryblawsom (5)**
 
 **S4: cherryblawsom (2), ColdBac (0), Fcrm (4), Jahrod (1), noktime (1), pigghetti (1), SpaceFenix (0), TehBaconBrawlerZ (0), TheSlimeBrother (2)**, *123SteveBob (0), GuyGojo (0), MercuryParadox (0), natsuvi (0), Rawkeyy (0), Ullti (0), Westcraft00 (0), WinnerSkye (0)*
 
-**S5: AirInAirOut (1), Andronify (0), Bobbytheturtle (1), Brodator (1), Klobb (0), MercuryParadox (2), TehBaconBrawlerZ (1)**, *AtomicCrossbow (0), GuyGojo (1), Jahrod (0), pigghetti (1), ShootingGoats (1), SiahStone (0), Westcraft00 (0), WinnerSkye (0)*
+**S5: AirInAirOut (1), Andronify (0), Bobbytheturtle (1), Brodator (1), Klobb (0), MercuryParadox (2), TehBaconBrawlerZ (1)**, *chromairis (0), GuyGojo (1), Jahrod (0), pigghetti (1), ShootingGoats (1), SiahStone (0), Westcraft00 (0), WinnerSkye (0)*
 
 **S6: Bobbytheturtle (2), ChainingVermin2 (0), Codwhy (1), Fcrm (3), Gorgerous (0), lexicuhl (0), TheSlimeBrother (0)**, *Caydone (0), MercuryParadox (0), WinnerSkye (0)*
 
@@ -23,7 +23,7 @@
 
 **S10: Bobbytheturtle (7)**, *Codwhy (1), Maxwellfifty (0), Westcraft00 (0), wizarde (0)*
 
-**S11: _Fost_ (0), Bobbytheturtle (4), Brodator (1), Fcrm (2), Karliffu (0), Kelawesome (3), Normoh (0)**, *Maxwellfifty (0), MercuryParadox (0), Sharkbob94349 (1), SpaceFenix (0), TheSlimeBrother (0), Westcraft00 (0), wizarde (0)*
+**S11: _Fost_ (0), Bobbytheturtle (4), Brodator (1), Fcrm (2), KarlFlasagen (0), Kelawesome (3), Normoh (0)**, *Maxwellfifty (0), MercuryParadox (0), Sharkbob94349 (1), SpaceFenix (0), TheSlimeBrother (0), Westcraft00 (0), wizarde (0)*
 
 **S12: Bobbytheturtle (6), Fcrm (6), noktime (0)**, *Brodator (1), MercuryParadox (1), wizarde (0)*
 
@@ -68,7 +68,7 @@
 
 **S15:** Kelawesome (4)
 
-**S16:** Bobbytheturtle (0), Fcrm (1), Karliffu (1)
+**S16:** Bobbytheturtle (0), Fcrm (1), KarlFlasagen (1)
 
 ---
 ### Most Kills
@@ -108,7 +108,7 @@
 ---
 ### Most Kills (Team)
 
-**S1:** 123SteveBob (0), _ChrisMS (0), AirInAirOut (0), AtomicCrossbow (1), Brodator (1), brodioh (0), CodeJoshua (1), Dj8ninja (4), Guardaxion (0), natsuvi (1), noktime (0), pigghetti (1), rippersteveM5 (0), SpaceFenix (0), Westcraft00 (0), zac083 (0)
+**S1:** 123SteveBob (0), _ChrisMS (0), AirInAirOut (0), chromairis (1), Brodator (1), brodioh (0), CodeJoshua (1), Dj8ninja (4), Guardaxion (0), natsuvi (1), noktime (0), pigghetti (1), rippersteveM5 (0), SpaceFenix (0), Westcraft00 (0), zac083 (0)
 
 **S2:** Andronify (0), CodeJoshua (0), Kaddyn (2), lexicuhl (2), dennnz (4)
 
@@ -116,7 +116,7 @@
 
 **S4:** 123SteveBob (0), cherryblawsom (2), ColdBac (0), Fcrm (4), GuyGojo (0), Jahrod (1), MercuryParadox (0), natsuvi (0), noktime (1), pigghetti (1), Rawkeyy (0), SpaceFenix (0), TehBaconBrawlerZ (0), TheSlimeBrother (2), Ullti (0), Westcraft00 (0), WinnerSkye (0)
 
-**S5:** AirInAirOut (1), Andronify (0), AtomicCrossbow (0), Bobbytheturtle (1), Brodator (1), GuyGojo (1), Jahrod (0), Klobb (0), MercuryParadox (2), pigghetti (1), ShootingGoats (1), SiahStone (0), TehBaconBrawlerZ (1), Westcraft00 (0), WinnerSkye (0)
+**S5:** AirInAirOut (1), Andronify (0), chromairis (0), Bobbytheturtle (1), Brodator (1), GuyGojo (1), Jahrod (0), Klobb (0), MercuryParadox (2), pigghetti (1), ShootingGoats (1), SiahStone (0), TehBaconBrawlerZ (1), Westcraft00 (0), WinnerSkye (0)
 
 **S6:** Bobbytheturtle (2), Caydone (0), Gorgerous (0), ChainingVermin2 (0), Codwhy (1), Fcrm (3), lexicuhl (0), MercuryParadox (0), TheSlimeBrother (0), WinnerSkye (0)
 
@@ -128,7 +128,7 @@
 
 **S10:** Brodator (0), ChainingVermin2 (0), cherryblawsom (0), Greeples (2), Kaddyn (0), Kelawesome (2), natsuvi (2), noktime (0), Normoh (1), ShootingGoats (1), SpaceFenix (0), TehBaconBrawlerZ (2), Ullti (0)
 
-**S11:** _Fost_ (0), Bobbytheturtle (4), Brodator (1), Fcrm (2), Karliffu (0), Kelawesome (3), Maxwellfifty (0), MercuryParadox (0), Normoh (0), Sharkbob94349 (1), SpaceFenix (0), TheSlimeBrother (0), Westcraft00 (0), wizarde (0)
+**S11:** _Fost_ (0), Bobbytheturtle (4), Brodator (1), Fcrm (2), KarlFlasagen (0), Kelawesome (3), Maxwellfifty (0), MercuryParadox (0), Normoh (0), Sharkbob94349 (1), SpaceFenix (0), TheSlimeBrother (0), Westcraft00 (0), wizarde (0)
 
 **S12:** Bobbytheturtle (6), Brodator (1), Fcrm (6), MercuryParadox (1), noktime (0), wizarde (0)
 
@@ -161,7 +161,7 @@
 
 **S9:** Fcrm (0:13:24)
 
-**S10:** Karliffu (0:3:4)
+**S10:** KarlFlasagen (0:3:4)
 
 **S11:** Psykl0ne (0:6:59)
 
@@ -173,7 +173,7 @@
 
 **S15:** SpyroJ (0:0:40)
 
-**S16:** Karliffu (0:0:27)
+**S16:** KarlFlasagen (0:0:27)
 
 ---
 ### Ironman
@@ -221,7 +221,7 @@
 
 **S4:** TheSlimeBrother (_Fost_)
 
-**S5:** noktime (AtomicCrossbow)
+**S5:** noktime (chromairis)
 
 **S6:** ShootingGoats (TehBaconBrawlerZ)
 
@@ -256,7 +256,7 @@
 
 **S4:** natsuvi (Lava)
 
-**S5:** AtomicCrossbow (noktime)
+**S5:** chromairis (noktime)
 
 **S6:** TehBaconBrawlerZ (ShootingGoats)
 
@@ -287,21 +287,21 @@
 
 **2nd - Bobbytheturtle (30):** AirInAirOut (S2), lexicuhl (S2), Fcrm (S2), GuyGojo (S4), noktime (S5), Klobb (S6), Ullti (S6), acadiangel (S8), Caydone (S8), Fcrm (S9), Normoh (S9), Kaddyn (S10), ChainingVermin2 (S10), ShootingGoats (S10), Normoh (S10), SpaceFenix (S10), TehBaconBrawlerZ (S10), natsuvi (S10), Ullti (S11), ChainingVermin2 (S11), wizarde (S11), Sharkbob94349 (S11), Sharkbob94349 (S12), natsuvi (S12), wizarde (S12), JustNolan (S12), ChainingVermin2 (S12), Sharkbob94349 (S12), Brodator (S13), Br8dy_ (S13)
 
-**3rd - ChainingVermin2 (18):** Guardaxion (S1), puppygirlmaple (S1), AirInAirOut (S1), Andronify (S2), ShootingGoats (S2), ShootingGoats (S8), Guardaxion (S9), 123SteveBob (S9), MercuryParadox (S9), Bobbytheturtle (S9), Westcraft00 (S11), Brodator (S12), PresidentFleb (S14), cherryblawsom (S14), Brodator (S14), Caydone (S14), Bobbytheturtle (S14), YellowVitt (S16)
+**3rd - ChainingVermin2 (18):** Guardaxion (S1), uhMaple (S1), AirInAirOut (S1), Andronify (S2), ShootingGoats (S2), ShootingGoats (S8), Guardaxion (S9), 123SteveBob (S9), MercuryParadox (S9), Bobbytheturtle (S9), Westcraft00 (S11), Brodator (S12), PresidentFleb (S14), cherryblawsom (S14), Brodator (S14), Caydone (S14), Bobbytheturtle (S14), YellowVitt (S16)
 
 **3rd - natsuvi (18):** 123SteveBob (S1), Kaddyn (S3), Fcrm (S3), Sharkbob94349 (S3), MercuryParadox (S3), ShootingGoats (S3), ShootingGoats (S5), TehBaconBrawlerZ (S7), Jahrod (S7), Klobb (S7), GuyGojo (S8), Brodator (S8), Fcrm (S8), cherryblawsom (S8), PresidentFleb (S8), Sharkbob94349 (S8), cherryblawsom (S10), Psykl0ne (S10)
 
-**5th - Kelawesome (16):** JDwb (S10), DancersTalon (S10), Caydone (S11), SpaceFenix (S11), ColdBac (S11), PresidentFleb (S13), ColdBac (S13), brinkwhy (S15), Fcrm (S15), JustNolan (S15), Maxwellfifty (S15), Normoh (S16), Bobbytheturtle (S16), Fcrm (S16), benidk (S16), Karliffu (S16)
+**5th - Kelawesome (16):** JDwb (S10), DancersTalon (S10), Caydone (S11), SpaceFenix (S11), ColdBac (S11), PresidentFleb (S13), ColdBac (S13), brinkwhy (S15), Fcrm (S15), JustNolan (S15), Maxwellfifty (S15), Normoh (S16), Bobbytheturtle (S16), Fcrm (S16), benidk (S16), KarlFlasagen (S16)
 
 **6th - cherryblawsom (13):** Andronify (S3), Bobbytheturtle (S3), dennnz (S3), natsuvi (S3), ColdBac (S3), Andronify (S4), AirInAirOut (S4), Westcraft00 (S5), Greeples (S5), Fcrm (S7), Klobb (S9), Spongey (S15), TehBaconBrawlerZ (S15)
 
-**7th - noktime (12):** CodeJoshua (S2), ShootingGoats (S4), AtomicCrossbow (S5), SiahStone (S5), TehBaconBrawlerZ (S11), TheSlimeBrother (S11), Guardaxion (S13), Karliffu (S13), Fcrm (S14), Gorgerous (S14), ShootingGoats (S14), Maxwellfifty (S14)
+**7th - noktime (12):** CodeJoshua (S2), ShootingGoats (S4), chromairis (S5), SiahStone (S5), TehBaconBrawlerZ (S11), TheSlimeBrother (S11), Guardaxion (S13), KarlFlasagen (S13), Fcrm (S14), Gorgerous (S14), ShootingGoats (S14), Maxwellfifty (S14)
 
 **8th - Caydone (10):** MercuryParadox (S11), Maxwellfifty (S11), zoeywithawhy (S12), Ninetals38 (S12), PresidentFleb (S12), Kelawesome (S13), ShootingGoats (S13), noktime (S14), Brodator (S16), PresidentFleb (S16)
 
-**9th - Brodator (9):** Andronify (S1), natsuvi (S5), noktime (S8), ShootingGoats (S11), Karliffu (S12), Greeples (S13), KOKeowner (S14), CodeJoshua (S16), noktime (S16)
+**9th - Brodator (9):** Andronify (S1), natsuvi (S5), noktime (S8), ShootingGoats (S11), KarlFlasagen (S12), Greeples (S13), KOKeowner (S14), CodeJoshua (S16), noktime (S16)
 
-**9th - dennnz (9):** puppygirlmaple (S2), ColdBac (S2), Westcraft00 (S2), Sharkbob94349 (S2), TheSlimeBrother (S3), Jahrod (S3), Greeples (S3), CodeJoshua (S3), zac083 (S3)
+**9th - dennnz (9):** uhMaple (S2), ColdBac (S2), Westcraft00 (S2), Sharkbob94349 (S2), TheSlimeBrother (S3), Jahrod (S3), Greeples (S3), CodeJoshua (S3), zac083 (S3)
 
 **9th - Maxwellfifty (9):** natsuvi (S7), Greeples (S9), Ullti (S9), ColdBac (S9), ShootingGoats (S9), Greeples (S14), Br8dy_ (S15), ColdBac (S15), ChainingVermin2 (S15)
 
@@ -317,13 +317,13 @@
 
 **17th - ColdBac (7):** Dj8ninja (S3), AirInAirOut (S3), pigghetti (S3), Westcraft00 (S9), Kelawesome (S9), Codwhy (S9), wizarde (S15)
 
-**17th - wizarde (7):** Bobbytheturtle (S7), LoafOZ (S7), GuyGojo (S7), CommanderK22_ (S7), Maxwellfifty (S7), puppygirlmaple (S7), Spongey (S16)
+**17th - wizarde (7):** Bobbytheturtle (S7), LoafOZ (S7), GuyGojo (S7), CommanderK22_ (S7), Maxwellfifty (S7), uhMaple (S7), Spongey (S16)
 
 **19th - PresidentFleb (6):** Caydone (S6), zac083 (S14), MercuryParadox (S15), noktime (S15), Kelawesome (S15), brodioh (S16)
 
-**20th - JustNolan (5):** Ninetals38 (S15), SpyroJ (S15), Karliffu (S15), Brodator (S15), turicake (S15)
+**20th - JustNolan (5):** Ninetals38 (S15), SpyroJ (S15), KarlFlasagen (S15), Brodator (S15), turicake (S15)
 
-**20th - TehBaconBrawlerZ (5):** GuyGojo (S5), Fcrm (S10), Karliffu (S10), Fcrm (S16), Bobbytheturtle (S16)
+**20th - TehBaconBrawlerZ (5):** GuyGojo (S5), Fcrm (S10), KarlFlasagen (S10), Fcrm (S16), Bobbytheturtle (S16)
 
 **22nd - CommanderK22_ (4):** Bizzlebub (S7), SpyroJ (S13), Kelawesome (S13), DancersTalon (S13)
 
@@ -333,13 +333,13 @@
 
 **24th - Greeples (3):** cherryblawsom (S9), Maxwellfifty (S10), Fcrm (S10)
 
-**24th - Karliffu (3):** noktime (S10), Kelawesome (S10), Gorgerous (S16)
+**24th - KarlFlasagen (3):** noktime (S10), Kelawesome (S10), Gorgerous (S16)
 
 **24th - Klobb (3):** Ullti (S6), MercuryParadox (S6), zac083 (S8)
 
-**24th - lexicuhl (3):** TehBaconBrawlerZ (S2), AtomicCrossbow (S2), Ullti (S3)
+**24th - lexicuhl (3):** TehBaconBrawlerZ (S2), chromairis (S2), Ullti (S3)
 
-**24th - puppygirlmaple (3):** ChainingVermin2 (S5), ShootingGoats (S7), Sharkbob94349 (S7)
+**24th - uhMaple (3):** ChainingVermin2 (S5), ShootingGoats (S7), Sharkbob94349 (S7)
 
 **30th - acadiangel (2):** CommanderK22_ (S13), rippersteveM5 (S13)
 
@@ -353,9 +353,7 @@
 
 **30th - TheSlimeBrother (2):** _Fost_ (S4), Brodator (S4)
 
-**36th - _Fost_ (1):** Karliffu (S14)
-
-**36th - AtomicCrossbow (1):** natsuvi (S1)
+**36th - _Fost_ (1):** KarlFlasagen (S14)
 
 **36th - benidk (1):** ShootingGoats (S16)
 
@@ -363,11 +361,13 @@
 
 **36th - brodioh (1):** cherryblawsom (S5)
 
+**36th - chromairis (1):** natsuvi (S1)
+
 **36th - DancersTalon (1):** Greeples (S10)
 
 **36th - Guardaxion (1):** Brodator (S10)
 
-**36th - GuyGojo (1):** puppygirlmaple (S5)
+**36th - GuyGojo (1):** uhMaple (S5)
 
 **36th - Jahrod (1):** Rawkeyy (S4)
 
@@ -419,15 +419,15 @@
 
 **8 Seasons (1):** wizarde (S7-S8,S10-S13,S15-S16)
 
-**7 Seasons (6):** CodeJoshua (S1-S3,S5,S8,S13,S16), SpaceFenix (S1,S3-S4,S8,S10-S11,S14), ColdBac (S2-S4,S9,S11,S13,S15), Ullti (S3-S4,S6,S9-S11,S14), PresidentFleb (S6,S8,S12-S16), Karliffu (S10-S16)
+**7 Seasons (6):** CodeJoshua (S1-S3,S5,S8,S13,S16), SpaceFenix (S1,S3-S4,S8,S10-S11,S14), ColdBac (S2-S4,S9,S11,S13,S15), Ullti (S3-S4,S6,S9-S11,S14), PresidentFleb (S6,S8,S12-S16), KarlFlasagen (S10-S16)
 
 **6 Seasons (5):** AirInAirOut (S1-S5,S13), pigghetti (S1-S5,S14), Jahrod (S3-S5,S7-S8,S12), Maxwellfifty (S7,S9-S11,S14-S15), Kelawesome (S9-S11,S13,S15-S16)
 
 **5 Seasons (4):** Andronify (S1-S5), Guardaxion (S1,S4,S9-S10,S13), zac083 (S1,S3,S8,S13-S14), Klobb (S5-S9)
 
-**4 Seasons (8):** 123SteveBob (S1,S3-S4,S9), puppygirlmaple (S1-S2,S5,S7), rippersteveM5 (S1,S5,S7,S13), lexicuhl (S2-S4,S6), TheSlimeBrother (S3-S4,S6,S11), _Fost_ (S4,S9,S11,S14), GuyGojo (S4-S5,S7-S8), Ninetals38 (S12-S13,S15-S16)
+**4 Seasons (8):** 123SteveBob (S1,S3-S4,S9), rippersteveM5 (S1,S5,S7,S13), uhMaple (S1-S2,S5,S7), lexicuhl (S2-S4,S6), TheSlimeBrother (S3-S4,S6,S11), _Fost_ (S4,S9,S11,S14), GuyGojo (S4-S5,S7-S8), Ninetals38 (S12-S13,S15-S16)
 
-**3 Seasons (10):** AtomicCrossbow (S1-S2,S5), brodioh (S1,S5,S16), Kaddyn (S2-S3,S10), WinnerSkye (S4-S6), Codwhy (S6,S9-S10), Gorgerous (S6,S14,S16), zoeywithawhy (S8,S12,S16), Psykl0ne (S10-S11,S13), JustNolan (S12,S14-S15), SpyroJ (S13-S15)
+**3 Seasons (10):** brodioh (S1,S5,S16), chromairis (S1-S2,S5), Kaddyn (S2-S3,S10), WinnerSkye (S4-S6), Codwhy (S6,S9-S10), Gorgerous (S6,S14,S16), zoeywithawhy (S8,S12,S16), Psykl0ne (S10-S11,S13), JustNolan (S12,S14-S15), SpyroJ (S13-S15)
 
 **2 Seasons (12):** _ChrisMS (S1-S2), Dj8ninja (S1,S3), dennnz (S2-S3), CommanderK22_ (S7,S13), acadiangel (S8,S13), MaxEvasion (S8,S15), DancersTalon (S10,S13), KOKeowner (S12,S14), Br8dy_ (S13,S15), brinkwhy (S15-S16), Spongey (S15-S16), YellowVitt (S15-S16)
 
@@ -436,7 +436,7 @@
 ---
 ### Debutants
 
-**S1 (22):** _ChrisMS, 123SteveBob, AirInAirOut, Andronify, AtomicCrossbow, Brodator, brodioh, ChainingVermin2, CodeJoshua, Dj8ninja, Guardaxion, natsuvi, noktime, pigghetti, puppygirlmaple, rippersteveM5, Sharkbob94349, ShootingGoats, SpaceFenix, TehBaconBrawlerZ, Westcraft00, zac083
+**S1 (22):** _ChrisMS, 123SteveBob, AirInAirOut, Andronify, Brodator, brodioh, ChainingVermin2, chromairis, CodeJoshua, Dj8ninja, Guardaxion, natsuvi, noktime, pigghetti, rippersteveM5, Sharkbob94349, ShootingGoats, SpaceFenix, TehBaconBrawlerZ, uhMaple, Westcraft00, zac083
 
 **S2 (6):** Bobbytheturtle, ColdBac, dennnz, Fcrm, Kaddyn, lexicuhl
 
@@ -454,7 +454,7 @@
 
 **S9 (1):** Kelawesome
 
-**S10 (4):** DancersTalon, JDwb, Karliffu, Psykl0ne
+**S10 (4):** DancersTalon, JDwb, KarlFlasagen, Psykl0ne
 
 **S11 (0):** 
 

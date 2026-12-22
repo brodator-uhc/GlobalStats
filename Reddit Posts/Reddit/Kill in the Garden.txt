@@ -5,7 +5,9 @@
 
 **S1: alexnv (4)**
 
-**S2: SOAKLE (11)**, *lolitsbrian (0)*
+**S2: soakle (11)**, *lolitsbrian (0)*
+
+**S3: _carn (3), Bobbytheturtle (2)**, *vynil (1)*
 
 ---
 ### Runner Ups
@@ -14,19 +16,25 @@
 
 **S2:** FroztiSnowman (1), Seabasstian (9)
 
+**S3:** AlolanSandshrew (4), GrassPiece (7), petralyzed (1)
+
 ---
 ### Most Kills
 
 **S1:** alexnv, benidk (4)
 
-**S2:** SOAKLE (11)
+**S2:** soakle (11)
+
+**S3:** GrassPiece (7)
 
 ---
 ### Most Kills (Team)
 
 **S1:** N/A
 
-**S2:** lolitsbrian (0), SOAKLE (11)
+**S2:** lolitsbrian (0), soakle (11)
+
+**S3:** AlolanSandshrew (4), GrassPiece (7), petralyzed (1)
 
 ---
 ### First Damage
@@ -35,12 +43,16 @@
 
 **S2:** poWpaH (0:0:20)
 
+**S3:** skyzfy (0:0:29)
+
 ---
 ### Ironman
 
 **S1:** omchris (0:37:1)
 
 **S2:** omchris (0:40:31)
+
+**S3:** JampoJohn (0:35:10)
 
 ---
 ### First Blood
@@ -49,6 +61,8 @@
 
 **S2:** koefns (poWpaH)
 
+**S3:** evuhlynx (Bornyo)
+
 ---
 ### First Death
 
@@ -56,94 +70,128 @@
 
 **S2:** HUQTER (Burning)
 
+**S3:** Bornyo (evuhlynx)
+
 ---
 ### Kills
 
-**1st - SOAKLE (12):** zCent (S1), Gleoss (S2), ItsShqky (S2), CurdledDrip (S2), dahii (S2), evuhlynx (S2), acadiangel (S2), IdkKiller (S2), onstep (S2), koefns (S2), Fcrm (S2), Seabasstian (S2)
+**1st - soakle (12):** zCent (S1), Gleoss (S2), ItsShqky (S2), CurdledDrip (S2), dahii (S2), evuhlynx (S2), acadiangel (S2), IdkKiller (S2), onstep (S2), koefns (S2), Fcrm (S2), Seabasstian (S2)
 
-**2nd - Seabasstian (9):** Clemjo (S2), Vernium (S2), DEREKAST (S2), grantfaker (S2), alexnv (S2), _Dieter (S2), benidk (S2), Hecticity (S2), ChrisCD (S2)
+**2nd - benidk (11):** Ryfri (S1), HalfLechuga (S1), CommanderK22_ (S1), ChrisCD (S1), ClosedIT (S2), Kaismartypants (S2), RemyChingling (S2), CommanderK22_ (S3), ShootingGoats (S3), GodlySteal (S3), skyzfy (S3)
 
-**3rd - koefns (8):** poWpaH (S2), Krimm (S2), cAurore (S2), LightingMC (S2), Fritical (S2), sgouche (S2), trashtro (S2), RohanSmashBro (S2)
+**3rd - Seabasstian (9):** Clemjo (S2), Vernium (S2), DEREKAST (S2), grantfaker (S2), alexnv (S2), _Dieter (S2), benidk (S2), Hecticity (S2), ChrisCD (S2)
 
-**4th - benidk (7):** Ryfri (S1), HalfLechuga (S1), CommanderK22_ (S1), ChrisCD (S1), ClosedIT (S2), Kaismartypants (S2), RemyChingling (S2)
+**4th - GrassPiece (8):** cAurore (S1), Hecticity (S3), Gleoss (S3), swishduck (S3), kendawg_g (S3), strategy (S3), alexnv (S3), Broseph (S3)
 
-**5th - Fcrm (5):** kendawg_g (S2), SPEEDYDIGS (S2), painterwanabe (S2), Tonylmao (S2), LUCRODIUM (S2)
+**4th - koefns (8):** poWpaH (S2), Krimm (S2), cAurore (S2), LightingMC (S2), Fritical (S2), sgouche (S2), StrawHatAstro (S2), RohanSmashBro (S2)
 
-**6th - alexnv (4):** SAYNAR (S1), Hecticity (S1), onstep (S1), swishduck (S1)
+**6th - alexnv (5):** SAYNAR (S1), Hecticity (S1), onstep (S1), swishduck (S1), petralyzed (S3)
 
-**6th - ChrisCD (4):** Fcrm (S1), GoldenNs (S1), omchris (S1), SAYNAR (S2)
+**6th - Fcrm (5):** kendawg_g (S2), SPEEDYDIGS (S2), painterwanabe (S2), Tonylmao (S2), LUCRODIUM (S2)
 
-**6th - onstep (4):** MercuryParadox (S1), 5kylord (S1), Fearx_ (S2), PresidentFleb (S2)
+**8th - _carn (4):** MCBR (S2), benidk (S3), AlolanSandshrew (S3), GrassPiece (S3)
 
-**6th - SAYNAR (4):** GrassPiece (S1), Nuclearsugar (S2), ProGirlGamer (S2), NotMyLights (S2)
+**8th - AlolanSandshrew (4):** vynil (S3), SAYNAR (S3), sgouche (S3), nsket (S3)
 
-**10th - CurdledDrip (3):** ShuMCSG (S1), SOAKLE (S1), FroztiSnowman (S1)
+**8th - ChrisCD (4):** Fcrm (S1), GoldenNs (S1), omchris (S1), SAYNAR (S2)
 
-**10th - Hecticity (3):** benidk (S1), GoldenNs (S2), GodlySteal (S2)
+**8th - dahii (4):** _carn (S2), PupperKun (S3), ScaryPumpkinFace (S3), StrawHatAstro (S3)
 
-**10th - swishduck (3):** Westcraft00 (S1), painterwanabe (S1), dahii (S1)
+**8th - kabobaa (4):** Kaismartypants (S3), Bulbexe (S3), ChrisCD (S3), zCent (S3)
 
-**13th - evuhlynx (2):** Ryfri (S2), GrassPiece (S2)
+**8th - onstep (4):** MercuryParadox (S1), 5kylord (S1), Fearx_ (S2), PresidentFleb (S2)
 
-**13th - FroztiSnowman (2):** Dragondeep (S1), Cocunut233 (S2)
+**8th - SAYNAR (4):** GrassPiece (S1), Nuclearsugar (S2), ProGirlGamer (S2), NotMyLights (S2)
 
-**13th - omchris (2):** CurdledDrip (S1), Fritical (S1)
+**15th - CurdledDrip (3):** ShuMCSG (S1), soakle (S1), FroztiSnowman (S1)
 
-**13th - Tonylmao (2):** winterf (S2), King_Ling_Jake (S2)
+**15th - evuhlynx (3):** Ryfri (S2), GrassPiece (S2), Bornyo (S3)
 
-**13th - Zakkeagle (2):** MajorWoof (S2), Bobbytheturtle (S2)
+**15th - Hecticity (3):** benidk (S1), GoldenNs (S2), GodlySteal (S2)
 
-**18th - _carn (1):** MCBR (S2)
+**15th - kendawg_g (3):** Ryfri (S3), EroseMC (S3), Cloversss (S3)
 
-**18th - acadiangel (1):** sauble (S2)
+**15th - sgouche (3):** checog (S3), JampoJohn (S3), Zoroh (S3)
 
-**18th - Clemjo (1):** FroztiSnowman (S2)
+**15th - swishduck (3):** Westcraft00 (S1), painterwanabe (S1), dahii (S1)
 
-**18th - dahii (1):** _carn (S2)
+**21st - Bobbytheturtle (2):** HUQTER (S3), flameh (S3)
 
-**18th - GodlySteal (1):** Zakkeagle (S2)
+**21st - flameh (2):** CurdledDrip (S3), kabobaa (S3)
 
-**18th - GrassPiece (1):** cAurore (S1)
+**21st - FroztiSnowman (2):** Dragondeep (S1), Cocunut233 (S2)
 
-**18th - ItsShqky (1):** lolitsbrian (S2)
+**21st - omchris (2):** CurdledDrip (S1), Fritical (S1)
 
-**18th - Kaismartypants (1):** TacoDab (S1)
+**21st - Tonylmao (2):** winterf (S2), King_Ling_Jake (S2)
 
-**18th - Krimm (1):** TrySimple (S2)
+**21st - Zakkeagle (2):** MajorWoof (S2), Bobbytheturtle (S2)
 
-**18th - MCBR (1):** Broseph (S2)
+**27th - acadiangel (1):** sauble (S2)
 
-**18th - Nuclearsugar (1):** Stravilight (S2)
+**27th - checog (1):** Fcrm (S3)
 
-**18th - RemyChingling (1):** zCent (S2)
+**27th - Clemjo (1):** FroztiSnowman (S2)
 
-**18th - SPEEDYDIGS (1):** Glarza (S2)
+**27th - GodlySteal (1):** Zakkeagle (S2)
 
-**18th - TacoDab (1):** Kaismartypants (S1)
+**27th - grantfaker (1):** CodeJoshua (S3)
 
-**18th - zCent (1):** vynil (S2)
+**27th - ItsShqky (1):** lolitsbrian (S2)
+
+**27th - Kaismartypants (1):** TacoDab (S1)
+
+**27th - Krimm (1):** TrySimple (S2)
+
+**27th - MCBR (1):** Broseph (S2)
+
+**27th - nsket (1):** gartbak (S3)
+
+**27th - Nuclearsugar (1):** Stravilight (S2)
+
+**27th - petralyzed (1):** dahii (S3)
+
+**27th - RemyChingling (1):** zCent (S2)
+
+**27th - skyzfy (1):** OOGAABOOGA3 (S3)
+
+**27th - SPEEDYDIGS (1):** Glarza (S2)
+
+**27th - strategy (1):** FroztiSnowman (S3)
+
+**27th - TacoDab (1):** Kaismartypants (S1)
+
+**27th - vynil (1):** boyyoo (S3)
+
+**27th - zCent (1):** vynil (S2)
+
+**27th - Zoroh (1):** evuhlynx (S3)
 
 ---
 ### PvE Deaths
 
-**Burning (1):** HUQTER (S2)
+**Fall (2):** omchris (S2), grantfaker (S3)
 
-**Fall (1):** omchris (S2)
+**Burning (1):** HUQTER (S2)
 
 **Lava (1):** Gorgerous (S2)
 
 ---
 ### Participation
 
-**2 Seasons (20):** alexnv (S1-S2), benidk (S1-S2), cAurore (S1-S2), ChrisCD (S1-S2), CurdledDrip (S1-S2), dahii (S1-S2), Fcrm (S1-S2), Fritical (S1-S2), FroztiSnowman (S1-S2), GoldenNs (S1-S2), GrassPiece (S1-S2), Hecticity (S1-S2), Kaismartypants (S1-S2), omchris (S1-S2), onstep (S1-S2), painterwanabe (S1-S2), Ryfri (S1-S2), SAYNAR (S1-S2), SOAKLE (S1-S2), zCent (S1-S2)
+**3 Seasons (13):** alexnv (S1-S3), benidk (S1-S3), ChrisCD (S1-S3), CurdledDrip (S1-S3), dahii (S1-S3), Fcrm (S1-S3), FroztiSnowman (S1-S3), GrassPiece (S1-S3), Hecticity (S1-S3), Kaismartypants (S1-S3), Ryfri (S1-S3), SAYNAR (S1-S3), zCent (S1-S3)
 
-**1 Season (56):** 5kylord (S1), CommanderK22_ (S1), Dragondeep (S1), HalfLechuga (S1), MercuryParadox (S1), ShuMCSG (S1), swishduck (S1), TacoDab (S1), Westcraft00 (S1), _carn (S2), _Dieter (S2), acadiangel (S2), Bobbytheturtle (S2), Broseph (S2), Clemjo (S2), ClosedIT (S2), Cocunut233 (S2), DEREKAST (S2), evuhlynx (S2), Fearx_ (S2), Glarza (S2), Gleoss (S2), GodlySteal (S2), Gorgerous (S2), grantfaker (S2), HUQTER (S2), IdkKiller (S2), ItsShqky (S2), kendawg_g (S2), King_Ling_Jake (S2), koefns (S2), Krimm (S2), LightingMC (S2), lolitsbrian (S2), LUCRODIUM (S2), MajorWoof (S2), MCBR (S2), NotMyLights (S2), Nuclearsugar (S2), poWpaH (S2), PresidentFleb (S2), ProGirlGamer (S2), RemyChingling (S2), RohanSmashBro (S2), sauble (S2), Seabasstian (S2), sgouche (S2), SPEEDYDIGS (S2), Stravilight (S2), Tonylmao (S2), trashtro (S2), TrySimple (S2), Vernium (S2), vynil (S2), winterf (S2), Zakkeagle (S2)
+**2 Seasons (21):** cAurore (S1-S2), CommanderK22_ (S1,S3), Fritical (S1-S2), GoldenNs (S1-S2), omchris (S1-S2), onstep (S1-S2), painterwanabe (S1-S2), soakle (S1-S2), swishduck (S1,S3), _carn (S2-S3), Bobbytheturtle (S2-S3), Broseph (S2-S3), evuhlynx (S2-S3), Gleoss (S2-S3), GodlySteal (S2-S3), grantfaker (S2-S3), HUQTER (S2-S3), kendawg_g (S2-S3), sgouche (S2-S3), StrawHatAstro (S2-S3), vynil (S2-S3)
+
+**1 Season (63):** 5kylord (S1), Dragondeep (S1), HalfLechuga (S1), MercuryParadox (S1), ShuMCSG (S1), TacoDab (S1), Westcraft00 (S1), _Dieter (S2), acadiangel (S2), Clemjo (S2), ClosedIT (S2), Cocunut233 (S2), DEREKAST (S2), Fearx_ (S2), Glarza (S2), Gorgerous (S2), IdkKiller (S2), ItsShqky (S2), King_Ling_Jake (S2), koefns (S2), Krimm (S2), LightingMC (S2), lolitsbrian (S2), LUCRODIUM (S2), MajorWoof (S2), MCBR (S2), NotMyLights (S2), Nuclearsugar (S2), poWpaH (S2), PresidentFleb (S2), ProGirlGamer (S2), RemyChingling (S2), RohanSmashBro (S2), sauble (S2), Seabasstian (S2), SPEEDYDIGS (S2), Stravilight (S2), Tonylmao (S2), TrySimple (S2), Vernium (S2), winterf (S2), Zakkeagle (S2), AlolanSandshrew (S3), Bornyo (S3), boyyoo (S3), Bulbexe (S3), checog (S3), Cloversss (S3), CodeJoshua (S3), EroseMC (S3), flameh (S3), gartbak (S3), JampoJohn (S3), kabobaa (S3), nsket (S3), OOGAABOOGA3 (S3), petralyzed (S3), PupperKun (S3), ScaryPumpkinFace (S3), ShootingGoats (S3), skyzfy (S3), strategy (S3), Zoroh (S3)
 
 ---
 ### Debutants
 
-**S1 (29):** 5kylord, alexnv, benidk, cAurore, ChrisCD, CommanderK22_, CurdledDrip, dahii, Dragondeep, Fcrm, Fritical, FroztiSnowman, GoldenNs, GrassPiece, HalfLechuga, Hecticity, Kaismartypants, MercuryParadox, omchris, onstep, painterwanabe, Ryfri, SAYNAR, ShuMCSG, SOAKLE, swishduck, TacoDab, Westcraft00, zCent
+**S1 (29):** 5kylord, alexnv, benidk, cAurore, ChrisCD, CommanderK22_, CurdledDrip, dahii, Dragondeep, Fcrm, Fritical, FroztiSnowman, GoldenNs, GrassPiece, HalfLechuga, Hecticity, Kaismartypants, MercuryParadox, omchris, onstep, painterwanabe, Ryfri, SAYNAR, ShuMCSG, soakle, swishduck, TacoDab, Westcraft00, zCent
 
-**S2 (47):** _carn, _Dieter, acadiangel, Bobbytheturtle, Broseph, Clemjo, ClosedIT, Cocunut233, DEREKAST, evuhlynx, Fearx_, Glarza, Gleoss, GodlySteal, Gorgerous, grantfaker, HUQTER, IdkKiller, ItsShqky, kendawg_g, King_Ling_Jake, koefns, Krimm, LightingMC, lolitsbrian, LUCRODIUM, MajorWoof, MCBR, NotMyLights, Nuclearsugar, poWpaH, PresidentFleb, ProGirlGamer, RemyChingling, RohanSmashBro, sauble, Seabasstian, sgouche, SPEEDYDIGS, Stravilight, Tonylmao, trashtro, TrySimple, Vernium, vynil, winterf, Zakkeagle
+**S2 (47):** _carn, _Dieter, acadiangel, Bobbytheturtle, Broseph, Clemjo, ClosedIT, Cocunut233, DEREKAST, evuhlynx, Fearx_, Glarza, Gleoss, GodlySteal, Gorgerous, grantfaker, HUQTER, IdkKiller, ItsShqky, kendawg_g, King_Ling_Jake, koefns, Krimm, LightingMC, lolitsbrian, LUCRODIUM, MajorWoof, MCBR, NotMyLights, Nuclearsugar, poWpaH, PresidentFleb, ProGirlGamer, RemyChingling, RohanSmashBro, sauble, Seabasstian, sgouche, SPEEDYDIGS, Stravilight, StrawHatAstro, Tonylmao, TrySimple, Vernium, vynil, winterf, Zakkeagle
+
+**S3 (21):** AlolanSandshrew, Bornyo, boyyoo, Bulbexe, checog, Cloversss, CodeJoshua, EroseMC, flameh, gartbak, JampoJohn, kabobaa, nsket, OOGAABOOGA3, petralyzed, PupperKun, ScaryPumpkinFace, ShootingGoats, skyzfy, strategy, Zoroh
 
 ---
